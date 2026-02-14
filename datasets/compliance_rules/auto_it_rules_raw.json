@@ -1,0 +1,1119 @@
+[
+  [
+    {
+      "rule_id": "DS-001",
+      "law_name": "Digital Signature Act",
+      "related_section": "Section 1",
+      "requirement": "Digital signatures must be issued by a Certifying Authority using e-authentication, hash and asymmetric crypto system techniques.",
+      "violation_condition": "Failure to verify subscriber identity or store digital signature securely.",
+      "penalty": "Fine up to $10,000",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "ISV-001",
+      "law_name": "Identity Verification Guidelines",
+      "related_section": "2",
+      "requirement": "Digital Signature Certificate applicant's identity must be verified in accordance with the Identity Verification Guidelines issued by the Controller.",
+      "violation_condition": "Failure to verify the Digital Signature Certificate applicant's identity in accordance with the Identity Verification Guidelines.",
+      "penalty": "Imposition of penalties as prescribed by law",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "5-1",
+      "law_name": "Controller's Guidelines",
+      "related_section": "5",
+      "requirement": "The manner and requirements for authentication and storage of keys shall be as issued by the Controller from time to time under e-authentication guidelines.",
+      "violation_condition": "Failure to comply with the Controller's guidelines on key authentication and storage",
+      "penalty": "Imposition of fines or penalties as determined by the relevant authorities",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "SEC-001",
+      "law_name": "E-Authentication Guidelines",
+      "related_section": "6",
+      "requirement": "The security procedure for creating a subscriber's pair must be in accordance with the e-authentication guidelines issued by the Controller.",
+      "violation_condition": "Failure to comply with the security procedure for creating a subscriber's pair as outlined in the e-authentication guidelines.",
+      "penalty": "Imposition of fines or penalties as prescribed by law",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Information Technology (Certifying Authorities) Rules, 2000",
+      "related_section": 7,
+      "requirement": "Comply with standards for certification function of Digital Signature Certificate applicant",
+      "violation_condition": "Failure to comply with standards related to certification function",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Digital Signature (End entity) Rules, 2015",
+      "related_section": 8,
+      "requirement": "The manner in which information is authenticated by means of digital signature shall comply with the manner and standards specified in Rule 3 to 12.",
+      "violation_condition": "Failure to comply with the specified manner and standards for creation, storage, and verification of Digital Signature",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 9",
+      "related_section": [
+        "6",
+        "7",
+        "8"
+      ],
+      "requirement": "Documents must not be accepted in electronic form solely based on Sections 6, 7 and 8.",
+      "violation_condition": "Any person insisting that a document should be accepted in electronic form based on Sections 6, 7 and 8.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": "R10-1",
+      "law_name": "Act",
+      "related_section": "Section 10",
+      "requirement": "Prescribe type of electronic signature",
+      "violation_condition": "Failure to prescribe type of electronic signature",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "R10-2",
+      "law_name": "Act",
+      "related_section": "Section 10",
+      "requirement": "Prescribe manner and format for affixing electronic signature",
+      "violation_condition": "Failure to prescribe manner and format for affixing electronic signature",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "R10-3",
+      "law_name": "Act",
+      "related_section": "Section 10",
+      "requirement": "Prescribe manner or procedure for identification of person affixing electronic signature",
+      "violation_condition": "Failure to prescribe manner or procedure for identification of person affixing electronic signature",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "R10-4",
+      "law_name": "Act",
+      "related_section": "Section 10",
+      "requirement": "Establish control processes and procedures for integrity, security, and confidentiality of electronic records or payments",
+      "violation_condition": "Failure to establish control processes and procedures for integrity, security, and confidentiality of electronic records or payments",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": "R10-5",
+      "law_name": "Act",
+      "related_section": "Section 10",
+      "requirement": "Prescribe any other matter necessary to give legal effect to electronic signatures",
+      "violation_condition": "Failure to prescribe any other matter necessary to give legal effect to electronic signatures",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "10A-1",
+      "law_name": "Validity of contracts formed through electronic means",
+      "related_section": "Section 10A",
+      "requirement": "Contracts formed through electronic means are valid and enforceable.",
+      "violation_condition": "The contract was deemed unenforceable solely because it was formed using electronic means.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 11",
+      "related_section": 11,
+      "requirement": "An electronic record shall be attributed to the originator if it was sent by the originator himself; or by a person who had the authority to act on behalf of the originator in respect of that electronic record; or by an information system programmed by or on behalf of the originator.",
+      "violation_condition": "An electronic record is not attributed to the originator as required",
+      "penalty": "Penalty as per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "SEC-0014",
+      "law_name": "Secure Electronic Record",
+      "related_section": "14",
+      "requirement": "Any security procedure applied to an electronic record at a specific time makes it a secure electronic record until verification.",
+      "violation_condition": "Failure to apply security procedures or verify the record in a timely manner.",
+      "penalty": "Varies by jurisdiction, but may include fines and/or legal action.",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Secure Electronic Signature",
+      "related_section": 15,
+      "requirement": "An electronic signature shall be deemed to be a secure electronic signature if the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and (ii) the signature creation data was stored and affixed in such exclusive manner as may be prescribed.",
+      "violation_condition": "Signature creation data not under exclusive control of signatory or not stored in prescribed manner",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "SECURITY_PROCEDURES_001",
+      "law_name": "Central Government Law",
+      "related_section": "16",
+      "requirement": "The Central Government shall prescribe security procedures and practices for the purposes of sections 14 and 15.",
+      "violation_condition": "Failure to prescribe or non-compliance with prescribed security procedures and practices.",
+      "penalty": "As determined by the Central Government",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Exercising supervision over the activities of the Certifying Authorities",
+      "violation_condition": "Failure to exercise supervision",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Certifying public of the Certifying Authorities",
+      "violation_condition": "Failure to certify public",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Laying down the standards to be maintained by the Certifying Authorities",
+      "violation_condition": "Failure to lay down standards",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 4,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Specifying the qualifications and experience which employees of the Certifying Authority should possess",
+      "violation_condition": "Failure to specify qualifications and experience",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 5,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Specifying the conditions subject to which the Certifying Authorities shall conduct their business",
+      "violation_condition": "Failure to specify conditions",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 6,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Specifying the contents of written, printed or visual materials and advertisements that may be distributed or used in respect of a ?[electronic signature] Certificate and the public",
+      "violation_condition": "Failure to specify contents",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 7,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Specifying the form and content of a ?[electronic signature] Certificate and the specifying the form and manner in which accounts shall be maintained by the Certifying Authorities",
+      "violation_condition": "Failure to specify form and content",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 8,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Specifying the terms and conditions subject to which auditors may be appointed and the remuneration to be paid to them",
+      "violation_condition": "Failure to specify terms and conditions",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 9,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Facilitating the establishment of any electronic system by a Certifying Authority either solely or jointly with other Certifying Authorities and regulation of such systems",
+      "violation_condition": "Failure to facilitate establishment",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 10,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Specifying the manner in which the Certifying Authorities shall conduct their dealings with the subscribers",
+      "violation_condition": "Failure to specify manner",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 11,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Resolving any conflict of interests between the Certifying Authorities and the subscribers",
+      "violation_condition": "Failure to resolve conflict",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 12,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Laying down the duties of the Certifying Authorities",
+      "violation_condition": "Failure to lay down duties",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 13,
+      "law_name": "Section 18",
+      "related_section": "Functions of Controller",
+      "requirement": "Maintaining a data base containing the disclosure record of every Certifying Authority containing such particulars as may be specified by regulations, which shall be accessible to public",
+      "violation_condition": "Failure to maintain database",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": "19-1",
+      "law_name": "Certification Act",
+      "related_section": "Section 19",
+      "requirement": "Controller may recognise foreign Certifying Authority with Central Government approval and notification in Official Gazette.",
+      "violation_condition": "Failure to obtain prior approval of Central Government or notify in Official Gazette.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": "19-2",
+      "law_name": "Certification Act",
+      "related_section": "Section 19",
+      "requirement": "Recognised foreign Certifying Authority's electronic signature certificates are valid for purposes of this Act.",
+      "violation_condition": "Certificate issued by unrecognised foreign Certifying Authority.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": "19-3",
+      "law_name": "Certification Act",
+      "related_section": "Section 19",
+      "requirement": "Controller may revoke recognition of foreign Certifying Authority if conditions and restrictions are contravened.",
+      "violation_condition": "Foreign Certifying Authority contravenes conditions and restrictions.",
+      "penalty": "None specified",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Licence to issue Electronic Signature Certificates",
+      "related_section": 21,
+      "requirement": "The Controller may grant a licence to any person or body corporate to issue electronic signature certificates for the purposes of this Act.",
+      "violation_condition": "Contravention of conditions and restrictions subject to which it was granted a licence",
+      "penalty": "Revocation of licence with reasons recorded in writing, by notification in the Official Gazette",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 26",
+      "related_section": "26",
+      "requirement": "The Controller shall publish notice of suspension or revocation in the data base maintained by him.",
+      "violation_condition": "Failure to publish notice of suspension or revocation in the data base maintained by him.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Section 26",
+      "related_section": "26(2)",
+      "requirement": "The Controller shall publish notices of suspension or revocation in all specified repositories.",
+      "violation_condition": "Failure to publish notice of suspension or revocation in one or more specified repositories.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Section 26",
+      "related_section": "26(1)",
+      "requirement": "The data base containing the notice of suspension or revocation shall be made available through a web site which shall be accessible round the clock.",
+      "violation_condition": "Failure to make the data base containing the notice of suspension or revocation available through a web site which is not accessible round the clock.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 4,
+      "law_name": "Section 26",
+      "related_section": "26(3)",
+      "requirement": "The Controller may publicise the contents of data base in such electronic or other media, as he may consider appropriate.",
+      "violation_condition": "Failure to publicise the contents of data base in a timely and appropriate manner.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Act",
+      "related_section": 28,
+      "requirement": "The Controller or any officer authorised by him shall take up for investigation any contravention of the provisions of this Act, rules or regulations made thereunder.",
+      "violation_condition": "Contravention of the provisions of this Act, rules or regulations made thereunder",
+      "penalty": null,
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "29-1",
+      "law_name": "Data Protection Law",
+      "related_section": "Section 29",
+      "requirement": "The Controller or authorized person may access computer systems, apparatus, data, or materials to investigate suspected contraventions of Chapter provisions.",
+      "violation_condition": "Reasonable cause to suspect a contravention has been committed",
+      "penalty": "Not specified",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "29-2",
+      "law_name": "Data Protection Law",
+      "related_section": "Section 29",
+      "requirement": "The Controller or authorized person may direct individuals to provide technical and other assistance necessary for the investigation.",
+      "violation_condition": "Failure to comply with the order",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 30",
+      "related_section": "30",
+      "requirement": "Every Certifying Authority shall make use of hardware, software and procedures that are secure from intrusion and misuse.",
+      "violation_condition": "Failure to ensure the security of hardware, software and procedures",
+      "penalty": "Undetermined",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Act",
+      "related_section": 31,
+      "requirement": "Every Certifying Authority shall ensure that every person employed or otherwise engaged by it complies, in the course of his employment Or engagement; with the provisions of this Act, rules, regulations and orders made thereunder.",
+      "violation_condition": "Failure to comply with the provisions of this Act, rules, regulations and orders made thereunder",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 32",
+      "related_section": "32",
+      "requirement": "Display licence at a conspicuous place of the premises.",
+      "violation_condition": "Failure to display licence at a conspicuous place of the premises.",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 33",
+      "related_section": "33",
+      "requirement": "Every Certifying Authority shall immediately surrender its licence to the Controller upon suspension or revocation.",
+      "violation_condition": "Fails to surrender a licence under subsection (1)",
+      "penalty": "Up to five lakh rupees",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "34-1",
+      "law_name": "Disclosure",
+      "related_section": "34",
+      "requirement": "Every Certifying Authority shall disclose in the manner specified by regulations its electronic signature Certificate, certification practice statement relevant thereto, notice of revocation or suspension of its Certifying Authority certificate, and any other fact that materially and adversely affects either the reliability of a electronic signature Certificate or the Authority's ability to perform its services.",
+      "violation_condition": "Failure to disclose in the manner specified by regulations",
+      "penalty": "Penalties as prescribed by law",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "34-2a",
+      "law_name": "Disclosure",
+      "related_section": "34",
+      "requirement": "The Certifying Authority shall use reasonable efforts to notify any person who is likely to be affected by an event or situation that may materially and adversely affect the integrity of its computer system or the conditions subject to which a electronic signature Certificate was granted.",
+      "violation_condition": "Failure to notify in a timely manner",
+      "penalty": "Penalties as prescribed by law",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "34-2b",
+      "law_name": "Disclosure",
+      "related_section": "34",
+      "requirement": "The Certifying Authority shall act in accordance with the procedure specified in its certification practice statement to deal with an event or situation that may materially and adversely affect the integrity of its computer system or the conditions subject to which a electronic signature Certificate was granted.",
+      "violation_condition": "Failure to follow procedure",
+      "penalty": "Penalties as prescribed by law",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Digital Signature Certificate",
+      "related_section": 37,
+      "requirement": "A Digital Signature Certificate shall not be suspended in public interest.",
+      "violation_condition": "Suspension of a Digital Signature Certificate without public interest justification.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Digital Signature Certificate",
+      "related_section": 37,
+      "requirement": "A Digital Signature Certificate shall not be suspended for a period exceeding fifteen days unless the subscriber has been given an opportunity of heard in the matter.",
+      "violation_condition": "Suspension of a Digital Signature Certificate for more than 15 days without prior hearing of the subscriber.",
+      "penalty": "None specified",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Digital Signature Certificate",
+      "related_section": 37,
+      "requirement": "On suspension of a Digital Signature Certificate under this section, the Certifying Authority shall communicate the same to the subscriber.",
+      "violation_condition": "Failure to notify the subscriber upon suspension of their Digital Signature Certificate.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": "38-1",
+      "law_name": "Digital Signature Certificate Act",
+      "related_section": "Section 38",
+      "requirement": "A Certifying Authority may revoke a Digital Signature Certificate issued by it upon request from the subscriber or in case of death, dissolution, or winding up.",
+      "violation_condition": "Failure to comply with revocation procedures",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": "38-2",
+      "law_name": "Digital Signature Certificate Act",
+      "related_section": "Section 38",
+      "requirement": "A Certifying Authority may revoke a Digital Signature Certificate if it is of opinion that a material fact represented in the certificate is false or has been concealed.",
+      "violation_condition": "False representation or concealment of material facts",
+      "penalty": "None specified",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "38-3",
+      "law_name": "Digital Signature Certificate Act",
+      "related_section": "Section 38",
+      "requirement": "A Certifying Authority must provide an opportunity for the subscriber to be heard before revoking a Digital Signature Certificate.",
+      "violation_condition": "Failure to provide opportunity for hearing",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": "SC-39",
+      "law_name": "Digital Signature Certificate Act",
+      "related_section": "37,38",
+      "requirement": "Publish a notice of suspension or revocation in the repository specified in the Digital Signature Certificate for publication of such notice.",
+      "violation_condition": "Failure to publish a notice of suspension or revocation as required by this section.",
+      "penalty": "As prescribed by law",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "40-1",
+      "law_name": "Digital Signature Certificate Law",
+      "related_section": "Section 40: Generating pair.",
+      "requirement": "A subscriber must generate a new key by applying the security procedure after accepting a Digital Signature Certificate corresponding to their private key.",
+      "violation_condition": "Failure to generate a new key as required",
+      "penalty": "Warning and mandatory re-training on digital signature procedures",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "40A-1",
+      "law_name": "Electronic Signature Certificate",
+      "related_section": "40A",
+      "requirement": "The subscriber shall perform duties as prescribed in respect of Electronic Signature Certificate.",
+      "violation_condition": "Failure to comply with the prescribed duties for an Electronic Signature Certificate.",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "SC-41",
+      "law_name": "Digital Signature Act",
+      "related_section": "Section 41",
+      "requirement": "A subscriber must accept a Digital Signature Certificate.",
+      "violation_condition": "Failure to accept a Digital Signature Certificate by a subscriber.",
+      "penalty": "Imprisonment for up to 3 years and/or fine of up to $100,000",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": "42-1",
+      "law_name": "Digital Signature Certificate Regulation",
+      "related_section": "Section 42",
+      "requirement": "Retain control of private key and prevent its disclosure.",
+      "violation_condition": "Private key has been compromised or disclosed without authorization.",
+      "penalty": "Subscriber shall be liable until notified the Certifying Authority that the private key has been compromised.",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "TRAI-001",
+      "law_name": "Telecom Regulatory Authority of India Act, 1997",
+      "related_section": "14",
+      "requirement": "The Telecom Disputes Settlement and Appellate Tribunal shall be established.",
+      "violation_condition": "Failure to establish the tribunal as required by law.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Act",
+      "related_section": 68,
+      "requirement": "Ensure compliance with the provisions of this Act, rules or any regulations made thereunder.",
+      "violation_condition": "Intentionally or knowingly fails to comply with any order under subsection (2)",
+      "penalty": "Up to twenty-five lakh rupees",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": "69-1",
+      "law_name": "Information Technology Act, 2000",
+      "related_section": "Section 69",
+      "requirement": "The Central Government or a State Government may issue directions for interception, monitoring, or decryption of information through any computer resource if satisfied that it is necessary in the interest of national security, sovereignty, or public order.",
+      "violation_condition": "Failure to comply with the direction issued by the government agency",
+      "penalty": "Imprisonment up to 3 years and/or fine up to \u20b95 lakhs",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": "70-1",
+      "law_name": "Information Technology Act, 2000",
+      "related_section": "Section 70",
+      "requirement": "The appropriate Government may declare any computer resource that directly or indirectly affects the facility of Critical Information Infrastructure to be a protected system.",
+      "violation_condition": "Failure to declare a computer resource as a protected system when required by law.",
+      "penalty": "Imprisonment for up to 3 years and/or fine",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": "70B-1",
+      "law_name": "Indian Computer Emergency Response Team",
+      "related_section": "70B",
+      "requirement": "The Central Government shall establish an agency called the Indian Computer Emergency Response Team.",
+      "violation_condition": "Failure to notify the Official Gazette of the establishment of the Indian Computer Emergency Response Team.",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Penalty for misrepresentation",
+      "related_section": 71,
+      "requirement": "Do not make any misrepresentations or suppress material facts when obtaining a licence or electronic signature Certificate.",
+      "violation_condition": "Making any misrepresentation or suppressing any material fact from the Controller or Certifying Authority for obtaining a licence or electronic signature Certificate.",
+      "penalty": {
+        "imprisonment": {
+          "term": "up to 2 years"
+        },
+        "fine": {
+          "amount": "up to 1 lakh rupees"
+        }
+      },
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Act",
+      "related_section": 72,
+      "requirement": "Maintain confidentiality and privacy of electronic records, books, registers, correspondence, information, documents, or other materials.",
+      "violation_condition": "Disclosure of secured access to electronic record, book, register, correspondence, information, document, or other material without consent.",
+      "penalty": "Up to five lakh rupees",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": "80-1",
+      "law_name": "Code of Criminal Procedure, 1973 (2 of 1974)",
+      "related_section": "Section 80",
+      "requirement": "The provisions of the Code of Criminal Procedure, 1973 (2 of 1974) shall apply in relation to any entry, search or arrest made under this section.",
+      "violation_condition": "Failure to comply with the provisions of the Code of Criminal Procedure, 1973 (2 of 1974)",
+      "penalty": "As per the Code of Criminal Procedure, 1973 (2 of 1974)",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "81",
+      "law_name": "Act to Have Overriding Effect",
+      "related_section": "Section 81",
+      "requirement": "The provisions of this Act shall have effect notwithstanding anything contained in any other law for the time being in force.",
+      "violation_condition": "Any provision or clause in another law that contradicts the provisions of this Act",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Indian Penal Code",
+      "related_section": 21,
+      "requirement": "The Controller, Deputy Controller and Assistant Controllers shall be deemed to be public servants.",
+      "violation_condition": "If the Controller, Deputy Controller or Assistant Controllers are not considered as public servants.",
+      "penalty": "As per Indian Penal Code",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Adjudication Inquiry",
+      "related_section": "Section 46",
+      "requirement": "The adjudicating officer shall hold inquiry in a specific manner.",
+      "violation_condition": "Failure to follow the specified inquiry manner under sub-section (1) of section 46.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Adjudicating Officer Qualifications",
+      "related_section": "Section 46",
+      "requirement": "The adjudicating officer shall possess specific qualifications and experience.",
+      "violation_condition": "Lack of required qualifications and experience under sub-section (3) of section 46.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": "R001",
+      "law_name": "Appeal Filing and Fee",
+      "related_section": "Section 2, Section 57(3), Section 58(2)(g)",
+      "requirement": "The form in which an appeal may be filed and the fee thereof must comply with subsection (3) of section 57.",
+      "violation_condition": "Failure to file an appeal in the prescribed form or pay the required fee",
+      "penalty": "As per applicable laws and regulations",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Electronic Record Acknowledgment",
+      "related_section": 12,
+      "requirement": "Acknowledge receipt of electronic record in a manner specified by the originator or through conduct indicating receipt.",
+      "violation_condition": "Failure to acknowledge receipt within a reasonable time or as stipulated by the originator.",
+      "penalty": "Deemed non-existent if acknowledgment not received",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Electronic Record Acknowledgment",
+      "related_section": 12,
+      "requirement": "Acknowledge receipt of electronic record only when stipulated by the originator.",
+      "violation_condition": "Sending an electronic record without receiving acknowledgment from the addressee.",
+      "penalty": "Deemed non-existent if no acknowledgment received",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Electronic Record Acknowledgment",
+      "related_section": 12,
+      "requirement": "Acknowledge receipt of electronic record within a reasonable time or as agreed upon.",
+      "violation_condition": "Failure to acknowledge receipt within the specified or agreed-upon timeframe.",
+      "penalty": "Treat the electronic record as though it was never sent",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Section 13",
+      "related_section": "13",
+      "requirement": "The despatch of an electronic record occurs when it enters a computer resource outside the control of the originator.",
+      "violation_condition": "If an electronic record is not despatched in accordance with this requirement.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Section 13",
+      "related_section": "13(2)",
+      "requirement": "The time of receipt of an electronic record shall be determined as follows: ...",
+      "violation_condition": "If the time of receipt is not determined in accordance with this requirement.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Section 13",
+      "related_section": "13(3)",
+      "requirement": "An electronic record is deemed to be despatched at the place where the originator has his place of business, and is deemed to be received at the place where the addressee has his place of business.",
+      "violation_condition": "If an electronic record is not despatched or received in accordance with this requirement.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Licence Granting Law",
+      "related_section": 21,
+      "requirement": "A licence granted shall be valid for a prescribed period.",
+      "violation_condition": "If the licence is not valid for the prescribed period.",
+      "penalty": "As specified by the regulations",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Licence Granting Law",
+      "related_section": 21,
+      "requirement": "A licence granted shall not be transferable or heritable.",
+      "violation_condition": "If the licence is transferred or inherited.",
+      "penalty": "As specified by the regulations",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Licence Granting Law",
+      "related_section": 21,
+      "requirement": "A licence granted shall be subject to terms and conditions as specified by the regulations.",
+      "violation_condition": "If the licence is not subject to the specified terms and conditions.",
+      "penalty": "As specified by the regulations",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Licence Application",
+      "related_section": 22,
+      "requirement": "Application for licence must be in prescribed form.",
+      "violation_condition": "If application is not in prescribed form.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Licence Application",
+      "related_section": 22,
+      "requirement": "Application for licence must be accompanied by certification practice statement.",
+      "violation_condition": "If application is not accompanied by certification practice statement.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Licence Application",
+      "related_section": 22,
+      "requirement": "Application for licence must be accompanied by procedures for identification of applicant.",
+      "violation_condition": "If application is not accompanied by procedures for identification of applicant.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 4,
+      "law_name": "Licence Application",
+      "related_section": 22,
+      "requirement": "Application for licence must be accompanied by payment of fees not exceeding twenty-five thousand rupees.",
+      "violation_condition": "If application is not accompanied by payment of fees not exceeding twenty-five thousand rupees.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    },
+    {
+      "rule_id": 5,
+      "law_name": "Licence Application",
+      "related_section": 22,
+      "requirement": "Application for licence must be accompanied by other documents as prescribed by Central Government.",
+      "violation_condition": "If application is not accompanied by other documents as prescribed by Central Government.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Licence Renewal",
+      "related_section": 23,
+      "requirement": "An application for renewal of a licence shall be in such form and accompanied by fees not exceeding five thousand rupees, as may be prescribed by the Central Government.",
+      "violation_condition": "Failure to submit application with required fees at least forty-five days before the date of expiry of the period of validity of the licence.",
+      "penalty": "Not specified",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Controller",
+      "related_section": 24,
+      "requirement": "The Controller must consider documents and other factors before granting or rejecting a licence.",
+      "violation_condition": "The application is rejected without providing the applicant with a reasonable opportunity to present their case.",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Controller",
+      "related_section": 25,
+      "requirement": "Maintain accurate and truthful information in licence applications.",
+      "violation_condition": "Making a statement that is incorrect or false in material particulars in an application for the issue or renewal of a licence.",
+      "penalty": "Revocation of licence",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "Controller",
+      "related_section": 25,
+      "requirement": "Comply with terms and conditions subject to which the licence was granted.",
+      "violation_condition": "Failed to comply with the terms and conditions subject to which the licence was granted.",
+      "penalty": "Revocation of licence",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "Controller",
+      "related_section": 25,
+      "requirement": "Maintain procedures and standards specified in section 30.",
+      "violation_condition": "Failed to maintain the procedures and standards specified in section 30.",
+      "penalty": "Revocation of licence",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 4,
+      "law_name": "Controller",
+      "related_section": 25,
+      "requirement": "Not contravene any provisions of this rule, regulation or order made thereunder.",
+      "violation_condition": "Contravened any provisions of this rule, regulation or order made thereunder.",
+      "penalty": "Revocation of licence",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 5,
+      "law_name": "Controller",
+      "related_section": 25,
+      "requirement": "Provide a reasonable opportunity for the Certifying Authority to show cause against the proposed revocation.",
+      "violation_condition": "Failed to provide a reasonable opportunity for the Certifying Authority to show cause against the proposed revocation.",
+      "penalty": "Revocation of licence",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 6,
+      "law_name": "Controller",
+      "related_section": 25,
+      "requirement": "Suspend a licence pending the completion of any enquiry ordered by him.",
+      "violation_condition": "Failed to suspend a licence pending the completion of any enquiry ordered by him.",
+      "penalty": "Suspension of licence",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "36-1",
+      "law_name": "Digital Signature Act",
+      "related_section": "Section 36",
+      "requirement": "Certifying Authority must certify compliance with provisions of the Act and rules/regulations made thereunder.",
+      "violation_condition": "Failure to comply with certification requirement.",
+      "penalty": "Penalty as prescribed by law.",
+      "risk_level": "Medium"
+    },
+    {
+      "rule_id": "36-2",
+      "law_name": "Digital Signature Act",
+      "related_section": "Section 36",
+      "requirement": "Certifying Authority must publish the Digital Signature Certificate or make it available to the person relying on it.",
+      "violation_condition": "Failure to publish/make available the Digital Signature Certificate.",
+      "penalty": "Penalty as prescribed by law.",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "37-1",
+      "law_name": "Digital Signature Act",
+      "related_section": "Section 37",
+      "requirement": "A Certifying Authority may suspend a Digital Signature Certificate upon request from the subscriber or their authorized representative.",
+      "violation_condition": "The Certifying Authority has reasonable grounds to believe that the Digital Signature Certificate has been compromised or is no longer reliable for use.",
+      "penalty": "None specified",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "This Act",
+      "related_section": 44,
+      "requirement": "Furnish any document, return or report to the Controller or the Certifying Authority",
+      "violation_condition": "Failure to furnish the same",
+      "penalty": "Not exceeding fifteen lakh rupees for each such failure",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 2,
+      "law_name": "This Act",
+      "related_section": 44,
+      "requirement": "File any return or furnish any information, books or other documents within the time specified therefor in the regulations",
+      "violation_condition": "Failure to file return or furnish the same within the time specified therefor in the regulations",
+      "penalty": "Not exceeding fifty thousand rupees for every day during which such failure continues",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": 3,
+      "law_name": "This Act",
+      "related_section": 44,
+      "requirement": "Maintain books of account or records",
+      "violation_condition": "Failure to maintain the same",
+      "penalty": "Not exceeding one lakh rupees for every day during which the failure continues",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Act",
+      "related_section": 45,
+      "requirement": "Compliance with rules, regulations, directions or orders made under this Act",
+      "violation_condition": "Contravention of any '[rules, regulations, directions or orders] made under this Act, for the contravention of which no penalty has been separately provided'",
+      "penalty": {
+        "amount": 50000,
+        "type": "Fine"
+      },
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "This Act",
+      "related_section": 46,
+      "requirement": "The Central Government shall appoint an adjudicating officer to hold an inquiry in the manner prescribed by the Central Government.",
+      "violation_condition": "Any person who has committed a contravention of any provision of this Act or rule, regulation, direction or order made thereunder which renders him liable to pay penalty or compensation.",
+      "penalty": "Penalty or compensation",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "67C-1",
+      "law_name": "Preservation and Retention of Information by Intermediaries",
+      "related_section": "Section 67C(1)",
+      "requirement": "Intermediary shall preserve and retain specified information for a prescribed duration, manner, and format.",
+      "violation_condition": "Intentional or knowing contravention of the provisions of subsection (1)",
+      "penalty": "Up to twenty-five lakh rupees",
+      "risk_level": "High"
+    },
+    {
+      "rule_id": "67C-2",
+      "law_name": "Preservation and Retention of Information by Intermediaries",
+      "related_section": "Section 67C(2)",
+      "requirement": "None specified",
+      "violation_condition": "Intentional or knowing contravention of the provisions of subsection (1)",
+      "penalty": "Up to twenty-five lakh rupees",
+      "risk_level": "High"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Information Technology Act, 2000",
+      "related_section": 694,
+      "requirement": "The Central Government or its authorized officers may block public access to information in a computer resource if deemed necessary for national security, sovereignty, or public order.",
+      "violation_condition": "Blocking of public access to information without proper authorization or justification.",
+      "penalty": "Not specified",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "8IA-1",
+      "law_name": "Negotiable Instruments Act, 1881",
+      "related_section": "Section 6",
+      "requirement": "The provisions of the Act shall apply to electronic cheques and truncated cheques with necessary modifications.",
+      "violation_condition": "Failure to comply with the modified provisions of the Act.",
+      "penalty": "As per the Negotiable Instruments Act, 1881",
+      "risk_level": "Medium"
+    }
+  ],
+  [
+    {
+      "rule_id": "S84-1",
+      "law_name": "Protection of action taken in good faith",
+      "related_section": "Section 84",
+      "requirement": "No legal proceeding shall be initiated against the Central Government, State Government or any person acting on behalf of them for actions taken in good faith.",
+      "violation_condition": "Any legal proceeding initiated against the Central Government, State Government or any person acting on behalf of them for actions taken in good faith.",
+      "penalty": "No penalty specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": 1,
+      "law_name": "Cyber Regulations Act",
+      "related_section": 88,
+      "requirement": "The Central Government shall constitute a Cyber Regulations Advisory Committee.",
+      "violation_condition": "Failure to constitute the Cyber Regulations Advisory Committee within a reasonable time after the commencement of this Act.",
+      "penalty": "Not specified",
+      "risk_level": "Low"
+    }
+  ],
+  [
+    {
+      "rule_id": "R001",
+      "law_name": "Power of State Government to make rules",
+      "related_section": "90",
+      "requirement": "The State Government may, by notification in the Official Gazette, make rules to carry out the provisions of this Act.",
+      "violation_condition": "Failure to comply with rule-making process",
+      "penalty": "None specified",
+      "risk_level": "Low"
+    }
+  ]
+]
