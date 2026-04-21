@@ -1,0 +1,20 @@
+{
+  "legal_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\legal_texts",
+  "vector_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\vector_db",
+  "json_files": [
+    "foreign_exchange_act_1999.json",
+    "THE_AADHAAR_ACT_2016.json",
+    "THE_ARBITRATION_AND_CONCILIATION_ACT_1996.json",
+    "THE_COMPANIES_ACT_2013.json",
+    "THE_CONSUMER_PROTECTION_ACT_2019.json",
+    "The_Digital_Personal_Data_Protection_Act_2023.json",
+    "THE_INDIAN_CONTRACT_ACT_1872.json",
+    "THE_INFORMATION_TECHNOLOGY_ACT_2000.json",
+    "THE_PREVENTION_OF_MONEY_LAUNDERING_ACT_2002.json",
+    "The_Securities_and_Exchange_Board_of_India_Act_1992.json"
+  ],
+  "chunks_indexed": 1971,
+  "skipped_sections": 0,
+  "index_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\vector_db\\legal_index.faiss",
+  "metadata_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\vector_db\\metadata.json"
+}

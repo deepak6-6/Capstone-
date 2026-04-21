@@ -1,0 +1,131 @@
+{
+  "dataset_root": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset",
+  "selected_law_codes": [
+    "AADHAAR_ACT",
+    "ARBITRATION_ACT",
+    "COMPANIES_ACT",
+    "CONSUMER_ACT",
+    "CONTRACT_ACT",
+    "DPDP_ACT",
+    "FEMA",
+    "IT_ACT",
+    "PMLA",
+    "SEBI_ACT"
+  ],
+  "acts_included": 10,
+  "sections_original": 1219,
+  "sections_kept": 1203,
+  "sections_removed": 16,
+  "acts": [
+    {
+      "law_code": "FEMA",
+      "law_name": "Foreign Exchange Management Act 1999",
+      "category": "corporate",
+      "source_json": "foreign_exchange_act_1999.json",
+      "sections_original": 38,
+      "sections_kept": 37,
+      "sections_removed": 1
+    },
+    {
+      "law_code": "AADHAAR_ACT",
+      "law_name": "Aadhaar Act 2016",
+      "category": "digital",
+      "source_json": "THE_AADHAAR_ACT_2016.json",
+      "sections_original": 65,
+      "sections_kept": 63,
+      "sections_removed": 2
+    },
+    {
+      "law_code": "ARBITRATION_ACT",
+      "law_name": "Arbitration and Conciliation Act 1996",
+      "category": "corporate",
+      "source_json": "THE_ARBITRATION_AND_CONCILIATION_ACT_1996.json",
+      "sections_original": 100,
+      "sections_kept": 99,
+      "sections_removed": 1
+    },
+    {
+      "law_code": "COMPANIES_ACT",
+      "law_name": "Companies Act 2013",
+      "category": "corporate",
+      "source_json": "THE_COMPANIES_ACT_2013.json",
+      "sections_original": 453,
+      "sections_kept": 451,
+      "sections_removed": 2
+    },
+    {
+      "law_code": "CONSUMER_ACT",
+      "law_name": "Consumer Protection Act 2019",
+      "category": "general",
+      "source_json": "THE_CONSUMER_PROTECTION_ACT_2019.json",
+      "sections_original": 102,
+      "sections_kept": 100,
+      "sections_removed": 2
+    },
+    {
+      "law_code": "DPDP_ACT",
+      "law_name": "Digital Personal Data Protection Act 2023",
+      "category": "digital",
+      "source_json": "The_Digital_Personal_Data_Protection_Act_2023.json",
+      "sections_original": 38,
+      "sections_kept": 38,
+      "sections_removed": 0
+    },
+    {
+      "law_code": "CONTRACT_ACT",
+      "law_name": "Indian Contract Act 1872",
+      "category": "general",
+      "source_json": "THE_INDIAN_CONTRACT_ACT_1872.json",
+      "sections_original": 190,
+      "sections_kept": 185,
+      "sections_removed": 5
+    },
+    {
+      "law_code": "IT_ACT",
+      "law_name": "Information Technology Act 2000",
+      "category": "digital",
+      "source_json": "THE_INFORMATION_TECHNOLOGY_ACT_2000.json",
+      "sections_original": 95,
+      "sections_kept": 93,
+      "sections_removed": 2
+    },
+    {
+      "law_code": "PMLA",
+      "law_name": "Prevention of Money Laundering Act 2002",
+      "category": "corporate",
+      "source_json": "THE_PREVENTION_OF_MONEY_LAUNDERING_ACT_2002.json",
+      "sections_original": 67,
+      "sections_kept": 67,
+      "sections_removed": 0
+    },
+    {
+      "law_code": "SEBI_ACT",
+      "law_name": "Securities and Exchange Board of India Act 1992",
+      "category": "corporate",
+      "source_json": "The_Securities_and_Exchange_Board_of_India_Act_1992.json",
+      "sections_original": 71,
+      "sections_kept": 70,
+      "sections_removed": 1
+    }
+  ],
+  "vector_summary": {
+    "legal_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\legal_texts",
+    "vector_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\vector_db",
+    "json_files": [
+      "foreign_exchange_act_1999.json",
+      "THE_AADHAAR_ACT_2016.json",
+      "THE_ARBITRATION_AND_CONCILIATION_ACT_1996.json",
+      "THE_COMPANIES_ACT_2013.json",
+      "THE_CONSUMER_PROTECTION_ACT_2019.json",
+      "The_Digital_Personal_Data_Protection_Act_2023.json",
+      "THE_INDIAN_CONTRACT_ACT_1872.json",
+      "THE_INFORMATION_TECHNOLOGY_ACT_2000.json",
+      "THE_PREVENTION_OF_MONEY_LAUNDERING_ACT_2002.json",
+      "The_Securities_and_Exchange_Board_of_India_Act_1992.json"
+    ],
+    "chunks_indexed": 1971,
+    "skipped_sections": 0,
+    "index_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\vector_db\\legal_index.faiss",
+    "metadata_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\demo_subset\\vector_db\\metadata.json"
+  }
+}

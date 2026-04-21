@@ -1,0 +1,1360 @@
+[
+  {
+    "rule_id": "ITACT_84",
+    "law_name": "It Act",
+    "related_section": "84",
+    "requirement": "No suit, prosecution or other legal proceeding shall lie against the Central Government; the State Government; the Controller o any person acting on behalf of him; and adjudicating officers for anything which is in good faith done or intended to be done in pursuance of this Act or any rule, regulation or order made thereunder.",
+    "violation_condition": "Any legal proceeding initiated against the Central Government, State Government, Controller, or adjudicating officers without a legitimate reason",
+    "penalty": "No penalty specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_84B_1",
+    "law_name": "It Act",
+    "related_section": "84B",
+    "requirement": "Abetment of an offence shall be punished with the punishment provided for the offence under this Act.",
+    "violation_condition": "The act abetted is committed in consequence of the abetment, and no express provision is made by this Act for the punishment of such abetment.",
+    "penalty": "Punishment provided for the offence under this Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "IT_ACT_84C_1",
+    "law_name": "It Act",
+    "related_section": "84C",
+    "requirement": "Attempt to commit an offence punishable by this Act or cause such an offence to be committed.",
+    "violation_condition": "Any act towards the commission of the offence is done, and no express provision is made for the punishment of such attempt.",
+    "penalty": {
+      "imprisonment": true,
+      "fine": true
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_1_1",
+    "law_name": "It Act",
+    "related_section": "1",
+    "requirement": "The subscriber's signature shall be done by e-authentication technique which key is facilitated by a trusted third party.",
+    "violation_condition": "Failure to use e-authentication technique for signature or lack of verification of subscriber identity.",
+    "penalty": "As per the It Act, 1999",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_5_1",
+    "law_name": "It Act",
+    "related_section": "5",
+    "requirement": "Information or matter shall be authenticated by affixing electronic signature in the manner prescribed by the Central Government.",
+    "violation_condition": "If information or matter is not authenticated by means of electronic signature in the prescribed manner.",
+    "penalty": "Not specified",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_6_1",
+    "law_name": "It Act",
+    "related_section": "6",
+    "requirement": "Provide information called for and comply with directions from the agency.",
+    "violation_condition": "Fails to provide information or comply with direction.",
+    "penalty": {
+      "type": "Imprisonment/Fine",
+      "term": "Up to 1 year",
+      "amount": "Up to \u20b91 crore"
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_7_1",
+    "law_name": "It Act",
+    "related_section": "7",
+    "requirement": "Retention of documents, records or information in electronic form must be as per express provisions of law.",
+    "violation_condition": "Any attempt to retain documents, records or information in electronic form without explicit provision by law is considered a violation.",
+    "penalty": "As prescribed by the It Act",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_8_1",
+    "law_name": "It Act",
+    "related_section": "8",
+    "requirement": "A court shall only take cognizance of an offence under this section if a complaint is made by an authorized officer.",
+    "violation_condition": "The court takes cognizance of an offence without receiving a complaint from an authorized officer.",
+    "penalty": "Not specified in the law",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_12_1",
+    "law_name": "It Act",
+    "related_section": 12,
+    "requirement": "Acknowledge receipt of electronic record by any communication or conduct sufficient to indicate receipt.",
+    "violation_condition": "Failure to acknowledge receipt of electronic record",
+    "penalty": "None specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_12_2",
+    "law_name": "It Act",
+    "related_section": 12,
+    "requirement": "Acknowledge receipt of electronic record to make it binding on the originator.",
+    "violation_condition": "No acknowledgment received by the originator",
+    "penalty": "Electronic record deemed never sent",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_12_3",
+    "law_name": "It Act",
+    "related_section": 12,
+    "requirement": "Acknowledge receipt of electronic record within a reasonable time or specify a time limit.",
+    "violation_condition": "No acknowledgment received by the originator within specified/reasonable time",
+    "penalty": "Treat electronic record as though it has never been sent",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT13_1",
+    "law_name": "It Act",
+    "related_section": 13,
+    "requirement": "Despatch of electronic record occurs when it enters a computer resource outside the control of the originator.",
+    "violation_condition": "Originator fails to ensure despatch of electronic record outside their control.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT13_2a",
+    "law_name": "It Act",
+    "related_section": 13,
+    "requirement": "Receipt of electronic record occurs when it enters the designated computer resource.",
+    "violation_condition": "Addressee fails to designate a computer resource for receiving electronic records.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT13_2b",
+    "law_name": "It Act",
+    "related_section": 13,
+    "requirement": "Receipt of electronic record occurs when it enters the computer resource of the addressee.",
+    "violation_condition": "Addressee fails to designate a computer resource or specify timings for receiving electronic records.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT13_3",
+    "law_name": "It Act",
+    "related_section": 13,
+    "requirement": "Electronic record is deemed to be despatched at the originator's place of business and received at the addressee's place of business.",
+    "violation_condition": "Originator or addressee fails to comply with deemed despatch and receipt rules.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "SER_001",
+    "law_name": "It Act",
+    "related_section": "14",
+    "requirement": "A security procedure applied to an electronic record at a specific point of time must be deemed as a secure electronic record until the time of verification.",
+    "violation_condition": "If any security procedure is not applied or is compromised after the specific point of time, it shall be considered a violation.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ES-001",
+    "law_name": "It Act",
+    "related_section": "15",
+    "requirement": "An electronic signature shall be deemed to be a secure electronic signature if:",
+    "violation_condition": "The signature creation data was not under the exclusive control of the signatory at the time of affixing the signature, or another person had access to the signature creation data.",
+    "penalty": "As prescribed by law",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_16_1",
+    "law_name": "It Act",
+    "related_section": "16",
+    "requirement": "The Central Government shall prescribe security procedures and practices for purposes of sections 14 and 15.",
+    "violation_condition": "Failure to prescribe security procedures and practices as required by the Central Government.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Exercising supervision over the activities of the Certifying Authorities",
+    "violation_condition": "Failure to exercise supervision over the activities of the Certifying Authorities",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Certifying public keys of the Certifying Authorities",
+    "violation_condition": "Failure to certify public keys of the Certifying Authorities",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 3,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Laying down the standards to be maintained by the Certifying Authorities",
+    "violation_condition": "Failure to lay down the standards to be maintained by the Certifying Authorities",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 4,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the qualifications and experience which employees of the Certifying Authority should possess",
+    "violation_condition": "Failure to specify the qualifications and experience which employees of the Certifying Authority should possess",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 5,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the conditions subject to which the Certifying Authorities shall conduct their business",
+    "violation_condition": "Failure to specify the conditions subject to which the Certifying Authorities shall conduct their business",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 6,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the contents of written, printed or visual materials and advertisements that may be distributed or used in respect of a Certificate and the public key",
+    "violation_condition": "Failure to specify the contents of written, printed or visual materials and advertisements that may be distributed or used in respect of a Certificate and the public key",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 7,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the form and content of a Certificate and the key",
+    "violation_condition": "Failure to specify the form and content of a Certificate and the key",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 8,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the form and manner in which accounts shall be maintained by the Certifying Authorities",
+    "violation_condition": "Failure to specify the form and manner in which accounts shall be maintained by the Certifying Authorities",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 9,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the terms and conditions subject to which auditors may be appointed and the remuneration to be paid to them",
+    "violation_condition": "Failure to specify the terms and conditions subject to which auditors may be appointed and the remuneration to be paid to them",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 10,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Facilitating the establishment of any electronic system by a Certifying Authority either solely or jointly with other Certifying Authorities and regulation of such systems",
+    "violation_condition": "Failure to facilitate the establishment of any electronic system by a Certifying Authority either solely or jointly with other Certifying Authorities and regulation of such systems",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 11,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Specifying the manner in which the Certifying Authorities shall conduct their dealings with the subscribers",
+    "violation_condition": "Failure to specify the manner in which the Certifying Authorities shall conduct their dealings with the subscribers",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 12,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Resolving any conflict of interests between the Certifying Authorities and the subscribers",
+    "violation_condition": "Failure to resolve any conflict of interests between the Certifying Authorities and the subscribers",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 13,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Laying down the duties of the Certifying Authorities",
+    "violation_condition": "Failure to lay down the duties of the Certifying Authorities",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 14,
+    "law_name": "It Act",
+    "related_section": "18",
+    "requirement": "Maintaining a data base containing the disclosure record of every Certifying Authority containing such particulars as may be specified by regulations, which shall be accessible to public",
+    "violation_condition": "Failure to maintain a data base containing the disclosure record of every Certifying Authority containing such particulars as may be specified by regulations, which shall be accessible to public",
+    "penalty": "Fine up to \u20b950,000 or imprisonment for a term not exceeding 3 years",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_19_1",
+    "law_name": "It Act",
+    "related_section": "19",
+    "requirement": "The Controller may recognise any foreign Certifying Authority as a Certifying Authority for the purposes of this Act, subject to conditions and restrictions specified by regulations.",
+    "violation_condition": "Failure to obtain previous approval of the Central Government or notification in the Official Gazette before recognising a foreign Certifying Authority.",
+    "penalty": "None",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_19_2",
+    "law_name": "It Act",
+    "related_section": "19",
+    "requirement": "A Certificate issued by a recognised Certifying Authority shall be valid for the purposes of this Act.",
+    "violation_condition": "Issuance of a Certificate by an unrecognised Certifying Authority.",
+    "penalty": "None",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_19_3",
+    "law_name": "It Act",
+    "related_section": "19",
+    "requirement": "The Controller may revoke the recognition of a Certifying Authority if it has contravened any conditions and restrictions subject to which it was granted recognition.",
+    "violation_condition": "Failure to comply with conditions and restrictions by a recognised Certifying Authority.",
+    "penalty": "Revocation of recognition",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "21",
+    "requirement": "Every application for issue of a licence shall be in such form as may be prescribed by the Central Government.",
+    "violation_condition": "If the application is not in the prescribed form.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "21",
+    "requirement": "Every application for issue of a licence shall be accompanied by a certification practice statement.",
+    "violation_condition": "If the application is not accompanied by a certification practice statement.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 3,
+    "law_name": "It Act",
+    "related_section": "21",
+    "requirement": "Every application for issue of a licence shall be accompanied by a statement including the procedures with respect to identification of the applicant.",
+    "violation_condition": "If the application does not include the procedures with respect to identification of the applicant.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 4,
+    "law_name": "It Act",
+    "related_section": "21",
+    "requirement": "Every application for issue of a licence shall be accompanied by a statement including the payment of such fees, not exceeding twenty-five thousand rupees as may be prescribed by the Central Government.",
+    "violation_condition": "If the application does not include the payment of such fees, or if the fee exceeds twenty-five thousand rupees.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 5,
+    "law_name": "It Act",
+    "related_section": "21",
+    "requirement": "Every application for issue of a licence shall be accompanied by such other documents, as may be prescribed by the Central Government.",
+    "violation_condition": "If the application does not include all the required documents.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "22",
+    "requirement": "Every application for issue of a licence shall be in such form as may be prescribed by the Central Government.",
+    "violation_condition": "If the application is not in the prescribed form.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "22",
+    "requirement": "Every application for issue of a licence shall be accompanied by a certification practice statement.",
+    "violation_condition": "If the application is not accompanied by a certification practice statement.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 3,
+    "law_name": "It Act",
+    "related_section": "22",
+    "requirement": "Every application for issue of a licence shall be accompanied by a statement including the procedures with respect to identification of the applicant.",
+    "violation_condition": "If the application is not accompanied by a statement including the procedures with respect to identification of the applicant.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 4,
+    "law_name": "It Act",
+    "related_section": "22",
+    "requirement": "Every application for issue of a licence shall be accompanied by a statement including the payment of such fees, not exceeding twenty-five thousand rupees as may be prescribed by the Central Government.",
+    "violation_condition": "If the application is not accompanied by a statement including the payment of such fees.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 5,
+    "law_name": "It Act",
+    "related_section": "22",
+    "requirement": "Every application for issue of a licence shall be accompanied by such other documents as may be prescribed by the Central Government.",
+    "violation_condition": "If the application is not accompanied by the required documents.",
+    "penalty": "As per the It Act, 2023",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT23",
+    "law_name": "It Act",
+    "related_section": "23",
+    "requirement": "Licence renewal must be accompanied by fees not exceeding \u20b95,000.",
+    "violation_condition": "Failure to renew licence with prescribed fees within 45 days of expiry date.",
+    "penalty": "Prescribed fee amount (\u20b95,000) or as per applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_24_1",
+    "law_name": "It Act",
+    "related_section": "24",
+    "requirement": "Grant or reject an application after providing a reasonable opportunity to present the case.",
+    "violation_condition": "Rejecting an application without giving the applicant a reasonable opportunity to present their case.",
+    "penalty": "Not specified in this section, but may be subject to other penalties under the It Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "25",
+    "requirement": "Certifying Authority must provide accurate and truthful information in application for licence issue or renewal.",
+    "violation_condition": "(a) that a Certifying Authority has made a statement which is incorrect or false in material particulars;",
+    "penalty": "Revocation of licence",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "25",
+    "requirement": "Certifying Authority must comply with terms and conditions subject to which the licence was granted.",
+    "violation_condition": "(b) failed to comply with the terms and conditions subject to which the licence was granted;",
+    "penalty": "Revocation of licence",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 3,
+    "law_name": "It Act",
+    "related_section": "25",
+    "requirement": "Certifying Authority must maintain procedures and standards specified in section 30.",
+    "violation_condition": "(c) failed to maintain the procedures and standards specified in section 30;",
+    "penalty": "Revocation of licence",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 4,
+    "law_name": "It Act",
+    "related_section": "25",
+    "requirement": "Certifying Authority must comply with provisions of this Act, rule, regulation or order made thereunder.",
+    "violation_condition": "contravened any provisions of this Act, rule, regulation Or order made thereunder;",
+    "penalty": "Revocation of licence",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 5,
+    "law_name": "It Act",
+    "related_section": "25",
+    "requirement": "Controller must give reasonable opportunity to Certifying Authority to show cause against proposed revocation.",
+    "violation_condition": "Provided that no licence shall be revoked unless the Certifying Authority has been given a reasonable opportunity of showing cause against the proposed revocation;",
+    "penalty": "None",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": 6,
+    "law_name": "It Act",
+    "related_section": "25",
+    "requirement": "Controller may suspend licence pending completion of enquiry ordered by him.",
+    "violation_condition": "(2) The Controller may, if he has reasonable cause to believe that there is any ground for revoking & licence under sub-section (1), by order suspend such licence pending the completion of any enquiry ordered by him;",
+    "penalty": "Suspension of licence",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_26_1",
+    "law_name": "It Act",
+    "related_section": "26",
+    "requirement": "Publish notice of suspension or revocation of Certifying Authority's licence in the data base maintained by the Controller.",
+    "violation_condition": "Failure to publish notice of suspension or revocation in the data base.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_26_2",
+    "law_name": "It Act",
+    "related_section": "26",
+    "requirement": "Publish notice of suspension or revocation in all specified repositories.",
+    "violation_condition": "Failure to publish notice of suspension or revocation in one or more specified repositories.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_26_3",
+    "law_name": "It Act",
+    "related_section": "26",
+    "requirement": "Make the data base containing the notice of suspension or revocation available through a web site accessible round the clock.",
+    "violation_condition": "Failure to make the data base containing the notice of suspension or revocation available through a web site accessible round the clock.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_26_4",
+    "law_name": "It Act",
+    "related_section": "26",
+    "requirement": "Publicise the contents of data base in electronic or other media, if necessary.",
+    "violation_condition": "Failure to publicise the contents of data base in electronic or other media, if necessary.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "28",
+    "requirement": "The Controller or any officer authorized by him shall take up for investigation any contravention of the provisions of this Act, rules or regulations made thereunder.",
+    "violation_condition": "Any contravention of the provisions of this Act, rules or regulations made thereunder",
+    "penalty": "Not specified",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_29_1",
+    "law_name": "It Act",
+    "related_section": "29",
+    "requirement": "The Controller or authorized person may access any computer system, apparatus, data, or material connected with such system for searching or causing a search to obtain information or data.",
+    "violation_condition": "Reasonable cause to suspect contravention of Chapter provisions",
+    "penalty": "Not specified",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_29_2",
+    "law_name": "It Act",
+    "related_section": "29",
+    "requirement": "The Controller or authorized person may direct any person in charge of or concerned with the operation of computer system, data apparatus, or material to provide reasonable technical and other assistance.",
+    "violation_condition": "Failure to comply with direction",
+    "penalty": "Not specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT30",
+    "law_name": "It Act",
+    "related_section": "30",
+    "requirement": "Every Certifying Authority shall ensure that every person employed or otherwise engaged by it complies, in the course of his employment Or engagement, with the provisions of this Act, rules, regulations and orders made thereunder:",
+    "violation_condition": "Failure to comply with the requirement",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_32",
+    "law_name": "It Act",
+    "related_section": "32",
+    "requirement": "Display licence at a conspicuous place of the premises in which it carries on its business.",
+    "violation_condition": "Failure to display licence at a conspicuous place of the premises in which it carries on its business.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "33",
+    "requirement": "Every Certifying Authority whose licence is suspended or revoked shall immediately after such suspension or revocation, surrender the licence to the Controller.",
+    "violation_condition": "Where any Certifying Authority fails to surrender a licence under sub-section (1)",
+    "penalty": "liable to penalty which may extend to five lakh rupees",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "CA_34_1",
+    "law_name": "It Act",
+    "related_section": "34",
+    "requirement": "Disclose Certificate and certification practice statement, notice of revocation/suspension, and any fact that affects reliability or performance.",
+    "violation_condition": "Failure to disclose relevant information in the manner specified by regulations.",
+    "penalty": "Penalties as prescribed under the It Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "CA_34_2a",
+    "law_name": "It Act",
+    "related_section": "34",
+    "requirement": "Notify affected parties of any event or situation that may affect integrity of computer system.",
+    "violation_condition": "Failure to notify affected parties in a timely manner.",
+    "penalty": "Penalties as prescribed under the It Act",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "CA_34_2b",
+    "law_name": "It Act",
+    "related_section": "34",
+    "requirement": "Act in accordance with certification practice statement to deal with event or situation.",
+    "violation_condition": "Failure to follow procedure specified in certification practice statement.",
+    "penalty": "Penalties as prescribed under the It Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITA_36_1",
+    "law_name": "It Act",
+    "related_section": "36",
+    "requirement": "A Certifying Authority must certify that it has complied with the provisions of this Act and the rules and regulations made thereunder.",
+    "violation_condition": "The Certifying Authority fails to certify compliance with the provisions of this Act and the rules and regulations made thereunder.",
+    "penalty": "Imprisonment for a term which may extend to one year, or fine which may extend to twenty-five thousand rupees, or both",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITA_36_2",
+    "law_name": "It Act",
+    "related_section": "36",
+    "requirement": "A Certifying Authority must publish the Digital Signature Certificate or otherwise make it available to such person relying on it and the subscriber has accepted it.",
+    "violation_condition": "The Certifying Authority fails to publish the Digital Signature Certificate or make it available to the person relying on it, or the subscriber does not accept the certificate.",
+    "penalty": "Imprisonment for a term which may extend to one year, or fine which may extend to twenty-five thousand rupees, or both",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "37",
+    "requirement": "A Digital Signature Certificate should be suspended in public interest.",
+    "violation_condition": "Suspension of Digital Signature Certificate for more than 15 days without giving the subscriber an opportunity to be heard.",
+    "penalty": "Not specified",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "37",
+    "requirement": "A Digital Signature Certificate shall not be suspended for a period exceeding fifteen days unless the subscriber has been given an opportunity of being heard in the matter.",
+    "violation_condition": "Suspension of Digital Signature Certificate without giving the subscriber an opportunity to be heard.",
+    "penalty": "Not specified",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 3,
+    "law_name": "It Act",
+    "related_section": "37",
+    "requirement": "On suspension of a Digital Signature Certificate under this section, the Certifying Authority shall communicate the same to the subscriber.",
+    "violation_condition": "Failure to notify the subscriber upon suspension of their Digital Signature Certificate.",
+    "penalty": "Not specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_39_1",
+    "law_name": "It Act",
+    "related_section": "39",
+    "requirement": "Publish notice of suspension or revocation in the repository specified in the Digital Signature Certificate for publication of such notice.",
+    "violation_condition": "Failure to publish notice of suspension or revocation in the repository specified in the Digital Signature Certificate for publication of such notice.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_39_2",
+    "law_name": "It Act",
+    "related_section": "39",
+    "requirement": "Publish notices of suspension or revocation in all repositories specified, if multiple repositories are specified.",
+    "violation_condition": "Failure to publish notices of suspension or revocation in all repositories specified, if multiple repositories are specified.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_40_1",
+    "law_name": "It Act",
+    "related_section": "40",
+    "requirement": "A subscriber shall generate a new key pair by applying the security procedure after accepting a Digital Signature Certificate.",
+    "violation_condition": "If a subscriber fails to generate a new key pair as required.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_41_1",
+    "law_name": "It Act",
+    "related_section": "41",
+    "requirement": "A Digital Signature Certificate shall be generated in accordance with security procedures and its public key shall correspond to the private key of the subscriber.",
+    "violation_condition": "If a Digital Signature Certificate is not generated in accordance with security procedures or its public key does not correspond to the private key of the subscriber.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_42_1",
+    "law_name": "It Act",
+    "related_section": "42",
+    "requirement": "Every subscriber shall exercise reasonable care to retain control of the private key corresponding to the public key listed in his Digital Signature Certificate and take all steps to prevent its disclosure.",
+    "violation_condition": "The private key corresponding to the public key listed in the Digital Signature Certificate has been compromised without notification to the Certifying Authority",
+    "penalty": "Liability until notification of compromise is made to the Certifying Authority",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_42_2",
+    "law_name": "It Act",
+    "related_section": "42",
+    "requirement": "If the private key corresponding to the public key listed in the Digital Signature Certificate has been compromised, then, the subscriber shall communicate the same without any delay to the Certifying Authority",
+    "violation_condition": "Failure to notify the Certifying Authority of a compromised private key within a reasonable timeframe",
+    "penalty": "Liability for non-compliance with notification requirements",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "44",
+    "requirement": "Furnish any document, return or report to the Controller or the Certifying Authority",
+    "violation_condition": "fails to furnish the same",
+    "penalty": {
+      "amount": 1500000,
+      "type": "Fixed"
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "44",
+    "requirement": "File any return or furnish any information, books or other documents within the time specified therefor in the regulations",
+    "violation_condition": "fails to file return or furnish the same within the time specified therefor in the regulations",
+    "penalty": {
+      "amount": 50000,
+      "type": "Daily"
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": 3,
+    "law_name": "It Act",
+    "related_section": "44",
+    "requirement": "Maintain books of account or records",
+    "violation_condition": "fails to maintain the same",
+    "penalty": {
+      "amount": 100000,
+      "type": "Daily"
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_45_1",
+    "law_name": "It Act",
+    "related_section": "45",
+    "requirement": "Compliance with rules, regulations, directions or orders made under this Act",
+    "violation_condition": "Contravention of any '[rules, regulations, directions or orders] made under this Act, for the contravention of which no penalty has been separately provided'",
+    "penalty": "5 [penalty not exceeding one lakh rupees, in addition to compensation to the person affected by such contravention not exceeding ten lakh rupees]",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_45_2",
+    "law_name": "It Act",
+    "related_section": "45",
+    "requirement": "Compliance with rules, regulations, directions or orders made under this Act",
+    "violation_condition": "Contravention of any '[rules, regulations, directions or orders] made under this Act, for the contravention of which no penalty has been separately provided'",
+    "penalty": "One lakh rupees (by an intermediary, company or body corporate)",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_45_3",
+    "law_name": "It Act",
+    "related_section": "45",
+    "requirement": "Compliance with rules, regulations, directions or orders made under this Act",
+    "violation_condition": "Contravention of any '[rules, regulations, directions or orders] made under this Act, for the contravention of which no penalty has been separately provided'",
+    "penalty": "One lakh rupees (by any other person)",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_46_1",
+    "law_name": "It Act",
+    "related_section": "46",
+    "requirement": "The adjudicating officer shall possess qualification and experience.",
+    "violation_condition": "If the adjudicating officer does not possess qualification and experience.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "TDSAT_48",
+    "law_name": "It Act",
+    "related_section": "48",
+    "requirement": "The Telecom Disputes Settlement and Appellate Tribunal shall be established under section 14 of the Telecom Regulatory Authority of India Act, 1997.",
+    "violation_condition": "Failure to establish the Telecom Disputes Settlement and Appellate Tribunal as required by law.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_2_1",
+    "law_name": "It Act",
+    "related_section": "(2)",
+    "requirement": "An officer other than a police officer shall take or send the person arrested before a magistrate having jurisdiction in the case or before the officer-in-charge of a police station without unnecessary delay.",
+    "violation_condition": "Failure to comply with the requirement within an unreasonable time frame",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_3",
+    "law_name": "It Act",
+    "related_section": "(3)",
+    "requirement": "The provisions of the Code of Criminal Procedure, 1974 shall apply in relation to any entry, search or arrest made under this section.",
+    "violation_condition": "Failure to comply with the provisions of the Code of Criminal Procedure, 1974",
+    "penalty": "As per the Code of Criminal Procedure, 1974",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_1",
+    "law_name": "It Act",
+    "related_section": "(1)",
+    "requirement": "The Appellate Tribunal shall not be bound by the procedure laid down by the Code of Civil Procedure, 1908 (5 of 1908.",
+    "violation_condition": "Failure to follow the principles of natural justice and/or failure to regulate its own procedure including the place at which it shall have its sittings",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_60",
+    "law_name": "It Act",
+    "related_section": 60,
+    "requirement": "The provisions of the Limitation Act; 1963 (36 of 1963) shall apply to an appeal made to the [Appellate Tribunal]",
+    "violation_condition": "Failure to comply with the provisions of the Limitation Act in appealing to the [Appellate Tribunal]",
+    "penalty": "As per the Limitation Act, 1963 (36 of 1963)",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_61_1",
+    "law_name": "It Act",
+    "related_section": 61,
+    "requirement": "No court shall have jurisdiction to entertain any suit or proceeding in respect of any matter which an adjudicating officer appointed under this Act is empowered by or under this Act to determine.",
+    "violation_condition": "Any court or authority grants an injunction in respect of any action taken or to be taken in pursuance of any power conferred by or under this Act.",
+    "penalty": "Not specified",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_63_Z",
+    "law_name": "It Act",
+    "related_section": 63,
+    "requirement": "Any contravention under this Act may be compounded by the Controller or authorized officer.",
+    "violation_condition": "Contravention of any provision under this Act",
+    "penalty": "Maximum amount of penalty which may be imposed under this Act for the contravention so compounded",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_64_1",
+    "law_name": "It Act",
+    "related_section": 64,
+    "requirement": "Penalties or compensation awarded under this Act must be paid in full.",
+    "violation_condition": "If the penalty is not paid, it shall be recovered as an arrear of land revenue.",
+    "penalty": "Recovery of unpaid penalty as an arrear of land revenue",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_66_1",
+    "law_name": "It Act",
+    "related_section": "66",
+    "requirement": "Do not commit or conspire to commit cyber terrorism.",
+    "violation_condition": "Committing or conspiring to commit cyber terrorism.",
+    "penalty": "Imprisonment which may extend to imprisonment for life.",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_67",
+    "law_name": "It Act",
+    "related_section": "67",
+    "requirement": "Do not publish or transmit any material that is lascivious, appeals to the prurient interest, or tends to deprave and corrupt persons.",
+    "violation_condition": "Publishing or transmitting any material that meets the above criteria.",
+    "penalty": {
+      "first_conviction": {
+        "imprisonment": "up to 3 years",
+        "fine": "up to \u20b95 lakh"
+      },
+      "second_or_subsequent_conviction": {
+        "imprisonment": "up to 5 years",
+        "fine": "up to \u20b910 lakh"
+      }
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_67B_1",
+    "law_name": "It Act",
+    "related_section": "67B",
+    "requirement": "Do not publish, transmit, or cause to be published or transmitted material in any electronic form that depicts children engaged in sexually explicit acts or conduct.",
+    "violation_condition": "Publishing, transmitting, or causing to be published or transmitted material in any electronic form that depicts children engaged in sexually explicit acts or conduct.",
+    "penalty": {
+      "first_conviction": {
+        "imprisonment": "up to 5 years",
+        "fine": "up to \u20b910 lakh"
+      },
+      "second_or_subsequent_conviction": {
+        "imprisonment": "up to 7 years",
+        "fine": "up to \u20b910 lakh"
+      }
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_67B_2",
+    "law_name": "It Act",
+    "related_section": "67B",
+    "requirement": "Do not create, collect, seek, browse, download, advertise, promote, exchange, or distribute material in any electronic form that depicts children in obscene, indecent, or sexually explicit manner.",
+    "violation_condition": "Creating, collecting, seeking, browsing, downloading, advertising, promoting, exchanging, or distributing material in any electronic form that depicts children in obscene, indecent, or sexually explicit manner.",
+    "penalty": {
+      "first_conviction": {
+        "imprisonment": "up to 5 years",
+        "fine": "up to \u20b910 lakh"
+      },
+      "second_or_subsequent_conviction": {
+        "imprisonment": "up to 7 years",
+        "fine": "up to \u20b910 lakh"
+      }
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_67B_3",
+    "law_name": "It Act",
+    "related_section": "67B",
+    "requirement": "Do not cultivate, entice, or induce children to online relationships with one or more children for and on sexually explicit acts or in a manner that may offend a reasonable adult.",
+    "violation_condition": "Cultivating, enticing, or inducing children to online relationships with one or more children for and on sexually explicit acts or in a manner that may offend a reasonable adult.",
+    "penalty": {
+      "first_conviction": {
+        "imprisonment": "up to 5 years",
+        "fine": "up to \u20b910 lakh"
+      },
+      "second_or_subsequent_conviction": {
+        "imprisonment": "up to 7 years",
+        "fine": "up to \u20b910 lakh"
+      }
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_67B_4",
+    "law_name": "It Act",
+    "related_section": "67B",
+    "requirement": "Do not facilitate abusing children online or record in any electronic form own abuse or that of others pertaining to sexually explicit acts with children.",
+    "violation_condition": "Facilitating abusing children online or recording in any electronic form own abuse or that of others pertaining to sexually explicit acts with children.",
+    "penalty": {
+      "first_conviction": {
+        "imprisonment": "up to 5 years",
+        "fine": "up to \u20b910 lakh"
+      },
+      "second_or_subsequent_conviction": {
+        "imprisonment": "up to 7 years",
+        "fine": "up to \u20b910 lakh"
+      }
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_68_1",
+    "law_name": "It Act",
+    "related_section": "68",
+    "requirement": "Ensure compliance with provisions of this Act, rules or regulations made thereunder.",
+    "violation_condition": "Intentionally or knowingly fails to comply with any order under subsection (2)",
+    "penalty": "Up to 25 lakh rupees",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_69_1",
+    "law_name": "It Act",
+    "related_section": "69",
+    "requirement": "The Central Government or a State Government may intercept, monitor, or decrypt information generated, transmitted, received, or stored in any computer resource if satisfied that it is necessary and expedient to do so.",
+    "violation_condition": "Failure to comply with the order of the agency referred to in sub-section (7) by not extending all facilities and technical assistance to provide access to or secure access to the computer resource generating, transmitting, receiving, or storing such information.",
+    "penalty": "As prescribed by law",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_69_2",
+    "law_name": "It Act",
+    "related_section": "69",
+    "requirement": "The procedure and safeguards for interception, monitoring, or decryption shall be prescribed.",
+    "violation_condition": "Failure to comply with the prescribed procedure and safeguards for interception, monitoring, or decryption.",
+    "penalty": "As prescribed by law",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_70B_001",
+    "law_name": "It Act",
+    "related_section": "70B",
+    "requirement": "The agency shall perform its functions and duties in a specific manner.",
+    "violation_condition": "Failure to perform functions and duties in the specified manner.",
+    "penalty": "Imprisonment for up to 3 years or fine of up to \u20b950,000 or both",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_71",
+    "law_name": "It Act",
+    "related_section": "71",
+    "requirement": "No misrepresentation or suppression of material facts to/from Controller/Certifying Authority for obtaining licence/certificate.",
+    "violation_condition": "Making any misrepresentation or suppressing any material fact from the Controller or the Certifying Authority for obtaining any licence or Certificate, as the case may be.",
+    "penalty": {
+      "fine": 100000,
+      "imprisonment": 2
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_72_1",
+    "law_name": "It Act",
+    "related_section": "72",
+    "requirement": "Obtain consent before accessing and disclosing electronic records, books, registers, correspondence, information, documents or other materials.",
+    "violation_condition": "Disclosure of electronic record, book, register, correspondence, information, document or other material without the consent of the person concerned.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_73_1",
+    "law_name": "It Act",
+    "related_section": "73",
+    "requirement": "No person shall publish an electronic signature Certificate or make it available to another person without verifying the authenticity of the Certifying Authority, subscriber, and certificate status.",
+    "violation_condition": [
+      {
+        "condition": "The Certifying Authority listed in the certificate has not issued it",
+        "type": "knowledge"
+      },
+      {
+        "condition": "The subscriber listed in the certificate has not accepted it",
+        "type": "knowledge"
+      },
+      {
+        "condition": "The certificate has been revoked or suspended",
+        "type": "knowledge"
+      }
+    ],
+    "penalty": [
+      {
+        "type": "imprisonment",
+        "term": "up to 2 years"
+      },
+      {
+        "type": "fine",
+        "amount": "up to \u20b91 lakh"
+      },
+      {
+        "type": "both",
+        "imprisonment_term": "up to 2 years",
+        "fine_amount": "up to \u20b91 lakh"
+      }
+    ],
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT74",
+    "law_name": "It Act",
+    "related_section": "74",
+    "requirement": "Do not create, publish or make available a Certificate for any fraudulent or unlawful purpose.",
+    "violation_condition": "Knowingly creating, publishing or making available a Certificate for any fraudulent or unlawful purpose.",
+    "penalty": {
+      "imprisonment": {
+        "term": "up to 2 years"
+      },
+      "fine": {
+        "amount": "up to \u20b91 lakh"
+      }
+    },
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_75_1",
+    "law_name": "It Act",
+    "related_section": "75",
+    "requirement": "The provisions of this Act apply to any offence or contravention committed outside India by any person, regardless of nationality.",
+    "violation_condition": "Offence or contravention committed outside India involving a computer, computer system, or computer network located in India",
+    "penalty": "Applicable penalties under the It Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_76_1",
+    "law_name": "It Act",
+    "related_section": "76",
+    "requirement": "Any computer, computer system, floppies, compact disks, tape drives or any other accessories related thereto must comply with the provisions of this Act.",
+    "violation_condition": "If any provision of this Act, rules, orders or regulations made thereunder is contravened.",
+    "penalty": "Confiscation",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_76_2",
+    "law_name": "It Act",
+    "related_section": "76",
+    "requirement": "The person in whose possession, power or control of any such computer, computer system, floppies, compact disks, tape drives or any other accessories relating thereto is found must not be responsible for the contravention.",
+    "violation_condition": "If it is established that the person is responsible for the contravention.",
+    "penalty": "Alternative order authorized by this Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_77",
+    "law_name": "It Act",
+    "related_section": "77",
+    "requirement": "No compensation awarded, penalty imposed or confiscation made under this Act shall prevent the award of compensation or imposition of any other penalty or punishment under any other law for the time being in force.",
+    "violation_condition": "Awarding compensation, imposing penalty or confiscation under IT Act without considering other laws",
+    "penalty": "Imposition of additional penalties or punishments under other laws",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_77A_1",
+    "law_name": "It Act",
+    "related_section": "77A",
+    "requirement": "Courts of competent jurisdiction may compound offences, except those punishable by life imprisonment or a term exceeding three years.",
+    "violation_condition": "The accused is not liable to enhanced punishment or a different kind due to previous conviction.",
+    "penalty": "None specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_77B_1",
+    "law_name": "It Act",
+    "related_section": "77B",
+    "requirement": "Offences punishable with imprisonment of three years and above shall be cognizable.",
+    "violation_condition": "If an offence is punishable with imprisonment of three years and above, it shall be considered cognizable.",
+    "penalty": "Imprisonment for three years and above",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_77B_2",
+    "law_name": "It Act",
+    "related_section": "77B",
+    "requirement": "Offences punishable with imprisonment of three years shall be bailable.",
+    "violation_condition": "If an offence is punishable with imprisonment of three years, it shall be considered bailable.",
+    "penalty": "Imprisonment for three years",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_78",
+    "law_name": "It Act",
+    "related_section": "78",
+    "requirement": "A police officer not below the rank of Inspector shall investigate any offence under this Act.",
+    "violation_condition": "Failure to investigate an offence under this Act by a police officer not below the rank of Inspector.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_81_1",
+    "law_name": "It Act",
+    "related_section": "81",
+    "requirement": "The provisions of this Act shall",
+    "violation_condition": "Failure to comply with the provisions of this Act",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_81A_2",
+    "law_name": "It Act",
+    "related_section": "81A",
+    "requirement": "Notifications made by the Central Government under sub-section (1) must be laid before each House of Parliament for a total period of thirty days.",
+    "violation_condition": "If both Houses do not agree to make any modification in the notification or agree that the notification should not be made within the specified time frame.",
+    "penalty": "The notification shall have effect only in such modified form or be of no effect, as the case may be.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_82",
+    "law_name": "It Act",
+    "related_section": "82",
+    "requirement": "The Controller, Deputy Controller and Assistant Controllers shall be deemed to be public servants.",
+    "violation_condition": "Failure to comply with the requirement of treating the Controller, Deputy Controller and Assistant Controllers as public servants.",
+    "penalty": "As per Indian Penal Code (45 of 1860), Section 21",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "85",
+    "requirement": "Company officials must ensure that business conduct does not contravene provisions of this Act or rules made thereunder.",
+    "violation_condition": "A company commits a contravention without the knowledge or consent of its officials, or where officials fail to exercise due diligence to prevent such contravention.",
+    "penalty": "Company and responsible officials are liable for punishment",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 2,
+    "law_name": "It Act",
+    "related_section": "85",
+    "requirement": "Directors, managers, secretaries, or other officers of a company must not consent to or neglect their duties, allowing contraventions to occur.",
+    "violation_condition": "A director, manager, secretary, or other officer of a company consents to or is negligent in preventing a contravention of this Act or rules made thereunder.",
+    "penalty": "Director, manager, secretary, or other officer is liable for punishment",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_58",
+    "law_name": "It Act",
+    "related_section": "58",
+    "requirement": "Any other power of a civil court required to be prescribed",
+    "violation_condition": "Failure to prescribe powers of a civil court as required by law",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "CRA-001",
+    "law_name": "It Act",
+    "related_section": "88",
+    "requirement": "The Central Government shall constitute a Cyber Regulations Advisory Committee.",
+    "violation_condition": "Failure to constitute the Cyber Regulations Advisory Committee within a reasonable timeframe after the commencement of this Act.",
+    "penalty": "Imprisonment for up to 3 years and/or fine",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_89",
+    "law_name": "It Act",
+    "related_section": "89",
+    "requirement": "Regulations shall be modified or annulled only through successive sessions of both Houses, and any such modification or annulment shall not affect the validity of previous actions taken under the regulation.",
+    "violation_condition": "If a regulation is modified or annulled without following the prescribed procedure, it may be considered invalid.",
+    "penalty": "The penalty for violating this rule is not specified in the law, but it may be subject to other applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_90_1",
+    "law_name": "It Act",
+    "related_section": "90",
+    "requirement": "The State Government may make rules to carry out the provisions of this Act.",
+    "violation_condition": "Failure to comply with rule-making process",
+    "penalty": "None specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_90_2",
+    "law_name": "It Act",
+    "related_section": "90",
+    "requirement": "Rules may provide for electronic form of filing, issue, grant, receipt or payment under section 6(1)",
+    "violation_condition": "Failure to use approved electronic forms",
+    "penalty": "None specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_90_3",
+    "law_name": "It Act",
+    "related_section": "90",
+    "requirement": "Rules may provide for matters specified in section 6(2)",
+    "violation_condition": "Failure to comply with matters specified in section 6(2)",
+    "penalty": "None specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "ITACT_90_4",
+    "law_name": "It Act",
+    "related_section": "90",
+    "requirement": "Rules must be laid before each House of the State Legislature",
+    "violation_condition": "Failure to lay rules before the State Legislature",
+    "penalty": "None specified",
+    "risk_level": "Low"
+  },
+  {
+    "rule_id": "SL_2_1",
+    "law_name": "It Act",
+    "related_section": "THE SECOND SCHEDULE",
+    "requirement": "Use of e-authentication technique using Aadhaar or Authentication of an electronic record other for issuance of Digital Signature Certificate by Certifying Authority.",
+    "violation_condition": "Failure to use the specified e-authentication technique for issuing a Digital Signature Certificate.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "SL_2_2",
+    "law_name": "It Act",
+    "related_section": "THE SECOND SCHEDULE",
+    "requirement": "Use of asymmetric crypto system techniques for key pair-generation, storing of key pairs and creation of digital signature.",
+    "violation_condition": "Failure to use asymmetric crypto system techniques for key pair-generation, storing of key pairs and creation of digital signature.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "SL_2_3",
+    "law_name": "It Act",
+    "related_section": "THE SECOND SCHEDULE",
+    "requirement": "Certifying Authority shall offer trusted third party services to subscribers for issuance of Digital Signature Certificate.",
+    "violation_condition": "Failure to offer trusted third party services by Certifying Authority for issuance of Digital Signature Certificate.",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITC_2000_04_c",
+    "law_name": "It Act",
+    "related_section": "(c",
+    "requirement": "Digital Signature Certificate issuance by Certifying Authority shall be based on e-authentication, Form C of Schedule IV, digitally signed verified information from Aadhaar or other e-KYC services and electronic consent of Digital Signature Certificate applicant.",
+    "violation_condition": "Failure to comply with the requirement for digital signature certificate issuance",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "(e",
+    "requirement": "The security procedure for creating the subscriber's key pair and other e-KYC services shall be in accordance with the e-authentication guidelines issued by the Controller.",
+    "violation_condition": "Failure to comply with the e-authentication guidelines issued by the Controller",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": 1,
+    "law_name": "It Act",
+    "related_section": "(g",
+    "requirement": "Digital signature authentication must comply with Rules 3 to 12 of the Digital Signature (End entity) Rules, 2015.",
+    "violation_condition": "Failure to comply with digital signature authentication standards and procedures.",
+    "penalty": "As per applicable laws and regulations.",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT_1B",
+    "law_name": "It Act",
+    "related_section": "1(b)",
+    "requirement": "Identity verification of Digital Signature Certificate applicant shall be in accordance with the Identity Verification Guidelines issued by Controller from time-to-time.",
+    "violation_condition": "Failure to verify identity of Digital Signature Certificate applicant in accordance with the guidelines issued by the Controller",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "TTP_1",
+    "law_name": "It Act",
+    "related_section": "1(c)",
+    "requirement": "A trusted third party shall facilitate Identity verification of Digital Signature Certificate applicant.",
+    "violation_condition": "Failure to verify the identity of a Digital Signature Certificate applicant.",
+    "penalty": "Penalty as per Section 43 of the It Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "TTP_2",
+    "law_name": "It Act",
+    "related_section": "1(c)",
+    "requirement": "A trusted third party shall establish secure storage for subscriber to have sole control for creation and subsequent usage of subscriber's signature key by sole authentication of subscriber.",
+    "violation_condition": "Failure to ensure secure storage of a subscriber's signature key or unauthorized access to the key.",
+    "penalty": "Penalty as per Section 43 of the It Act",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "TTP_3",
+    "law_name": "It Act",
+    "related_section": "1(c)",
+    "requirement": "A trusted third party shall facilitate key pair-generation; secure storage of subscriber's signature key and facilitate signature creation functions.",
+    "violation_condition": "Failure to generate a valid key pair, store the signature key securely, or create digital signatures.",
+    "penalty": "Penalty as per Section 43 of the It Act",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "TTP_4",
+    "law_name": "It Act",
+    "related_section": "1(c)",
+    "requirement": "A trusted third party shall facilitate the submission of DSC application form and certificate signing request to the Certifying Authority for issuing a Digital Signature Certificate to the DSC applicant.",
+    "violation_condition": "Failure to submit a valid DSC application form or certificate signing request to the Certifying Authority.",
+    "penalty": "Penalty as per Section 43 of the It Act",
+    "risk_level": "Medium"
+  },
+  {
+    "rule_id": "ITACT-E-001",
+    "law_name": "It Act",
+    "related_section": "e",
+    "requirement": "The manner and requirements for authentication and storage of keys shall be as issued by the Controller from time to time under e-authentication guidelines.",
+    "violation_condition": "Failure to comply with the Controller's guidelines on key authentication and storage",
+    "penalty": "Imprisonment up to 3 years or fine up to \u20b9500,000 or both",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITACT_G_001",
+    "law_name": "It Act",
+    "related_section": "g",
+    "requirement": "The security procedure for creating the subscriber's key pair shall be in accordance with the e-authentication guidelines issued by the Controller.",
+    "violation_condition": "Failure to follow the prescribed security procedure for creating the subscriber's key pair.",
+    "penalty": "Imprisonment up to 3 years and/or fine up to \u20b9500,000",
+    "risk_level": "High"
+  },
+  {
+    "rule_id": "ITCA_6_H",
+    "law_name": "It Act",
+    "related_section": "h",
+    "requirement": "Comply with standards referred to in Rule 6 of the Information Technology (Certifying Authorities) Rules, 2000 for certification function of public key of Digital Signature Certificate applicant.",
+    "violation_condition": "Failure to comply with standards related to certification function of public key of Digital Signature Certificate applicant",
+    "penalty": "As per applicable laws and regulations",
+    "risk_level": "Medium"
+  }
+]

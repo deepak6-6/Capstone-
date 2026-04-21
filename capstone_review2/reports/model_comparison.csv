@@ -1,0 +1,181 @@
+model,query_id,category,query,expected_law_code,expected_sections,top_law_code,top_section,act_match,section_hit_at_5,recall_at_5,recall_at_10,mrr,citation_correct,grounded_answer
+legacy_baseline,general_001,general,What section defines a valid contract under the Indian Contract Act?,CONTRACT_ACT,10,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_002,general,What does the Indian Contract Act say about who is competent to contract?,CONTRACT_ACT,11,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_003,general,Which provision explains fraud under the Indian Contract Act?,CONTRACT_ACT,17,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_004,general,What is the rule for compensation when a contract is broken?,CONTRACT_ACT,73,,23,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+legacy_baseline,general_005,general,Which section deals with compensation where a penalty is named in the contract?,CONTRACT_ACT,74,,724,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+legacy_baseline,general_006,general,What does the Transfer of Property Act say about transfer by ostensible owner?,TPA,41,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_007,general,Which provision covers transfer by an unauthorised person who later acquires interest in the property?,TPA,43,,70B,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+legacy_baseline,general_008,general,Where is sale of immovable property defined under the Transfer of Property Act?,TPA,54,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_009,general,Which section defines mortgage under the Transfer of Property Act?,TPA,58,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_010,general,What is the section for gift under the Transfer of Property Act?,TPA,122,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_011,general,Which section of the Registration Act requires compulsory registration of certain documents?,REGISTRATION_ACT,17,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_012,general,What does the Registration Act say about documents of which registration is optional?,REGISTRATION_ACT,18,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_013,general,Who can present documents for registration under the Registration Act?,REGISTRATION_ACT,32,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_014,general,What is the effect of non-registration of a required document under the Registration Act?,REGISTRATION_ACT,49,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_015,general,Which section discusses specific performance of contracts under the Specific Relief Act?,SPECIFIC_RELIEF_ACT,10,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_016,general,What contracts are not specifically enforceable under the Specific Relief Act?,SPECIFIC_RELIEF_ACT,14,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_017,general,Which section lists personal bars to relief in specific performance?,SPECIFIC_RELIEF_ACT,16,,57,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+legacy_baseline,general_018,general,What does Section 9 of the Code of Civil Procedure provide?,CPC,9,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_019,general,Which section of CPC deals with stay of suit?,CPC,10,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_020,general,Where is res judicata provided in the Code of Civil Procedure?,CPC,11,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_021,general,Which provision requires notice before filing a suit against the Government under CPC?,CPC,80,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_022,general,What are consumer definitions under the Consumer Protection Act 2019?,CONSUMER_ACT,2,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_023,general,Which section deals with jurisdiction of District Commission under the Consumer Protection Act 2019?,CONSUMER_ACT,34,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_024,general,How is a complaint filed before the District Commission under the Consumer Protection Act?,CONSUMER_ACT,35,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_025,general,Which section deals with the jurisdiction of the State Commission under the Consumer Protection Act?,CONSUMER_ACT,47,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_026,general,What is an arbitration agreement under the Arbitration and Conciliation Act?,ARBITRATION_ACT,7,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_027,general,Which section allows a judicial authority to refer parties to arbitration?,ARBITRATION_ACT,8,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_028,general,What provision deals with interim measures by court in arbitration matters?,ARBITRATION_ACT,9,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_029,general,Which section is about appointment of arbitrators under the Arbitration and Conciliation Act?,ARBITRATION_ACT,11,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,general_030,general,Where is setting aside of arbitral award provided under the Arbitration and Conciliation Act?,ARBITRATION_ACT,34,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_001,corporate,What does the Companies Act say about Board composition?,COMPANIES_ACT,149,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_002,corporate,Which section defines the duties of directors under the Companies Act 2013?,COMPANIES_ACT,166,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_003,corporate,What is the rule on loans to directors under the Companies Act?,COMPANIES_ACT,185,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_004,corporate,Which section governs related party transactions under the Companies Act?,COMPANIES_ACT,188,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_005,corporate,Where is class action provided under the Companies Act 2013?,COMPANIES_ACT,245,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_006,corporate,Which section allows a financial creditor to initiate CIRP under the IBC?,IBC,7,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_007,corporate,What is the provision for initiation of CIRP by an operational creditor under the IBC?,IBC,9,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_008,corporate,Which section permits a corporate applicant to initiate insolvency under the IBC?,IBC,10,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_009,corporate,What does Section 29A of the IBC deal with?,IBC,29A,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_010,corporate,Where is approval of the resolution plan provided under the IBC?,IBC,31,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_011,corporate,Which provision defines cheque under the Negotiable Instruments Act?,NI_ACT,6,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_012,corporate,What is a negotiable instrument under the Negotiable Instruments Act?,NI_ACT,13,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_013,corporate,Which section covers dishonour of cheque for insufficiency of funds?,NI_ACT,138,,40A,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+legacy_baseline,corporate_014,corporate,What is the rule for offences by companies under the Negotiable Instruments Act?,NI_ACT,141,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_015,corporate,Which section of the Competition Act deals with anti-competitive agreements?,COMPETITION_ACT,3,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_016,corporate,What does the Competition Act say about abuse of dominant position?,COMPETITION_ACT,4,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_017,corporate,Where are orders after inquiry into agreements or abuse of dominance provided under the Competition Act?,COMPETITION_ACT,27,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_018,corporate,Which section defines supply under the CGST Act?,CGST_ACT,7,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,corporate_019,corporate,What is the provision for eligibility and conditions for input tax credit under CGST?,CGST_ACT,16,,52A,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+legacy_baseline,corporate_020,corporate,Which section covers interest on delayed payment of tax under the CGST Act?,CGST_ACT,50,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_001,digital,What does the IT Act say about compensation for failure to protect data?,IT_ACT,43A,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_002,digital,Which section covers identity theft under the Information Technology Act?,IT_ACT,66C,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_003,digital,What is the obligation of intermediaries to preserve information under the IT Act?,IT_ACT,67C,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_004,digital,Which section authorises blocking public access to information under the IT Act?,IT_ACT,69A,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_005,digital,What does the IT Act say about disclosure of information in breach of lawful contract?,IT_ACT,72A,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_006,digital,Which provision gives the grounds for processing personal data under the DPDP Act?,DPDP_ACT,4,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_007,digital,What are the general obligations of a data fiduciary under the DPDP Act?,DPDP_ACT,8,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_008,digital,Which section gives the right to information about personal data under the DPDP Act?,DPDP_ACT,11,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_009,digital,Which section of the Aadhaar Act deals with security and confidentiality of information?,AADHAAR_ACT,28,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+legacy_baseline,digital_010,digital,What are the restrictions on sharing core biometric information under the Aadhaar Act?,AADHAAR_ACT,29,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+rag_baseline,general_001,general,What section defines a valid contract under the Indian Contract Act?,CONTRACT_ACT,10,PARTNERSHIP_ACT,11,0.0,1.0,1.0,1.0,0.3333333333333333,1.0,1.0
+rag_baseline,general_002,general,What does the Indian Contract Act say about who is competent to contract?,CONTRACT_ACT,11,PARTNERSHIP_ACT,11,0.0,1.0,1.0,1.0,0.25,1.0,1.0
+rag_baseline,general_003,general,Which provision explains fraud under the Indian Contract Act?,CONTRACT_ACT,17,CONTRACT_ACT,238,1.0,0.0,0.0,1.0,0.14285714285714285,0.0,1.0
+rag_baseline,general_004,general,What is the rule for compensation when a contract is broken?,CONTRACT_ACT,73,CONTRACT_ACT,73,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,general_005,general,Which section deals with compensation where a penalty is named in the contract?,CONTRACT_ACT,74,ELECTRICITY_ACT,67,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_006,general,What does the Transfer of Property Act say about transfer by ostensible owner?,TPA,41,TPA,44,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+rag_baseline,general_007,general,Which provision covers transfer by an unauthorised person who later acquires interest in the property?,TPA,43,TPA,44,1.0,0.0,0.0,1.0,0.125,0.0,1.0
+rag_baseline,general_008,general,Where is sale of immovable property defined under the Transfer of Property Act?,TPA,54,INCOME_TAX_ACT,269R,0.0,0.0,0.0,1.0,0.14285714285714285,0.0,1.0
+rag_baseline,general_009,general,Which section defines mortgage under the Transfer of Property Act?,TPA,58,REGISTRATION_ACT,48,0.0,1.0,1.0,1.0,0.3333333333333333,1.0,1.0
+rag_baseline,general_010,general,What is the section for gift under the Transfer of Property Act?,TPA,122,TPA,123,1.0,0.0,0.0,1.0,0.16666666666666666,0.0,1.0
+rag_baseline,general_011,general,Which section of the Registration Act requires compulsory registration of certain documents?,REGISTRATION_ACT,17,REGISTRATION_ACT,32,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_012,general,What does the Registration Act say about documents of which registration is optional?,REGISTRATION_ACT,18,REGISTRATION_ACT,32,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_013,general,Who can present documents for registration under the Registration Act?,REGISTRATION_ACT,32,REGISTRATION_ACT,32,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,general_014,general,What is the effect of non-registration of a required document under the Registration Act?,REGISTRATION_ACT,49,REGISTRATION_ACT,32,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_015,general,Which section discusses specific performance of contracts under the Specific Relief Act?,SPECIFIC_RELIEF_ACT,10,SPECIFIC_RELIEF_ACT,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,general_016,general,What contracts are not specifically enforceable under the Specific Relief Act?,SPECIFIC_RELIEF_ACT,14,SPECIFIC_RELIEF_ACT,4,1.0,0.0,0.0,1.0,0.1111111111111111,0.0,1.0
+rag_baseline,general_017,general,Which section lists personal bars to relief in specific performance?,SPECIFIC_RELIEF_ACT,16,MOTOR_VEHICLES_ACT,110,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_018,general,What does Section 9 of the Code of Civil Procedure provide?,CPC,9,LAND_ACQUISITION_RR_ACT,60,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_019,general,Which section of CPC deals with stay of suit?,CPC,10,CPC,16,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_020,general,Where is res judicata provided in the Code of Civil Procedure?,CPC,11,CPC,128,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_021,general,Which provision requires notice before filing a suit against the Government under CPC?,CPC,80,LLP_ACT,67,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_022,general,What are consumer definitions under the Consumer Protection Act 2019?,CONSUMER_ACT,2,CONSUMER_ACT,1,1.0,0.0,0.0,1.0,0.125,0.0,1.0
+rag_baseline,general_023,general,Which section deals with jurisdiction of District Commission under the Consumer Protection Act 2019?,CONSUMER_ACT,34,CONSUMER_ACT,1,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_024,general,How is a complaint filed before the District Commission under the Consumer Protection Act?,CONSUMER_ACT,35,CONSUMER_ACT,81,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_025,general,Which section deals with the jurisdiction of the State Commission under the Consumer Protection Act?,CONSUMER_ACT,47,CONSUMER_ACT,18,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_026,general,What is an arbitration agreement under the Arbitration and Conciliation Act?,ARBITRATION_ACT,7,ARBITRATION_ACT,7,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,general_027,general,Which section allows a judicial authority to refer parties to arbitration?,ARBITRATION_ACT,8,ARBITRATION_ACT,11,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,general_028,general,What provision deals with interim measures by court in arbitration matters?,ARBITRATION_ACT,9,ARBITRATION_ACT,9,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,general_029,general,Which section is about appointment of arbitrators under the Arbitration and Conciliation Act?,ARBITRATION_ACT,11,ARBITRATION_ACT,11,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,general_030,general,Where is setting aside of arbitral award provided under the Arbitration and Conciliation Act?,ARBITRATION_ACT,34,ARBITRATION_ACT,34,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,corporate_001,corporate,What does the Companies Act say about Board composition?,COMPANIES_ACT,149,PCPNDT_ACT,11,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_002,corporate,Which section defines the duties of directors under the Companies Act 2013?,COMPANIES_ACT,166,COMPANIES_ACT,166,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,corporate_003,corporate,What is the rule on loans to directors under the Companies Act?,COMPANIES_ACT,185,COMPANIES_ACT,185,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,corporate_004,corporate,Which section governs related party transactions under the Companies Act?,COMPANIES_ACT,188,COMPANIES_ACT,166,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_005,corporate,Where is class action provided under the Companies Act 2013?,COMPANIES_ACT,245,IBC,37,0.0,1.0,1.0,1.0,0.2,1.0,1.0
+rag_baseline,corporate_006,corporate,Which section allows a financial creditor to initiate CIRP under the IBC?,IBC,7,IBC,25A,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_007,corporate,What is the provision for initiation of CIRP by an operational creditor under the IBC?,IBC,9,IBC,9,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,corporate_008,corporate,Which section permits a corporate applicant to initiate insolvency under the IBC?,IBC,10,IBC,207,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_009,corporate,What does Section 29A of the IBC deal with?,IBC,29A,DPDP_ACT,6,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_010,corporate,Where is approval of the resolution plan provided under the IBC?,IBC,31,IBC,54K,1.0,1.0,1.0,1.0,0.3333333333333333,1.0,1.0
+rag_baseline,corporate_011,corporate,Which provision defines cheque under the Negotiable Instruments Act?,NI_ACT,6,NI_ACT,13,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_012,corporate,What is a negotiable instrument under the Negotiable Instruments Act?,NI_ACT,13,NI_ACT,60,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+rag_baseline,corporate_013,corporate,Which section covers dishonour of cheque for insufficiency of funds?,NI_ACT,138,NI_ACT,146,1.0,0.0,0.0,1.0,0.1,0.0,1.0
+rag_baseline,corporate_014,corporate,What is the rule for offences by companies under the Negotiable Instruments Act?,NI_ACT,141,COMPANIES_ACT,450,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_015,corporate,Which section of the Competition Act deals with anti-competitive agreements?,COMPETITION_ACT,3,COMPETITION_ACT,49,1.0,0.0,0.0,1.0,0.125,0.0,1.0
+rag_baseline,corporate_016,corporate,What does the Competition Act say about abuse of dominant position?,COMPETITION_ACT,4,COMPETITION_ACT,4,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,corporate_017,corporate,Where are orders after inquiry into agreements or abuse of dominance provided under the Competition Act?,COMPETITION_ACT,27,TRAI_ACT,29,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_018,corporate,Which section defines supply under the CGST Act?,CGST_ACT,7,CGST_ACT,2,1.0,1.0,1.0,1.0,0.3333333333333333,1.0,1.0
+rag_baseline,corporate_019,corporate,What is the provision for eligibility and conditions for input tax credit under CGST?,CGST_ACT,16,CGST_ACT,53,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,corporate_020,corporate,Which section covers interest on delayed payment of tax under the CGST Act?,CGST_ACT,50,INCOME_TAX_ACT,214,0.0,1.0,1.0,1.0,0.2,1.0,1.0
+rag_baseline,digital_001,digital,What does the IT Act say about compensation for failure to protect data?,IT_ACT,43A,IBC,54G,0.0,0.0,0.0,1.0,0.1111111111111111,0.0,1.0
+rag_baseline,digital_002,digital,Which section covers identity theft under the Information Technology Act?,IT_ACT,66C,AADHAAR_ACT,30,0.0,0.0,0.0,0.0,0.0,0.0,1.0
+rag_baseline,digital_003,digital,What is the obligation of intermediaries to preserve information under the IT Act?,IT_ACT,67C,IT_ACT,67C,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,digital_004,digital,Which section authorises blocking public access to information under the IT Act?,IT_ACT,69A,RTI_ACT,9,0.0,0.0,0.0,1.0,0.125,0.0,1.0
+rag_baseline,digital_005,digital,What does the IT Act say about disclosure of information in breach of lawful contract?,IT_ACT,72A,RTI_ACT,8,0.0,0.0,0.0,1.0,0.1,0.0,1.0
+rag_baseline,digital_006,digital,Which provision gives the grounds for processing personal data under the DPDP Act?,DPDP_ACT,4,DPDP_ACT,17,1.0,0.0,0.0,1.0,0.14285714285714285,0.0,1.0
+rag_baseline,digital_007,digital,What are the general obligations of a data fiduciary under the DPDP Act?,DPDP_ACT,8,DPDP_ACT,8,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+rag_baseline,digital_008,digital,Which section gives the right to information about personal data under the DPDP Act?,DPDP_ACT,11,DPDP_ACT,15,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+rag_baseline,digital_009,digital,Which section of the Aadhaar Act deals with security and confidentiality of information?,AADHAAR_ACT,28,PMLA,12A,0.0,0.0,0.0,1.0,0.1,0.0,1.0
+rag_baseline,digital_010,digital,What are the restrictions on sharing core biometric information under the Aadhaar Act?,AADHAAR_ACT,29,AADHAAR_ACT,29,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_001,general,What section defines a valid contract under the Indian Contract Act?,CONTRACT_ACT,10,CONTRACT_ACT,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_002,general,What does the Indian Contract Act say about who is competent to contract?,CONTRACT_ACT,11,CONTRACT_ACT,11,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_003,general,Which provision explains fraud under the Indian Contract Act?,CONTRACT_ACT,17,CONTRACT_ACT,17,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_004,general,What is the rule for compensation when a contract is broken?,CONTRACT_ACT,73,CONTRACT_ACT,73,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_005,general,Which section deals with compensation where a penalty is named in the contract?,CONTRACT_ACT,74,INCOME_TAX_ACT,271E,0.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,general_006,general,What does the Transfer of Property Act say about transfer by ostensible owner?,TPA,41,TPA,41,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_007,general,Which provision covers transfer by an unauthorised person who later acquires interest in the property?,TPA,43,TPA,20,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,general_008,general,Where is sale of immovable property defined under the Transfer of Property Act?,TPA,54,TPA,8,1.0,1.0,1.0,1.0,0.3333333333333333,1.0,1.0
+proposed_model,general_009,general,Which section defines mortgage under the Transfer of Property Act?,TPA,58,TPA,8,1.0,1.0,1.0,1.0,0.2,1.0,1.0
+proposed_model,general_010,general,What is the section for gift under the Transfer of Property Act?,TPA,122,TPA,15,1.0,0.0,0.0,1.0,0.1111111111111111,0.0,1.0
+proposed_model,general_011,general,Which section of the Registration Act requires compulsory registration of certain documents?,REGISTRATION_ACT,17,REGISTRATION_ACT,18,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,general_012,general,What does the Registration Act say about documents of which registration is optional?,REGISTRATION_ACT,18,REGISTRATION_ACT,18,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_013,general,Who can present documents for registration under the Registration Act?,REGISTRATION_ACT,32,REGISTRATION_ACT,32,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_014,general,What is the effect of non-registration of a required document under the Registration Act?,REGISTRATION_ACT,49,REGISTRATION_ACT,49,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_015,general,Which section discusses specific performance of contracts under the Specific Relief Act?,SPECIFIC_RELIEF_ACT,10,SPECIFIC_RELIEF_ACT,10,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_016,general,What contracts are not specifically enforceable under the Specific Relief Act?,SPECIFIC_RELIEF_ACT,14,SPECIFIC_RELIEF_ACT,14,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_017,general,Which section lists personal bars to relief in specific performance?,SPECIFIC_RELIEF_ACT,16,SPECIFIC_RELIEF_ACT,16,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_018,general,What does Section 9 of the Code of Civil Procedure provide?,CPC,9,CPC,158,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,general_019,general,Which section of CPC deals with stay of suit?,CPC,10,CPC,5A,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,general_020,general,Where is res judicata provided in the Code of Civil Procedure?,CPC,11,CPC,158,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,general_021,general,Which provision requires notice before filing a suit against the Government under CPC?,CPC,80,CPC,5A,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,general_022,general,What are consumer definitions under the Consumer Protection Act 2019?,CONSUMER_ACT,2,CONSUMER_ACT,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_023,general,Which section deals with jurisdiction of District Commission under the Consumer Protection Act 2019?,CONSUMER_ACT,34,CONSUMER_ACT,34,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_024,general,How is a complaint filed before the District Commission under the Consumer Protection Act?,CONSUMER_ACT,35,CONSUMER_ACT,36,1.0,0.0,0.0,1.0,0.125,0.0,1.0
+proposed_model,general_025,general,Which section deals with the jurisdiction of the State Commission under the Consumer Protection Act?,CONSUMER_ACT,47,CONSUMER_ACT,42,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,general_026,general,What is an arbitration agreement under the Arbitration and Conciliation Act?,ARBITRATION_ACT,7,ARBITRATION_ACT,7,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_027,general,Which section allows a judicial authority to refer parties to arbitration?,ARBITRATION_ACT,8,ARBITRATION_ACT,45,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,general_028,general,What provision deals with interim measures by court in arbitration matters?,ARBITRATION_ACT,9,ARBITRATION_ACT,9,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_029,general,Which section is about appointment of arbitrators under the Arbitration and Conciliation Act?,ARBITRATION_ACT,11,ARBITRATION_ACT,11,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,general_030,general,Where is setting aside of arbitral award provided under the Arbitration and Conciliation Act?,ARBITRATION_ACT,34,ARBITRATION_ACT,34,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_001,corporate,What does the Companies Act say about Board composition?,COMPANIES_ACT,149,COMPANIES_ACT,79,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,corporate_002,corporate,Which section defines the duties of directors under the Companies Act 2013?,COMPANIES_ACT,166,COMPANIES_ACT,166,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_003,corporate,What is the rule on loans to directors under the Companies Act?,COMPANIES_ACT,185,COMPANIES_ACT,185,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_004,corporate,Which section governs related party transactions under the Companies Act?,COMPANIES_ACT,188,COMPANIES_ACT,188,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_005,corporate,Where is class action provided under the Companies Act 2013?,COMPANIES_ACT,245,COMPANIES_ACT,245,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_006,corporate,Which section allows a financial creditor to initiate CIRP under the IBC?,IBC,7,IBC,25A,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,corporate_007,corporate,What is the provision for initiation of CIRP by an operational creditor under the IBC?,IBC,9,IBC,9,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_008,corporate,Which section permits a corporate applicant to initiate insolvency under the IBC?,IBC,10,IBC,54C,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,corporate_009,corporate,What does Section 29A of the IBC deal with?,IBC,29A,IBC,238,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,corporate_010,corporate,Where is approval of the resolution plan provided under the IBC?,IBC,31,IBC,54K,1.0,1.0,1.0,1.0,0.3333333333333333,1.0,1.0
+proposed_model,corporate_011,corporate,Which provision defines cheque under the Negotiable Instruments Act?,NI_ACT,6,NI_ACT,130,1.0,0.0,0.0,0.0,0.0,0.0,1.0
+proposed_model,corporate_012,corporate,What is a negotiable instrument under the Negotiable Instruments Act?,NI_ACT,13,NI_ACT,60,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,corporate_013,corporate,Which section covers dishonour of cheque for insufficiency of funds?,NI_ACT,138,NI_ACT,138,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_014,corporate,What is the rule for offences by companies under the Negotiable Instruments Act?,NI_ACT,141,,,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+proposed_model,corporate_015,corporate,Which section of the Competition Act deals with anti-competitive agreements?,COMPETITION_ACT,3,COMPETITION_ACT,3,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_016,corporate,What does the Competition Act say about abuse of dominant position?,COMPETITION_ACT,4,COMPETITION_ACT,4,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_017,corporate,Where are orders after inquiry into agreements or abuse of dominance provided under the Competition Act?,COMPETITION_ACT,27,COMPETITION_ACT,27,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_018,corporate,Which section defines supply under the CGST Act?,CGST_ACT,7,CGST_ACT,13,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,corporate_019,corporate,What is the provision for eligibility and conditions for input tax credit under CGST?,CGST_ACT,16,CGST_ACT,16,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,corporate_020,corporate,Which section covers interest on delayed payment of tax under the CGST Act?,CGST_ACT,50,CGST_ACT,50,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_001,digital,What does the IT Act say about compensation for failure to protect data?,IT_ACT,43A,IT_ACT,43A,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_002,digital,Which section covers identity theft under the Information Technology Act?,IT_ACT,66C,IT_ACT,69B,1.0,1.0,1.0,1.0,0.25,1.0,1.0
+proposed_model,digital_003,digital,What is the obligation of intermediaries to preserve information under the IT Act?,IT_ACT,67C,IT_ACT,67C,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_004,digital,Which section authorises blocking public access to information under the IT Act?,IT_ACT,69A,IT_ACT,69A,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_005,digital,What does the IT Act say about disclosure of information in breach of lawful contract?,IT_ACT,72A,IT_ACT,72A,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_006,digital,Which provision gives the grounds for processing personal data under the DPDP Act?,DPDP_ACT,4,DPDP_ACT,4,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_007,digital,What are the general obligations of a data fiduciary under the DPDP Act?,DPDP_ACT,8,DPDP_ACT,8,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_008,digital,Which section gives the right to information about personal data under the DPDP Act?,DPDP_ACT,11,DPDP_ACT,12,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+proposed_model,digital_009,digital,Which section of the Aadhaar Act deals with security and confidentiality of information?,AADHAAR_ACT,28,AADHAAR_ACT,28,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+proposed_model,digital_010,digital,What are the restrictions on sharing core biometric information under the Aadhaar Act?,AADHAAR_ACT,29,AADHAAR_ACT,29,1.0,1.0,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,502 @@
+[
+  {
+    "rule_id": "BLACK_MONEY_ACT_1_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "1",
+    "requirement": "(3) Save as otherwise provided in this Act, it shall come into force on the 1st day of April, 2016.",
+    "violation_condition": "Non-compliance with Section 1 (Short title, extent and commencement) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "1",
+        "title": "Short title, extent and commencement",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 4,
+        "page_end": 4
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_2_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "2",
+    "requirement": "Provided that the previous year, in case of acquisition of undisclosed asset outside India, shall be determined without giving effect to the provisions of clause (c) of section 72;] (3) “assessment” includes reassessment",
+    "violation_condition": "Non-compliance with Section 2 (Definitions) or failure to satisfy the stated legal requirement.",
+    "penalty": "(15) all other words and expressions used herein but not defined and defined in the Income-tax Act shall have the meanings respectively assigned to them in that Act.",
+    "risk_level": "Medium",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "2",
+        "title": "Definitions",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 4,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_3_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "3",
+    "requirement": "(1) There shall be charged on every assessee for every assessment year commencing on or after the 1st day of April, 2016, subject to the provisions of this Act, a tax in respect of his total undisclosed foreign income and asset of the previous year at the...",
+    "violation_condition": "Non-compliance with Section 3 (Charge of tax) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "3",
+        "title": "Charge of tax",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 5,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_4_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "4",
+    "requirement": "(1) Subject to the provisions of this Act, the total undisclosed foreign income and asset of any previous year of an assessee shall be,- (a) the income from a source located outside India, which has not been disclosed in the return of income furnished within...",
+    "violation_condition": "Non-compliance with Section 4 (Scope of total undisclosed foreign income and asset) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "4",
+        "title": "Scope of total undisclosed foreign income and asset",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 6,
+        "page_end": 6
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_5_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "5",
+    "requirement": "(1) In computing the total undisclosed foreign income and asset of any previous year of an assessee,- (i) no deduction in respect of any expenditure or allowance or set off of any loss shall be allowed to the assessee, whether or not it is allowable in...",
+    "violation_condition": "Non-compliance with Section 5 (Computation of total undisclosed foreign income and asset) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "5",
+        "title": "Computation of total undisclosed foreign income and asset",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 6,
+        "page_end": 6
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_6_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "6",
+    "requirement": "(1) The income-tax authorities specified in section 116 of the Income-tax Act shall be the tax authorities for the purposes of this Act.",
+    "violation_condition": "Non-compliance with Section 6 (Tax authorities) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "6",
+        "title": "Tax authorities",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 7,
+        "page_end": 7
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_7_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "7",
+    "requirement": "(1) The tax authority who succeeds another authority as a result of change in jurisdiction or for any other reason, shall continue the proceedings from the stage at which it was left by his predecessor.",
+    "violation_condition": "Non-compliance with Section 7 (Change of incumbent) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "7",
+        "title": "Change of incumbent",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 7,
+        "page_end": 7
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_8_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "8",
+    "requirement": "(1) The prescribed tax authorities shall, for the purposes of this Act, have the same powers as are vested in a court under the Code of Civil Procedure, 1908 (5 of 1908), while trying a suit in respect of the following matters, namely:- (a) discovery and...",
+    "violation_condition": "Non-compliance with Section 8 (Powers regarding discovery and production of evidence) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "8",
+        "title": "Powers regarding discovery and production of evidence",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 7,
+        "page_end": 8
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_9_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "9",
+    "requirement": "(1) Any proceeding under this Act before a tax authority shall be deemed to be a judicial proceeding within the meaning of section 193 and section 228 and for the purposes of section 196 of the Indian Penal Code (45 of 1860).",
+    "violation_condition": "Non-compliance with Section 9 (Proceedings before tax authorities to be judicial proceedings) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "9",
+        "title": "Proceedings before tax authorities to be judicial proceedings",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 8,
+        "page_end": 8
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_10_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "10",
+    "requirement": "(3) The Assessing Officer, after considering such accounts, documents or evidence, as he has obtained under sub-section (1), and after taking into account any relevant material which he has gathered under sub-section (2) and any other evidence produced by the...",
+    "violation_condition": "Non-compliance with Section 10 (Assessment) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "10",
+        "title": "Assessment",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 8,
+        "page_end": 8
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_11_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "11",
+    "requirement": "(1) No order of assessment or reassessment shall be made under section 10 after the expiry of two years from the end of the financial year in which the notice under sub-section (1) of section 10 was issued by the Assessing Officer.",
+    "violation_condition": "Non-compliance with Section 11 (Time limit for completion of assessment and reassessment) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "11",
+        "title": "Time limit for completion of assessment and reassessment",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 8,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_12_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "12",
+    "requirement": "(2) No amendment under this section shall be made after a period of four years from the end of the financial year in which the order sought to be amended was passed.",
+    "violation_condition": "Non-compliance with Section 12 (Rectification of mistake) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "12",
+        "title": "Rectification of mistake",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 9,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_13_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "13",
+    "requirement": "Any sum payable in consequence of any order made under this Act shall be demanded by a tax authority by serving upon the assessee a notice of demand in such form and manner as may be prescribed.",
+    "violation_condition": "Non-compliance with Section 13 (Notice of demand) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "13",
+        "title": "Notice of demand",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 9,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_14_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "14",
+    "requirement": "Nothing in this Chapter shall prevent either the direct assessment of the person on whose behalf or for whose benefit the undisclosed income from a source located outside India is receivable or undisclosed asset located outside India is held, or the recovery...",
+    "violation_condition": "Non-compliance with Section 14 (Direct assessment or recovery not barred) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "14",
+        "title": "Direct assessment or recovery not barred",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 9,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_15_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "15",
+    "requirement": "(2) Every appeal shall be filed in such form and verified in such manner and be accompanied by a fee as may be prescribed.",
+    "violation_condition": "Non-compliance with Section 15 (Appeals to the Commissioner (Appeals)) or failure to satisfy the stated legal requirement.",
+    "penalty": "(1) Any person, - (a) objecting to the amount of tax on undisclosed foreign income and asset for which he is assessed by the Assessing Officer; or (b) denying his liability to be assessed under this Act; or (c) objecting to any penalty imposed by the...",
+    "risk_level": "High",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "15",
+        "title": "Appeals to the Commissioner (Appeals)",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 9,
+        "page_end": 10
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_16_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "16",
+    "requirement": "(1) The Commissioner (Appeals) shall fix a date and place for the hearing of the appeal, and shall give notice of the same to the appellant and the Assessing Officer against whose order the appeal is preferred.",
+    "violation_condition": "Non-compliance with Section 16 (Procedure to be followed in appeal) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "16",
+        "title": "Procedure to be followed in appeal",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 10,
+        "page_end": 11
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_17_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "17",
+    "requirement": "(1) In disposing of an appeal, the Commissioner (Appeals) shall have the following powers, namely:- (a) in an appeal against an order of assessment, he may confirm, reduce, enhance or annul the assessment; (b) in an appeal against an order imposing a penalty,...",
+    "violation_condition": "Non-compliance with Section 17 (Powers of Commissioner (Appeals)) or failure to satisfy the stated legal requirement.",
+    "penalty": "(1) In disposing of an appeal, the Commissioner (Appeals) shall have the following powers, namely:- (a) in an appeal against an order of assessment, he may confirm, reduce, enhance or annul the assessment; (b) in an appeal against an order imposing a penalty,...",
+    "risk_level": "High",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "17",
+        "title": "Powers of Commissioner (Appeals)",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 11,
+        "page_end": 11
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_18_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "18",
+    "requirement": "(3) Every appeal under sub-section (1) or sub-section (2) shall be filed within a period of sixty days from the date on which the order sought to be appealed against is communicated to the assessee or to the Principal Commissioner or the Commissioner, as the...",
+    "violation_condition": "Non-compliance with Section 18 (Appeals to Appellate Tribunal) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "18",
+        "title": "Appeals to Appellate Tribunal",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 11,
+        "page_end": 12
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_19_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "19",
+    "requirement": "(1) An appeal shall lie to the High Court from every order passed in appeal by the Appellate Tribunal, if the High Court is satisfied that the case involves a substantial question of law.",
+    "violation_condition": "Non-compliance with Section 19 (Appeal to High Court) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "19",
+        "title": "Appeal to High Court",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 12,
+        "page_end": 12
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_20_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "20",
+    "requirement": "(1) An appeal filed before the High Court shall be heard by a Bench of not less than two Judges of the High Court and shall be decided in accordance with the opinion of such Judges or if the Bench is of more than two Judges, by the majority of such Judges.",
+    "violation_condition": "Non-compliance with Section 20 (Case before High Court to be heard by not less than two Judges) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "20",
+        "title": "Case before High Court to be heard by not less than two Judges",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 12,
+        "page_end": 13
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_23_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "23",
+    "requirement": "(4) The revision order passed by the Principal Commissioner or the Commissioner under sub-section (2) may have the effect of enhancing or modifying the assessment but shall not be an order cancelling the assessment and directing a fresh assessment.",
+    "violation_condition": "Non-compliance with Section 23 (Revision of orders prejudicial to revenue) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "23",
+        "title": "Revision of orders prejudicial to revenue",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 13,
+        "page_end": 14
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_24_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "24",
+    "requirement": "(3) The power of the Principal Commissioner or the Commissioner under sub-section (2) to revise an order shall not extend to such order- (a) against which an appeal has not been filed but the time for filing an appeal before the Commissioner (Appeals) has not...",
+    "violation_condition": "Non-compliance with Section 24 (Revision of other orders) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "24",
+        "title": "Revision of other orders",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 14,
+        "page_end": 15
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_25_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "25",
+    "requirement": "Notwithstanding any appeal preferred to the High Court or the Supreme Court, the tax shall be paid in accordance with the assessment made under this Act.",
+    "violation_condition": "Non-compliance with Section 25 (Tax to be paid pending appeal) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "25",
+        "title": "Tax to be paid pending appeal",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 15,
+        "page_end": 15
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_27_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "27",
+    "requirement": "Where as a result of an appeal under section 15 or section 18, any change is made in the assessment of a body of individuals or an association of persons or an order for new assessment of a body of individuals or an association of persons is made, the...",
+    "violation_condition": "Non-compliance with Section 27 (Amendment of assessment on appeal) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "27",
+        "title": "Amendment of assessment on appeal",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 15,
+        "page_end": 15
+      }
+    ]
+  },
+  {
+    "rule_id": "BLACK_MONEY_ACT_28_FAST_RULE_1",
+    "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+    "related_section": "28",
+    "requirement": "In computing the period of limitation prescribed for an appeal under this Act, the day on which the notice of the order was served upon the assessee without serving a copy of the order, the time taken for obtaining a copy of such order, shall be excluded.",
+    "violation_condition": "Non-compliance with Section 28 (Exclusion of time taken for obtaining copy) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Black Money (Undisclosed Foreign Income and Assets) Act 2015",
+        "law_code": "BLACK_MONEY_ACT",
+        "section": "28",
+        "title": "Exclusion of time taken for obtaining copy",
+        "source_file": "BLACK_MONEY_ACT.pdf",
+        "page_start": 15,
+        "page_end": 15
+      }
+    ]
+  }
+]

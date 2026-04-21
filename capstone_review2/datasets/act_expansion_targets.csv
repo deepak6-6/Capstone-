@@ -1,0 +1,13 @@
+law_code,law_name,category,priority,expected_file_name,status
+BANKING_REGULATION_ACT,Banking Regulation Act 1949,corporate,high,BANKING_REGULATION_ACT_1949.pdf,planned
+SCRA,Securities Contracts (Regulation) Act 1956,corporate,high,SECURITIES_CONTRACTS_REGULATION_ACT_1956.pdf,planned
+CUSTOMS_ACT,Customs Act 1962,corporate,medium,CUSTOMS_ACT_1962.pdf,planned
+BENAMI_ACT,Prohibition of Benami Property Transactions Act 1988,corporate,medium,BENAMI_PROPERTY_TRANSACTIONS_ACT_1988.pdf,planned
+STAMP_ACT,Indian Stamp Act 1899,corporate,medium,INDIAN_STAMP_ACT_1899.pdf,planned
+INSURANCE_ACT,Insurance Act 1938,corporate,medium,INSURANCE_ACT_1938.pdf,planned
+LIMITATION_ACT,Limitation Act 1963,general,high,LIMITATION_ACT_1963.pdf,planned
+ADVOCATES_ACT,Advocates Act 1961,general,medium,ADVOCATES_ACT_1961.pdf,planned
+EASEMENTS_ACT,Indian Easements Act 1882,general,medium,INDIAN_EASEMENTS_ACT_1882.pdf,planned
+SUCCESSION_ACT,Indian Succession Act 1925,general,medium,INDIAN_SUCCESSION_ACT_1925.pdf,planned
+FAMILY_COURTS_ACT,Family Courts Act 1984,general,medium,FAMILY_COURTS_ACT_1984.pdf,planned
+MOTOR_VEHICLES_ACT,Motor Vehicles Act 1988,general,medium,MOTOR_VEHICLES_ACT_1988.pdf,planned

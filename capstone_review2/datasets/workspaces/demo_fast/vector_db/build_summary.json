@@ -1,0 +1,19 @@
+{
+  "backend": "faiss",
+  "embedding_backend": "sentence-transformers",
+  "embedding_device": "cuda",
+  "legal_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\demo_fast\\legal_texts",
+  "vector_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\demo_fast\\vector_db",
+  "json_files": [
+    "ADMINISTRATORS_GENERAL_ACT.json",
+    "ADVOCATES_ACT.json",
+    "ARMS_ACT.json",
+    "BANKING_REGULATION_ACT.json",
+    "BENAMI_ACT.json"
+  ],
+  "chunks_indexed": 556,
+  "skipped_sections": 5,
+  "index_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\demo_fast\\vector_db\\legal_index.faiss",
+  "embeddings_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\demo_fast\\vector_db\\embeddings.npy",
+  "metadata_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\demo_fast\\vector_db\\metadata.json"
+}

@@ -1,0 +1,8 @@
+{
+  "dataset": "workspace:demo_fast",
+  "mode": "fast",
+  "rules_generated": 5,
+  "sections_skipped": 1,
+  "sections_processed": 5,
+  "sections_failed": []
+}
