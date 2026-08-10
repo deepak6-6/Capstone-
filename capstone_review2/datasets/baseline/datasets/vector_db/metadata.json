@@ -1,0 +1,807 @@
+[
+  {
+    "doc_id": "It Act_84",
+    "law_name": "It Act",
+    "section": "84",
+    "title": "Protection of action taken in good faith.",
+    "chunk_id": "It Act_84_chunk_0"
+  },
+  {
+    "doc_id": "It Act_84A",
+    "law_name": "It Act",
+    "section": "84A",
+    "title": "Modes or methods for encryption under section 84A",
+    "chunk_id": "It Act_84A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_84B",
+    "law_name": "It Act",
+    "section": "84B",
+    "title": "Punishment for abetment of offences",
+    "chunk_id": "It Act_84B_chunk_0"
+  },
+  {
+    "doc_id": "It Act_84C",
+    "law_name": "It Act",
+    "section": "84C",
+    "title": "Punishment for attempt to commit offences",
+    "chunk_id": "It Act_84C_chunk_0"
+  },
+  {
+    "doc_id": "It Act_1",
+    "law_name": "It Act",
+    "section": "1",
+    "title": "",
+    "chunk_id": "It Act_1_chunk_0"
+  },
+  {
+    "doc_id": "It Act_2",
+    "law_name": "It Act",
+    "section": "2",
+    "title": "",
+    "chunk_id": "It Act_2_chunk_0"
+  },
+  {
+    "doc_id": "It Act_3",
+    "law_name": "It Act",
+    "section": "3",
+    "title": "",
+    "chunk_id": "It Act_3_chunk_0"
+  },
+  {
+    "doc_id": "It Act_4",
+    "law_name": "It Act",
+    "section": "4",
+    "title": "",
+    "chunk_id": "It Act_4_chunk_0"
+  },
+  {
+    "doc_id": "It Act_5",
+    "law_name": "It Act",
+    "section": "5",
+    "title": "Legal recognition of electronic signatures.",
+    "chunk_id": "It Act_5_chunk_0"
+  },
+  {
+    "doc_id": "It Act_6",
+    "law_name": "It Act",
+    "section": "6",
+    "title": "Power to Call for Information and Give Directions",
+    "chunk_id": "It Act_6_chunk_0"
+  },
+  {
+    "doc_id": "It Act_7",
+    "law_name": "It Act",
+    "section": "7",
+    "title": "Exception",
+    "chunk_id": "It Act_7_chunk_0"
+  },
+  {
+    "doc_id": "It Act_8",
+    "law_name": "It Act",
+    "section": "8",
+    "title": "Limitation of Jurisdiction",
+    "chunk_id": "It Act_8_chunk_0"
+  },
+  {
+    "doc_id": "It Act_9",
+    "law_name": "It Act",
+    "section": "9",
+    "title": "",
+    "chunk_id": "It Act_9_chunk_0"
+  },
+  {
+    "doc_id": "It Act_UNKNOWN",
+    "law_name": "It Act",
+    "section": "UNKNOWN",
+    "title": "THE FOURTH SCHEDULE:",
+    "chunk_id": "It Act_UNKNOWN_chunk_0"
+  },
+  {
+    "doc_id": "It Act_CHAPTER II",
+    "law_name": "It Act",
+    "section": "CHAPTER II",
+    "title": "DIGITAL SIGNATURE AND ELECTRONIC SIGNATURE",
+    "chunk_id": "It Act_CHAPTER II_chunk_0"
+  },
+  {
+    "doc_id": "It Act_3A",
+    "law_name": "It Act",
+    "section": "3A",
+    "title": "Electronic signature",
+    "chunk_id": "It Act_3A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_12",
+    "law_name": "It Act",
+    "section": 12,
+    "title": "Acknowledgment of receipt",
+    "chunk_id": "It Act_12_chunk_0"
+  },
+  {
+    "doc_id": "It Act_13",
+    "law_name": "It Act",
+    "section": 13,
+    "title": "Time and place of despatch and receipt of electronic record",
+    "chunk_id": "It Act_13_chunk_0"
+  },
+  {
+    "doc_id": "It Act_14",
+    "law_name": "It Act",
+    "section": "14",
+    "title": "Secure electronic record.",
+    "chunk_id": "It Act_14_chunk_0"
+  },
+  {
+    "doc_id": "It Act_15",
+    "law_name": "It Act",
+    "section": "15",
+    "title": "Secure electronic signature.",
+    "chunk_id": "It Act_15_chunk_0"
+  },
+  {
+    "doc_id": "It Act_16",
+    "law_name": "It Act",
+    "section": "16",
+    "title": "Security procedures and practices.",
+    "chunk_id": "It Act_16_chunk_0"
+  },
+  {
+    "doc_id": "It Act_17",
+    "law_name": "It Act",
+    "section": "17",
+    "title": "Appointment of Controller and other officers:",
+    "chunk_id": "It Act_17_chunk_0"
+  },
+  {
+    "doc_id": "It Act_18",
+    "law_name": "It Act",
+    "section": "18",
+    "title": "Functions of Controller.",
+    "chunk_id": "It Act_18_chunk_0"
+  },
+  {
+    "doc_id": "It Act_19",
+    "law_name": "It Act",
+    "section": "19",
+    "title": "Recognition of foreign Certifying Authorities.",
+    "chunk_id": "It Act_19_chunk_0"
+  },
+  {
+    "doc_id": "It Act_20",
+    "law_name": "It Act",
+    "section": "20",
+    "title": "Controller to act as repository:",
+    "chunk_id": "It Act_20_chunk_0"
+  },
+  {
+    "doc_id": "It Act_21",
+    "law_name": "It Act",
+    "section": "21",
+    "title": "Application for licence",
+    "chunk_id": "It Act_21_chunk_0"
+  },
+  {
+    "doc_id": "It Act_22",
+    "law_name": "It Act",
+    "section": "22",
+    "title": "Application for licence:-( ",
+    "chunk_id": "It Act_22_chunk_0"
+  },
+  {
+    "doc_id": "It Act_23",
+    "law_name": "It Act",
+    "section": "23",
+    "title": "Renewal of licence.-An application for renewal of a licence shall be in such form;",
+    "chunk_id": "It Act_23_chunk_0"
+  },
+  {
+    "doc_id": "It Act_24",
+    "law_name": "It Act",
+    "section": "24",
+    "title": "Procedure for grant or rejection of licence.-The Controller may, 0n receipt of an application under sub-section (1) of section 21, after considering the documents accompanying the application and such other factors, as he deems fit;",
+    "chunk_id": "It Act_24_chunk_0"
+  },
+  {
+    "doc_id": "It Act_25",
+    "law_name": "It Act",
+    "section": "25",
+    "title": "Suspension of licence._ ( Z) The Controller may, if he is satisfied after making such inquiry, as he may think fit;",
+    "chunk_id": "It Act_25_chunk_0"
+  },
+  {
+    "doc_id": "It Act_26",
+    "law_name": "It Act",
+    "section": "26",
+    "title": "Notice of suspension or revocation of licence.",
+    "chunk_id": "It Act_26_chunk_0"
+  },
+  {
+    "doc_id": "It Act_27",
+    "law_name": "It Act",
+    "section": "27",
+    "title": "Power to delegate.",
+    "chunk_id": "It Act_27_chunk_0"
+  },
+  {
+    "doc_id": "It Act_28",
+    "law_name": "It Act",
+    "section": "28",
+    "title": "Power to investigate contraventions.",
+    "chunk_id": "It Act_28_chunk_0"
+  },
+  {
+    "doc_id": "It Act_29",
+    "law_name": "It Act",
+    "section": "29",
+    "title": "Access to computers and data.",
+    "chunk_id": "It Act_29_chunk_0"
+  },
+  {
+    "doc_id": "It Act_30",
+    "law_name": "It Act",
+    "section": "30",
+    "title": "Certifying Authority to ensure compliance of the Act, etc.",
+    "chunk_id": "It Act_30_chunk_0"
+  },
+  {
+    "doc_id": "It Act_32",
+    "law_name": "It Act",
+    "section": "32",
+    "title": "Display of licence.",
+    "chunk_id": "It Act_32_chunk_0"
+  },
+  {
+    "doc_id": "It Act_33",
+    "law_name": "It Act",
+    "section": "33",
+    "title": "Surrender of licence.",
+    "chunk_id": "It Act_33_chunk_0"
+  },
+  {
+    "doc_id": "It Act_34",
+    "law_name": "It Act",
+    "section": "34",
+    "title": "Disclosure.",
+    "chunk_id": "It Act_34_chunk_0"
+  },
+  {
+    "doc_id": "It Act_36",
+    "law_name": "It Act",
+    "section": "36",
+    "title": "Representations upon issuance of Digital Signature Certificate.",
+    "chunk_id": "It Act_36_chunk_0"
+  },
+  {
+    "doc_id": "It Act_37",
+    "law_name": "It Act",
+    "section": "37",
+    "title": "Suspension of Digital Signature Certificate",
+    "chunk_id": "It Act_37_chunk_0"
+  },
+  {
+    "doc_id": "It Act_38",
+    "law_name": "It Act",
+    "section": "38",
+    "title": "Revocation of Digital Signature Certificate",
+    "chunk_id": "It Act_38_chunk_0"
+  },
+  {
+    "doc_id": "It Act_39",
+    "law_name": "It Act",
+    "section": "39",
+    "title": "Notice of suspension or revocation",
+    "chunk_id": "It Act_39_chunk_0"
+  },
+  {
+    "doc_id": "It Act_40",
+    "law_name": "It Act",
+    "section": "40",
+    "title": "Generating key pair",
+    "chunk_id": "It Act_40_chunk_0"
+  },
+  {
+    "doc_id": "It Act_41",
+    "law_name": "It Act",
+    "section": "41",
+    "title": "Acceptance of Digital Signature Certificate",
+    "chunk_id": "It Act_41_chunk_0"
+  },
+  {
+    "doc_id": "It Act_42",
+    "law_name": "It Act",
+    "section": "42",
+    "title": "Control of private key.",
+    "chunk_id": "It Act_42_chunk_0"
+  },
+  {
+    "doc_id": "It Act_43",
+    "law_name": "It Act",
+    "section": "43",
+    "title": "",
+    "chunk_id": "It Act_43_chunk_0"
+  },
+  {
+    "doc_id": "It Act_434",
+    "law_name": "It Act",
+    "section": "434",
+    "title": "Reasonable security practices and procedures and sensitive personal data or information under section 434",
+    "chunk_id": "It Act_434_chunk_0"
+  },
+  {
+    "doc_id": "It Act_44",
+    "law_name": "It Act",
+    "section": "44",
+    "title": "Penalty for failure to furnish information, return, etc:",
+    "chunk_id": "It Act_44_chunk_0"
+  },
+  {
+    "doc_id": "It Act_45",
+    "law_name": "It Act",
+    "section": "45",
+    "title": "Residuary penalty.",
+    "chunk_id": "It Act_45_chunk_0"
+  },
+  {
+    "doc_id": "It Act_46",
+    "law_name": "It Act",
+    "section": "46",
+    "title": "Qualification and experience of adjudicating officer under sub-section (3)",
+    "chunk_id": "It Act_46_chunk_0"
+  },
+  {
+    "doc_id": "It Act_47",
+    "law_name": "It Act",
+    "section": "47",
+    "title": "Factors to be taken into account by the adjudicating officer.",
+    "chunk_id": "It Act_47_chunk_0"
+  },
+  {
+    "doc_id": "It Act_48",
+    "law_name": "It Act",
+    "section": "48",
+    "title": "Establishment of '[Appellate Tribunal].",
+    "chunk_id": "It Act_48_chunk_0"
+  },
+  {
+    "doc_id": "It Act_(2)",
+    "law_name": "It Act",
+    "section": "(2)",
+    "title": "",
+    "chunk_id": "It Act_(2)_chunk_0"
+  },
+  {
+    "doc_id": "It Act_(3)",
+    "law_name": "It Act",
+    "section": "(3)",
+    "title": "",
+    "chunk_id": "It Act_(3)_chunk_0"
+  },
+  {
+    "doc_id": "It Act_(1)",
+    "law_name": "It Act",
+    "section": "(1)",
+    "title": "Procedure and powers",
+    "chunk_id": "It Act_(1)_chunk_0"
+  },
+  {
+    "doc_id": "It Act_60",
+    "law_name": "It Act",
+    "section": 60,
+    "title": "Limitation",
+    "chunk_id": "It Act_60_chunk_0"
+  },
+  {
+    "doc_id": "It Act_61",
+    "law_name": "It Act",
+    "section": 61,
+    "title": "Civil court not to have jurisdiction.",
+    "chunk_id": "It Act_61_chunk_0"
+  },
+  {
+    "doc_id": "It Act_62",
+    "law_name": "It Act",
+    "section": 62,
+    "title": "Appeal to High Court:",
+    "chunk_id": "It Act_62_chunk_0"
+  },
+  {
+    "doc_id": "It Act_63",
+    "law_name": "It Act",
+    "section": 63,
+    "title": "Compounding of contraventions.",
+    "chunk_id": "It Act_63_chunk_0"
+  },
+  {
+    "doc_id": "It Act_64",
+    "law_name": "It Act",
+    "section": 64,
+    "title": "Recovery of '[penalty or compensation].",
+    "chunk_id": "It Act_64_chunk_0"
+  },
+  {
+    "doc_id": "It Act_65",
+    "law_name": "It Act",
+    "section": 65,
+    "title": "Tampering with computer source documents.",
+    "chunk_id": "It Act_65_chunk_0"
+  },
+  {
+    "doc_id": "It Act_66",
+    "law_name": "It Act",
+    "section": "66",
+    "title": "Punishment for cyber terrorism",
+    "chunk_id": "It Act_66_chunk_0"
+  },
+  {
+    "doc_id": "It Act_67",
+    "law_name": "It Act",
+    "section": "67",
+    "title": "Punishment for publishing or transmitting obscene material in electronic form",
+    "chunk_id": "It Act_67_chunk_0"
+  },
+  {
+    "doc_id": "It Act_67A",
+    "law_name": "It Act",
+    "section": "67A",
+    "title": "Publication of book, pamphlet, paper, writing, drawing, painting representation or figure",
+    "chunk_id": "It Act_67A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_67B",
+    "law_name": "It Act",
+    "section": "67B",
+    "title": "Punishment   for publishing or transmitting of material depicting children in  sexually explicit act, etc , in electronic form",
+    "chunk_id": "It Act_67B_chunk_0"
+  },
+  {
+    "doc_id": "It Act_67C",
+    "law_name": "It Act",
+    "section": "67C",
+    "title": "Information, duration, manner and form of information to be retained and preserved under section 67C",
+    "chunk_id": "It Act_67C_chunk_0"
+  },
+  {
+    "doc_id": "It Act_68",
+    "law_name": "It Act",
+    "section": "68",
+    "title": "Power of Controller to give directions",
+    "chunk_id": "It Act_68_chunk_0"
+  },
+  {
+    "doc_id": "It Act_69",
+    "law_name": "It Act",
+    "section": "69",
+    "title": "Power to issue directions for interception or monitoring or decryption of any information through any computer resource",
+    "chunk_id": "It Act_69_chunk_0"
+  },
+  {
+    "doc_id": "It Act_69A",
+    "law_name": "It Act",
+    "section": "69A",
+    "title": "Procedures and safeguards for interception, monitoring or decryption under sub-section (2)",
+    "chunk_id": "It Act_69A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_69B",
+    "law_name": "It Act",
+    "section": "69B",
+    "title": "Procedure and safeguards for monitoring and collecting traffic data or information under sub-section (3)",
+    "chunk_id": "It Act_69B_chunk_0"
+  },
+  {
+    "doc_id": "It Act_70",
+    "law_name": "It Act",
+    "section": "70",
+    "title": "Information security practices and procedures for protected system under section 70",
+    "chunk_id": "It Act_70_chunk_0"
+  },
+  {
+    "doc_id": "It Act_70A",
+    "law_name": "It Act",
+    "section": "70A",
+    "title": "Manner of performing functions and duties of agency under sub-section (3)",
+    "chunk_id": "It Act_70A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_70B",
+    "law_name": "It Act",
+    "section": "70B",
+    "title": "Manner in which functions and duties of agency shall be performed under sub-section (5)",
+    "chunk_id": "It Act_70B_chunk_0"
+  },
+  {
+    "doc_id": "It Act_71",
+    "law_name": "It Act",
+    "section": "71",
+    "title": "Penalty for Misrepresentation",
+    "chunk_id": "It Act_71_chunk_0"
+  },
+  {
+    "doc_id": "It Act_72",
+    "law_name": "It Act",
+    "section": "72",
+    "title": "Penalty for Breach of Confidentiality and Privacy",
+    "chunk_id": "It Act_72_chunk_0"
+  },
+  {
+    "doc_id": "It Act_724",
+    "law_name": "It Act",
+    "section": "724",
+    "title": "Penalty for Disclosure of Information in Breach of Lawful Contract",
+    "chunk_id": "It Act_724_chunk_0"
+  },
+  {
+    "doc_id": "It Act_73",
+    "law_name": "It Act",
+    "section": "73",
+    "title": "Penalty for publishing electronic signature Certificate false in certain particulars.",
+    "chunk_id": "It Act_73_chunk_0"
+  },
+  {
+    "doc_id": "It Act_74",
+    "law_name": "It Act",
+    "section": "74",
+    "title": "Publication for fraudulent purpose.",
+    "chunk_id": "It Act_74_chunk_0"
+  },
+  {
+    "doc_id": "It Act_75",
+    "law_name": "It Act",
+    "section": "75",
+    "title": "Act to apply for offence or contravention committed outside India.",
+    "chunk_id": "It Act_75_chunk_0"
+  },
+  {
+    "doc_id": "It Act_76",
+    "law_name": "It Act",
+    "section": "76",
+    "title": "Confiscation.",
+    "chunk_id": "It Act_76_chunk_0"
+  },
+  {
+    "doc_id": "It Act_77",
+    "law_name": "It Act",
+    "section": "77",
+    "title": "Compensation, penalties or confiscation not to interfere with other punishment.",
+    "chunk_id": "It Act_77_chunk_0"
+  },
+  {
+    "doc_id": "It Act_77A",
+    "law_name": "It Act",
+    "section": "77A",
+    "title": "Compounding of offences.",
+    "chunk_id": "It Act_77A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_77B",
+    "law_name": "It Act",
+    "section": "77B",
+    "title": "Offences with three years imprisonment to be bailable.",
+    "chunk_id": "It Act_77B_chunk_0"
+  },
+  {
+    "doc_id": "It Act_78",
+    "law_name": "It Act",
+    "section": "78",
+    "title": "Power to investigate offences.",
+    "chunk_id": "It Act_78_chunk_0"
+  },
+  {
+    "doc_id": "It Act_79",
+    "law_name": "It Act",
+    "section": "79",
+    "title": "Guidelines to be observed by intermediaries under sub-section (2)",
+    "chunk_id": "It Act_79_chunk_0"
+  },
+  {
+    "doc_id": "It Act_79A",
+    "law_name": "It Act",
+    "section": "79A",
+    "title": "Central Government to notify Examiner of Electronic Evidence.",
+    "chunk_id": "It Act_79A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_80",
+    "law_name": "It Act",
+    "section": "80",
+    "title": "Power of police officer and other officers to enter, search, etc.",
+    "chunk_id": "It Act_80_chunk_0"
+  },
+  {
+    "doc_id": "It Act_81",
+    "law_name": "It Act",
+    "section": "81",
+    "title": "Act to have overriding effect.",
+    "chunk_id": "It Act_81_chunk_0"
+  },
+  {
+    "doc_id": "It Act_81A",
+    "law_name": "It Act",
+    "section": "81A",
+    "title": "",
+    "chunk_id": "It Act_81A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_82",
+    "law_name": "It Act",
+    "section": "82",
+    "title": "Controller, Deputy Controller and Assistant Controller to be public servants.",
+    "chunk_id": "It Act_82_chunk_0"
+  },
+  {
+    "doc_id": "It Act_83",
+    "law_name": "It Act",
+    "section": "83",
+    "title": "Power to give directions.",
+    "chunk_id": "It Act_83_chunk_0"
+  },
+  {
+    "doc_id": "It Act_85",
+    "law_name": "It Act",
+    "section": "85",
+    "title": "Offences by companies",
+    "chunk_id": "It Act_85_chunk_0"
+  },
+  {
+    "doc_id": "It Act_86",
+    "law_name": "It Act",
+    "section": "86",
+    "title": "Removal of difficulties",
+    "chunk_id": "It Act_86_chunk_0"
+  },
+  {
+    "doc_id": "It Act_87",
+    "law_name": "It Act",
+    "section": "87",
+    "title": "Power of Central Government to make rules.",
+    "chunk_id": "It Act_87_chunk_0"
+  },
+  {
+    "doc_id": "It Act_40A",
+    "law_name": "It Act",
+    "section": "40A",
+    "title": "Duties of subscribers under section 40A",
+    "chunk_id": "It Act_40A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_57",
+    "law_name": "It Act",
+    "section": "57",
+    "title": "Form in which appeal may be filed and fee thereof under sub-section (3)",
+    "chunk_id": "It Act_57_chunk_0"
+  },
+  {
+    "doc_id": "It Act_58",
+    "law_name": "It Act",
+    "section": "58",
+    "title": "Power of civil court required to be prescribed under clause (g) of sub-section (2)",
+    "chunk_id": "It Act_58_chunk_0"
+  },
+  {
+    "doc_id": "It Act_52A",
+    "law_name": "It Act",
+    "section": "52A",
+    "title": "Powers and functions of Chairperson of the Appellate Tribunal under section 52A",
+    "chunk_id": "It Act_52A_chunk_0"
+  },
+  {
+    "doc_id": "It Act_88",
+    "law_name": "It Act",
+    "section": "88",
+    "title": "Constitution of Advisory Committee",
+    "chunk_id": "It Act_88_chunk_0"
+  },
+  {
+    "doc_id": "It Act_89",
+    "law_name": "It Act",
+    "section": "89",
+    "title": "",
+    "chunk_id": "It Act_89_chunk_0"
+  },
+  {
+    "doc_id": "It Act_90",
+    "law_name": "It Act",
+    "section": "90",
+    "title": "Power of State Government to make rules.",
+    "chunk_id": "It Act_90_chunk_0"
+  },
+  {
+    "doc_id": "It Act_91",
+    "law_name": "It Act",
+    "section": "91",
+    "title": "[Amendment of Act 45 of 1860].",
+    "chunk_id": "It Act_91_chunk_0"
+  },
+  {
+    "doc_id": "It Act_92",
+    "law_name": "It Act",
+    "section": "92",
+    "title": "[Amendment of Act 1 of 1872].",
+    "chunk_id": "It Act_92_chunk_0"
+  },
+  {
+    "doc_id": "It Act_93",
+    "law_name": "It Act",
+    "section": "93",
+    "title": "[Amendment of Act 18 of 1891].",
+    "chunk_id": "It Act_93_chunk_0"
+  },
+  {
+    "doc_id": "It Act_94",
+    "law_name": "It Act",
+    "section": "94",
+    "title": "[Amendment of Act 2 of 1934].",
+    "chunk_id": "It Act_94_chunk_0"
+  },
+  {
+    "doc_id": "It Act_THE SECOND SCHEDULE",
+    "law_name": "It Act",
+    "section": "THE SECOND SCHEDULE",
+    "title": "ELECTRONIC SIGNATURE OR ELECTRONIC AUTHENTICATION TECHNIQUE AND PROCEDURE",
+    "chunk_id": "It Act_THE SECOND SCHEDULE_chunk_0"
+  },
+  {
+    "doc_id": "It Act_(c",
+    "law_name": "It Act",
+    "section": "(c",
+    "title": "",
+    "chunk_id": "It Act_(c_chunk_0"
+  },
+  {
+    "doc_id": "It Act_(e",
+    "law_name": "It Act",
+    "section": "(e",
+    "title": "",
+    "chunk_id": "It Act_(e_chunk_0"
+  },
+  {
+    "doc_id": "It Act_(g",
+    "law_name": "It Act",
+    "section": "(g",
+    "title": "",
+    "chunk_id": "It Act_(g_chunk_0"
+  },
+  {
+    "doc_id": "It Act_1(b)",
+    "law_name": "It Act",
+    "section": "1(b)",
+    "title": "",
+    "chunk_id": "It Act_1(b)_chunk_0"
+  },
+  {
+    "doc_id": "It Act_1(c)",
+    "law_name": "It Act",
+    "section": "1(c)",
+    "title": "",
+    "chunk_id": "It Act_1(c)_chunk_0"
+  },
+  {
+    "doc_id": "It Act_2.1",
+    "law_name": "It Act",
+    "section": "2.1",
+    "title": "",
+    "chunk_id": "It Act_2.1_chunk_0"
+  },
+  {
+    "doc_id": "It Act_e",
+    "law_name": "It Act",
+    "section": "e",
+    "title": "",
+    "chunk_id": "It Act_e_chunk_0"
+  },
+  {
+    "doc_id": "It Act_g",
+    "law_name": "It Act",
+    "section": "g",
+    "title": "",
+    "chunk_id": "It Act_g_chunk_0"
+  },
+  {
+    "doc_id": "It Act_h",
+    "law_name": "It Act",
+    "section": "h",
+    "title": "",
+    "chunk_id": "It Act_h_chunk_0"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "workspace_name": "demo_fast",
+  "workspace_root": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\demo_fast",
+  "mode": "reuse",
+  "acts_processed": 5,
+  "sections_extracted": 276,
+  "ocr_pages": 0,
+  "flagged_sections": 5,
+  "chunks_indexed": 556,
+  "embedding_backend": "sentence-transformers",
+  "embedding_device": "cuda",
+  "selected_files": [
+    "ADMINISTRATORS_GENERAL_ACT.pdf",
+    "ADVOCATES_ACT.pdf",
+    "ARMS_ACT.pdf",
+    "BANKING_REGULATION_ACT.pdf",
+    "BENAMI_ACT.pdf"
+  ]
+}

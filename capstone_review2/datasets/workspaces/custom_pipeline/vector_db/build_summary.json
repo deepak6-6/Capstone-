@@ -1,0 +1,29 @@
+{
+  "backend": "faiss",
+  "embedding_backend": "sentence-transformers",
+  "embedding_device": "cuda",
+  "legal_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\custom_pipeline\\legal_texts",
+  "vector_folder": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\custom_pipeline\\vector_db",
+  "json_files": [
+    "ADMINISTRATORS_GENERAL_ACT.json",
+    "ADVOCATES_ACT.json",
+    "ARMS_ACT.json",
+    "BANKING_REGULATION_ACT.json",
+    "BENAMI_ACT.json",
+    "BLACK_MONEY_ACT.json",
+    "CABLE_TV_ACT.json",
+    "CENTRAL_EXCISE_ACT.json",
+    "CINEMATOGRAPH_ACT.json",
+    "CIVIL_RIGHTS_ACT.json",
+    "CONTEMPT_OF_COURTS_ACT.json",
+    "COURT_FEES_ACT.json",
+    "CUSTOMS_ACT.json",
+    "DEBT_RECOVERY_ACT.json",
+    "DESIGNS_ACT.json"
+  ],
+  "chunks_indexed": 1608,
+  "skipped_sections": 17,
+  "index_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\custom_pipeline\\vector_db\\legal_index.faiss",
+  "embeddings_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\custom_pipeline\\vector_db\\embeddings.npy",
+  "metadata_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\custom_pipeline\\vector_db\\metadata.json"
+}

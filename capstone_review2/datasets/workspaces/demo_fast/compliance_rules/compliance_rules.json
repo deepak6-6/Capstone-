@@ -1,0 +1,102 @@
+[
+  {
+    "rule_id": "ADMINISTRATORS_GENERAL_ACT_1_FAST_RULE_1",
+    "law_name": "Administrators-General Act 1963",
+    "related_section": "1",
+    "requirement": "(3) It shall come into force on such date2 as the Central Government may, by notification in the Official Gazette, appoint.",
+    "violation_condition": "Non-compliance with Section 1 (Short title, extent and commencement) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Administrators-General Act 1963",
+        "law_code": "ADMINISTRATORS_GENERAL_ACT",
+        "section": "1",
+        "title": "Short title, extent and commencement",
+        "source_file": "ADMINISTRATORS_GENERAL_ACT.pdf",
+        "page_start": 4,
+        "page_end": 4
+      }
+    ]
+  },
+  {
+    "rule_id": "ADMINISTRATORS_GENERAL_ACT_3_FAST_RULE_1",
+    "law_name": "Administrators-General Act 1963",
+    "related_section": "3",
+    "requirement": "(1) The State Government shall appoint an Administrator-General for the State:",
+    "violation_condition": "Non-compliance with Section 3 (Appointment of Administrator-General) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Administrators-General Act 1963",
+        "law_code": "ADMINISTRATORS_GENERAL_ACT",
+        "section": "3",
+        "title": "Appointment of Administrator-General",
+        "source_file": "ADMINISTRATORS_GENERAL_ACT.pdf",
+        "page_start": 4,
+        "page_end": 4
+      }
+    ]
+  },
+  {
+    "rule_id": "ADMINISTRATORS_GENERAL_ACT_4_FAST_RULE_1",
+    "law_name": "Administrators-General Act 1963",
+    "related_section": "4",
+    "requirement": "(1) The State Government may appoint a Deputy or Deputies to assist the Administrator-General; and any Deputy so appointed shall, subject to the control of the State Government and the general or special orders of the Administrator-General, be competent to...",
+    "violation_condition": "Non-compliance with Section 4 (Appointment and powers of Deputy Administrator-General) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Administrators-General Act 1963",
+        "law_code": "ADMINISTRATORS_GENERAL_ACT",
+        "section": "4",
+        "title": "Appointment and powers of Deputy Administrator-General",
+        "source_file": "ADMINISTRATORS_GENERAL_ACT.pdf",
+        "page_start": 4,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "ADMINISTRATORS_GENERAL_ACT_5_FAST_RULE_1",
+    "law_name": "Administrators-General Act 1963",
+    "related_section": "5",
+    "requirement": "The Administrator-General shall be a corporation sole by the name of Administrator-General of the State for which he is appointed, and, as such Administrator-General, shall have perpetual succession and an official seal, and may sue and be sued in his...",
+    "violation_condition": "Non-compliance with Section 5 (Incorporation) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Administrators-General Act 1963",
+        "law_code": "ADMINISTRATORS_GENERAL_ACT",
+        "section": "5",
+        "title": "Incorporation",
+        "source_file": "ADMINISTRATORS_GENERAL_ACT.pdf",
+        "page_start": 5,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "ADMINISTRATORS_GENERAL_ACT_6_FAST_RULE_1",
+    "law_name": "Administrators-General Act 1963",
+    "related_section": "6",
+    "requirement": "So far as regards the Administrator-General of any State, the High Court shall be deemed to be a Court of competent jurisdiction for the purpose of granting probate or letters of administration under any law for the time being in force, wheresoever within the...",
+    "violation_condition": "Non-compliance with Section 6 (Jurisdiction of High Court for the whole State) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Administrators-General Act 1963",
+        "law_code": "ADMINISTRATORS_GENERAL_ACT",
+        "section": "6",
+        "title": "Jurisdiction of High Court for the whole State",
+        "source_file": "ADMINISTRATORS_GENERAL_ACT.pdf",
+        "page_start": 5,
+        "page_end": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "workspace_name": "custom_pipeline",
+  "workspace_root": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\workspaces\\custom_pipeline",
+  "mode": "reuse",
+  "acts_processed": 15,
+  "sections_extracted": 820,
+  "ocr_pages": 12,
+  "flagged_sections": 17,
+  "chunks_indexed": 1608,
+  "embedding_backend": "sentence-transformers",
+  "embedding_device": "cuda",
+  "selected_files": [
+    "ADMINISTRATORS_GENERAL_ACT.pdf",
+    "ADVOCATES_ACT.pdf",
+    "ARMS_ACT.pdf",
+    "BANKING_REGULATION_ACT.pdf",
+    "BENAMI_ACT.pdf",
+    "BLACK_MONEY_ACT.pdf",
+    "CABLE_TV_ACT.pdf",
+    "CENTRAL_EXCISE_ACT.pdf",
+    "CINEMATOGRAPH_ACT.pdf",
+    "CIVIL_RIGHTS_ACT.pdf",
+    "CONTEMPT_OF_COURTS_ACT.pdf",
+    "COURT_FEES_ACT.pdf",
+    "CUSTOMS_ACT.pdf",
+    "DEBT_RECOVERY_ACT.pdf",
+    "DESIGNS_ACT.pdf"
+  ]
+}

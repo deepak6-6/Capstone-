@@ -1,0 +1,502 @@
+[
+  {
+    "rule_id": "DESIGNS_ACT_1_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "1",
+    "requirement": "(3) It shall come into force on such date as the Central Government may, by notification, appoint and different dates may be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be...",
+    "violation_condition": "Non-compliance with Section 1 ((1) This Act may be called the Design Act, 2000) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "1",
+        "title": "(1) This Act may be called the Design Act, 2000",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 1,
+        "page_end": 1
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_2_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "2",
+    "requirement": "context. (a) “article” means any article of manufacture and any substance, artificial, or partly artificial and partly natural and includes any part of an article capable of being made and sold separately; (b) “Controller” means the Controller-General of...",
+    "violation_condition": "Non-compliance with Section 2 (In this Act, unless there is anything repugnant in the subject or) or failure to satisfy the stated legal requirement.",
+    "penalty": "context. (a) “article” means any article of manufacture and any substance, artificial, or partly artificial and partly natural and includes any part of an article capable of being made and sold separately; (b) “Controller” means the Controller-General of...",
+    "risk_level": "Medium",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "2",
+        "title": "In this Act, unless there is anything repugnant in the subject or",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 1,
+        "page_end": 2
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_3_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "3",
+    "requirement": "sub-section (1) of section 4 of the Trade and Merchandise Marks Act, 1958 shall be the Controller of Designs for the purposes of this Act.",
+    "violation_condition": "Non-compliance with Section 3 ((1) The Controller General of Patents, Designs and Trade Marks appointed under) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "3",
+        "title": "(1) The Controller General of Patents, Designs and Trade Marks appointed under",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 2,
+        "page_end": 2
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_4_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "4",
+    "requirement": "(a) is not new or original; or b) has been disclosed to the public anywhere in India or in any other country by publication in tangible form or by use or in any other way prior to the filing date, or where applicable, the priority date of the application for...",
+    "violation_condition": "Non-compliance with Section 4 (A design which) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "4",
+        "title": "A design which",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 2,
+        "page_end": 2
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_5_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "5",
+    "requirement": "Application registration of designs Provided that the Controller shall before such registration refer the application for examination, by an examiner appointed under sub-section (2) of section 3, as to whether such design is capable of being registered under...",
+    "violation_condition": "Non-compliance with Section 5 ((1) The Controller may, on the application of any person claiming to be) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "5",
+        "title": "(1) The Controller may, on the application of any person claiming to be",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 2,
+        "page_end": 3
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_6_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "6",
+    "requirement": "Registration on to be in (2) Any question arising as to the class within which any article falls shall be determined by the Controller whose decision in the matter shall be final. respect of particular article.",
+    "violation_condition": "Non-compliance with Section 6 ((1) A design may be registered in respect of any or all of the articles comprised) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "6",
+        "title": "(1) A design may be registered in respect of any or all of the articles comprised",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 3,
+        "page_end": 3
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_7_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "7",
+    "requirement": "publication of the prescribed particulars of the design to be published in such manner as may be prescribed and thereafter the design shall be open to public inspection Publication of particulars of registered Design",
+    "violation_condition": "Non-compliance with Section 7 (The Controller shall, as soon as may be after the registration of a design, cause) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "7",
+        "title": "The Controller shall, as soon as may be after the registration of a design, cause",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 3,
+        "page_end": 3
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_8_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "8",
+    "requirement": "at any time before a design has been registered that by virtue of any assignment or agreement in writing made by the applicant or one of the applicants for registration of the design or by operation of law, the claimant would, if the design were then...",
+    "violation_condition": "Non-compliance with Section 8 ((1) If the Controller is satisfied on a claim made in the prescribed manner) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "8",
+        "title": "(1) If the Controller is satisfied on a claim made in the prescribed manner",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 3,
+        "page_end": 4
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_10_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "10",
+    "requirement": "register of designs, wherein shall be entered the names and addresses of proprietors of registered designs, notifications of assignments and of transmissions of registered designs, and such other matter as may be prescribed and such register may be maintained...",
+    "violation_condition": "Non-compliance with Section 10 ((1) There shall be kept at the Patent Office a book called the) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "10",
+        "title": "(1) There shall be kept at the Patent Office a book called the",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 4,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_11_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "11",
+    "requirement": "Copyright on registration (2) If, before the expiration of the said ten years, application for the extension of the period of copyright is made to the Controller in the prescribed manner, the Controller shall, on payment of the prescribed fee, extend the...",
+    "violation_condition": "Non-compliance with Section 11 ((1) When a design is registered, the registered proprietor of the design shall,) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "11",
+        "title": "(1) When a design is registered, the registered proprietor of the design shall,",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 5,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_12_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "12",
+    "requirement": "(2) An application under this section shall contain a statement, verified in the prescribed manner, fully setting out the circumstances which led to the failure to pay the prescribed fee, and the Controller may require from the applicant such further evidence...",
+    "violation_condition": "Non-compliance with Section 12 ((1) Where a design has ceased to have effect by reason of failure) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "12",
+        "title": "(1) Where a design has ceased to have effect by reason of failure",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 5,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_13_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "13",
+    "requirement": "so desires or the Controller thinks fit, the Controller is satisfied that the failure to pay the fee for extension of the period of copyright was unintentional and that there has been no undue delay in the making of the application, the Controller shall upon...",
+    "violation_condition": "Non-compliance with Section 13 ((1) If, after hearing the applicant in cases where the applicant) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "13",
+        "title": "(1) If, after hearing the applicant in cases where the applicant",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 5,
+        "page_end": 5
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_14_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "14",
+    "requirement": "of the registered proprietor shall be subject to such provisions as may be prescribed and to such other provisions as the Controller thinks fit to impose for the protection or compensation of persons who may have begun to avail themselves of, or have taken...",
+    "violation_condition": "Non-compliance with Section 14 ((1) Where the registration of a design is restored, the rights) or failure to satisfy the stated legal requirement.",
+    "penalty": "of the registered proprietor shall be subject to such provisions as may be prescribed and to such other provisions as the Controller thinks fit to impose for the protection or compensation of persons who may have begun to avail themselves of, or have taken...",
+    "risk_level": "Medium",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "14",
+        "title": "(1) Where the registration of a design is restored, the rights",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 5,
+        "page_end": 6
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_15_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "15",
+    "requirement": "design has been applied, the proprietor shall- (a) (if exact representations or specimens were not finished on the application for registration) furnish to the Controller the prescribed number of exact representations or specimens of the design; and, if he...",
+    "violation_condition": "Non-compliance with Section 15 ((1) Before delivery on sale of any articles to which a registered) or failure to satisfy the stated legal requirement.",
+    "penalty": "design has been applied, the proprietor shall- (a) (if exact representations or specimens were not finished on the application for registration) furnish to the Controller the prescribed number of exact representations or specimens of the design; and, if he...",
+    "risk_level": "High",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "15",
+        "title": "(1) Before delivery on sale of any articles to which a registered",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 6,
+        "page_end": 6
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_16_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "16",
+    "requirement": "in such circumstances as would make it contrary to good faith for that other person to use or publish the design, and the disclosure of a design in breach of good faith by any person, other than the proprietor of the design, and the acceptance of a first and...",
+    "violation_condition": "Non-compliance with Section 16 (The disclosure of a design by the proprietor to any other person,) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "16",
+        "title": "The disclosure of a design by the proprietor to any other person,",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 6,
+        "page_end": 6
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_18_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "18",
+    "requirement": "Information as to as may enable the Controller to identify the design, and on payment of the prescribed fee, the Controller shall inform such person whether the registration still exists in respect of the design, and, if so, in respect of what classes of...",
+    "violation_condition": "Non-compliance with Section 18 (On the request of any person furnishing such information) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "18",
+        "title": "On the request of any person furnishing such information",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 6,
+        "page_end": 7
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_19_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "19",
+    "requirement": "(2) An appeal shall lie from any order of the Controller under this section to the High Court, and the Controller may at any time refer any such petition to the High Court, and the High Court shall decide any petition so referred.",
+    "violation_condition": "Non-compliance with Section 19 ((1) Any person interested may present a petition for the) or failure to satisfy the stated legal requirement.",
+    "penalty": "cancellation of the registration of a design at any time after the registration of the design, to the Controller on any of the following grounds, namely:- (a) that the design has been previously registered in India; or (b) that it has been published in India...",
+    "risk_level": "Medium",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "19",
+        "title": "(1) Any person interested may present a petition for the",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 7,
+        "page_end": 7
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_20_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "20",
+    "requirement": "against the Government as it has against any person and the provisions of Chapter XVII of the Patents Act, 1970 shall apply to registered designs as they apply to patents.",
+    "violation_condition": "Non-compliance with Section 20 (A registered design shall have to all intents the like effect as) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "20",
+        "title": "A registered design shall have to all intents the like effect as",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 7,
+        "page_end": 7
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_21_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "21",
+    "requirement": "applied, at an industrial or other exhibition to which the provisions of this section have been extended by the Central Government by notification in the Official Gazette, or the publication of a description of the design, during or after the period of the...",
+    "violation_condition": "Non-compliance with Section 21 (The exhibition of a design, or of any article to which a design is) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "21",
+        "title": "The exhibition of a design, or of any article to which a design is",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 7,
+        "page_end": 8
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_23_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "23",
+    "requirement": "of the validity of a patent, and to the remedy in case of groundless threats of legal proceedings by a patentee shall apply in the case of registered designs in like manner as they apply in the case of patents, with the substitution of references to the...",
+    "violation_condition": "Non-compliance with Section 23 (The provisions of the Patents Act, 1970 with regard to certificates) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "23",
+        "title": "The provisions of the Patents Act, 1970 with regard to certificates",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 9,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_24_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "24",
+    "requirement": "Fees (2) A proceeding in respect of which a fee is payable under this Act or the rules made thereunder shall be of no effect unless the fee has been paid.",
+    "violation_condition": "Non-compliance with Section 24 ((1) There shall be paid in respect of the registration of designs) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "24",
+        "title": "(1) There shall be paid in respect of the registration of designs",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 9,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_26_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "26",
+    "requirement": "be open to the inspection of the public, subject to the provisions of this Act; and certified copies, sealed with the seal of the Patent Office, of any entry in any such register shall be given to any person requiring the same on payment of the prescribed fee:",
+    "violation_condition": "Non-compliance with Section 26 (Every register kept under this Act shall at all convenient times) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "26",
+        "title": "Every register kept under this Act shall at all convenient times",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 9,
+        "page_end": 9
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_27_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "27",
+    "requirement": "the report referred to in section 45 shall not in any case be published Privilege of reports of Controller or be open to public inspection.",
+    "violation_condition": "Non-compliance with Section 27 (Reports of or to the Controller made under this Act other than) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "27",
+        "title": "Reports of or to the Controller made under this Act other than",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 9,
+        "page_end": 10
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_28_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "28",
+    "requirement": "the application and any drawings, photographs, tracings, representations or specimens left in connection with the application shall not at any time be open to public inspection or be published by the Controller.",
+    "violation_condition": "Non-compliance with Section 28 (Where an application for a design has been abandoned or refused,) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "28",
+        "title": "Where an application for a design has been abandoned or refused,",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 10,
+        "page_end": 10
+      }
+    ]
+  },
+  {
+    "rule_id": "DESIGNS_ACT_30_FAST_RULE_1",
+    "law_name": "Designs Act 2000",
+    "related_section": "30",
+    "requirement": "transmission or other operation of law to the copyright in a registered design, he may make application in the prescribed form to the Controller to register his title, and the Controller shall, on receipt of such application and on proof of title to his...",
+    "violation_condition": "Non-compliance with Section 30 ((1) Where a person becomes entitled by assignments,) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Designs Act 2000",
+        "law_code": "DESIGNS_ACT",
+        "section": "30",
+        "title": "(1) Where a person becomes entitled by assignments,",
+        "source_file": "DESIGNS_ACT.pdf",
+        "page_start": 10,
+        "page_end": 11
+      }
+    ]
+  }
+]

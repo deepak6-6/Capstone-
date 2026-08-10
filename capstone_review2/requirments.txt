@@ -1,0 +1,11 @@
+ollama
+pdfplumber
+tqdm
+easyocr 
+pdf2image 
+pillow 
+torch 
+torchvision
+sentence-transformers 
+faiss-cpu 
+numpy

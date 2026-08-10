@@ -1,0 +1,162 @@
+[
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_9_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "9",
+    "requirement": "(3) This Act shall come into force on such date4 as the Central Government may, by notification in the Official Gazette, appoint:",
+    "violation_condition": "Non-compliance with Section 9 (The Cinematograph (Amendment) Act, 2023 (12 of 2023)) or failure to satisfy the stated legal requirement.",
+    "penalty": "Provided that the applicant for the certificate, any distributor or exhibitor or any other person to whom the rights in the film have passed shall not be liable for punishment under any law relating to obscenity in respect of any matter contained in the film...",
+    "risk_level": "Medium",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "9",
+        "title": "The Cinematograph (Amendment) Act, 2023 (12 of 2023)",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 2,
+        "page_end": 14
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_10_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "10",
+    "requirement": "Save as otherwise provided in this Part, no person shall give an exhibition by means of a cinematograph elsewhere than in a place licensed under this Part or otherwise than in compliance with any conditions and restrictions imposed by such licence.",
+    "violation_condition": "Non-compliance with Section 10 (Cinematograph exhibitions to be licensed) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "10",
+        "title": "Cinematograph exhibitions to be licensed",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 14,
+        "page_end": 14
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_11_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "11",
+    "requirement": "The authority having power to grant licences under this Part (hereinafter referred to as the licensing authority) shall be the district magistrate:",
+    "violation_condition": "Non-compliance with Section 11 (Licensing authority) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "11",
+        "title": "Licensing authority",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 14,
+        "page_end": 14
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_12_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "12",
+    "requirement": "(1) The licensing authority shall not grant a licence under this Part, unless it is satisfied that- (a) the rules made under this Part have been substantially complied with, and (b) adequate precautions have been taken in the place, in respect of which the...",
+    "violation_condition": "Non-compliance with Section 12 (Restrictions on powers of licensing authority) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "12",
+        "title": "Restrictions on powers of licensing authority",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 14,
+        "page_end": 15
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_13_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "13",
+    "requirement": "cases.-(1) The Lieutenant-Governor or, as the case may be, the Chief Commissioner, in respect of the 1[whole or any part of a Union territory], and the District Magistrate in respect of the district within his jurisdiction, may, if he is of opinion that any...",
+    "violation_condition": "Non-compliance with Section 13 (Power of Central Government or local authority to suspend exhibition of films in certain) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "13",
+        "title": "Power of Central Government or local authority to suspend exhibition of films in certain",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 15,
+        "page_end": 15
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_14_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "14",
+    "requirement": "If the owner or person in charge of a cinematograph uses the same or allows it to be used, or if the owner or occupier of any place permits that place to be used in contravention of the provisions of this Part or of the rule made thereunder, or of the...",
+    "violation_condition": "Non-compliance with Section 14 (Penalties for contravention of this Part) or failure to satisfy the stated legal requirement.",
+    "penalty": "If the owner or person in charge of a cinematograph uses the same or allows it to be used, or if the owner or occupier of any place permits that place to be used in contravention of the provisions of this Part or of the rule made thereunder, or of the...",
+    "risk_level": "High",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "14",
+        "title": "Penalties for contravention of this Part",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 15,
+        "page_end": 15
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_15_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "15",
+    "requirement": "Provided further that no order under this section shall be made without giving the holder of the licence a reasonable opportunity of being heard.] 16.",
+    "violation_condition": "Non-compliance with Section 15 (Power to revoke or suspend licence) or failure to satisfy the stated legal requirement.",
+    "penalty": "(2) Where the holder of a licence has been imposed penalty for contravention under clauses (d) to (f) of sub-section (1) of section 7 or section 14, the licence may be suspended by the licensing authority for a period not exceeding thirty days:",
+    "risk_level": "High",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "15",
+        "title": "Power to revoke or suspend licence",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 15,
+        "page_end": 16
+      }
+    ]
+  },
+  {
+    "rule_id": "CINEMATOGRAPH_ACT_18_FAST_RULE_1",
+    "law_name": "Cinematograph Act 1952",
+    "related_section": "18",
+    "requirement": "Provided that in relation to Part A States and Part B States the repeal shall have effect only in so far as the said Act relates to the sanctioning of cinematograph films for exhibition.",
+    "violation_condition": "Non-compliance with Section 18 (Repeal) or failure to satisfy the stated legal requirement.",
+    "penalty": "Not specified in the retrieved section preview",
+    "risk_level": "Low",
+    "citations": [
+      {
+        "law_name": "Cinematograph Act 1952",
+        "law_code": "CINEMATOGRAPH_ACT",
+        "section": "18",
+        "title": "Repeal",
+        "source_file": "CINEMATOGRAPH_ACT.pdf",
+        "page_start": 16,
+        "page_end": 17
+      }
+    ]
+  }
+]

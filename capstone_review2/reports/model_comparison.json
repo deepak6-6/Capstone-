@@ -1,0 +1,2313 @@
+{
+  "eval_set_path": "C:\\Users\\nagad\\OneDrive\\Documents\\Playground\\capstone_review2\\datasets\\eval\\legal_eval_set.jsonl",
+  "query_count": 60,
+  "models": {
+    "rag_baseline": {
+      "query_count": 60,
+      "act_match_rate": 0.6833,
+      "section_hit_at_5": 0.4,
+      "recall_at_5": 0.4,
+      "recall_at_10": 0.6167,
+      "mrr": 0.3183,
+      "citation_correctness_rate": 0.4,
+      "grounded_answer_rate": 1.0,
+      "details": [
+        {
+          "model": "rag_baseline",
+          "query_id": "general_001",
+          "category": "general",
+          "query": "What section defines a valid contract under the Indian Contract Act?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "PARTNERSHIP_ACT",
+          "top_section": "11",
+          "act_match": 0.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_002",
+          "category": "general",
+          "query": "What does the Indian Contract Act say about who is competent to contract?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "PARTNERSHIP_ACT",
+          "top_section": "11",
+          "act_match": 0.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.25,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_003",
+          "category": "general",
+          "query": "Which provision explains fraud under the Indian Contract Act?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "17"
+          ],
+          "top_law_code": "CONTRACT_ACT",
+          "top_section": "238",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.14285714285714285,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_004",
+          "category": "general",
+          "query": "What is the rule for compensation when a contract is broken?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "73"
+          ],
+          "top_law_code": "CONTRACT_ACT",
+          "top_section": "73",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_005",
+          "category": "general",
+          "query": "Which section deals with compensation where a penalty is named in the contract?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "74"
+          ],
+          "top_law_code": "ELECTRICITY_ACT",
+          "top_section": "67",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_006",
+          "category": "general",
+          "query": "What does the Transfer of Property Act say about transfer by ostensible owner?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "41"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "44",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_007",
+          "category": "general",
+          "query": "Which provision covers transfer by an unauthorised person who later acquires interest in the property?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "43"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "44",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_008",
+          "category": "general",
+          "query": "Where is sale of immovable property defined under the Transfer of Property Act?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "54"
+          ],
+          "top_law_code": "INCOME_TAX_ACT",
+          "top_section": "269R",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.14285714285714285,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_009",
+          "category": "general",
+          "query": "Which section defines mortgage under the Transfer of Property Act?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "58"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "48",
+          "act_match": 0.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_010",
+          "category": "general",
+          "query": "What is the section for gift under the Transfer of Property Act?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "122"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "123",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.16666666666666666,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_011",
+          "category": "general",
+          "query": "Which section of the Registration Act requires compulsory registration of certain documents?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "17"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "32",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_012",
+          "category": "general",
+          "query": "What does the Registration Act say about documents of which registration is optional?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "18"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "32",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_013",
+          "category": "general",
+          "query": "Who can present documents for registration under the Registration Act?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "32"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "32",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_014",
+          "category": "general",
+          "query": "What is the effect of non-registration of a required document under the Registration Act?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "49"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "32",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_015",
+          "category": "general",
+          "query": "Which section discusses specific performance of contracts under the Specific Relief Act?",
+          "expected_law_code": "SPECIFIC_RELIEF_ACT",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "SPECIFIC_RELIEF_ACT",
+          "top_section": "10",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_016",
+          "category": "general",
+          "query": "What contracts are not specifically enforceable under the Specific Relief Act?",
+          "expected_law_code": "SPECIFIC_RELIEF_ACT",
+          "expected_sections": [
+            "14"
+          ],
+          "top_law_code": "SPECIFIC_RELIEF_ACT",
+          "top_section": "4",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.1111111111111111,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_017",
+          "category": "general",
+          "query": "Which section lists personal bars to relief in specific performance?",
+          "expected_law_code": "SPECIFIC_RELIEF_ACT",
+          "expected_sections": [
+            "16"
+          ],
+          "top_law_code": "MOTOR_VEHICLES_ACT",
+          "top_section": "110",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_018",
+          "category": "general",
+          "query": "What does Section 9 of the Code of Civil Procedure provide?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "9"
+          ],
+          "top_law_code": "LAND_ACQUISITION_RR_ACT",
+          "top_section": "60",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_019",
+          "category": "general",
+          "query": "Which section of CPC deals with stay of suit?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "CPC",
+          "top_section": "16",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_020",
+          "category": "general",
+          "query": "Where is res judicata provided in the Code of Civil Procedure?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "CPC",
+          "top_section": "128",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_021",
+          "category": "general",
+          "query": "Which provision requires notice before filing a suit against the Government under CPC?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "80"
+          ],
+          "top_law_code": "LLP_ACT",
+          "top_section": "67",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_022",
+          "category": "general",
+          "query": "What are consumer definitions under the Consumer Protection Act 2019?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "2"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "1",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_023",
+          "category": "general",
+          "query": "Which section deals with jurisdiction of District Commission under the Consumer Protection Act 2019?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "34"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "1",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_024",
+          "category": "general",
+          "query": "How is a complaint filed before the District Commission under the Consumer Protection Act?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "35"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "81",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_025",
+          "category": "general",
+          "query": "Which section deals with the jurisdiction of the State Commission under the Consumer Protection Act?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "47"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "18",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_026",
+          "category": "general",
+          "query": "What is an arbitration agreement under the Arbitration and Conciliation Act?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "7"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "7",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_027",
+          "category": "general",
+          "query": "Which section allows a judicial authority to refer parties to arbitration?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "8"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "11",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_028",
+          "category": "general",
+          "query": "What provision deals with interim measures by court in arbitration matters?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "9"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "9",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_029",
+          "category": "general",
+          "query": "Which section is about appointment of arbitrators under the Arbitration and Conciliation Act?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "11",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "general_030",
+          "category": "general",
+          "query": "Where is setting aside of arbitral award provided under the Arbitration and Conciliation Act?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "34"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "34",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_001",
+          "category": "corporate",
+          "query": "What does the Companies Act say about Board composition?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "149"
+          ],
+          "top_law_code": "PCPNDT_ACT",
+          "top_section": "11",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_002",
+          "category": "corporate",
+          "query": "Which section defines the duties of directors under the Companies Act 2013?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "166"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "166",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_003",
+          "category": "corporate",
+          "query": "What is the rule on loans to directors under the Companies Act?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "185"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "185",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_004",
+          "category": "corporate",
+          "query": "Which section governs related party transactions under the Companies Act?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "188"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "166",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_005",
+          "category": "corporate",
+          "query": "Where is class action provided under the Companies Act 2013?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "245"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "37",
+          "act_match": 0.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_006",
+          "category": "corporate",
+          "query": "Which section allows a financial creditor to initiate CIRP under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "7"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "25A",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_007",
+          "category": "corporate",
+          "query": "What is the provision for initiation of CIRP by an operational creditor under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "9"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "9",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_008",
+          "category": "corporate",
+          "query": "Which section permits a corporate applicant to initiate insolvency under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "207",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_009",
+          "category": "corporate",
+          "query": "What does Section 29A of the IBC deal with?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "29A"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "6",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_010",
+          "category": "corporate",
+          "query": "Where is approval of the resolution plan provided under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "31"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "54K",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_011",
+          "category": "corporate",
+          "query": "Which provision defines cheque under the Negotiable Instruments Act?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "6"
+          ],
+          "top_law_code": "NI_ACT",
+          "top_section": "13",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_012",
+          "category": "corporate",
+          "query": "What is a negotiable instrument under the Negotiable Instruments Act?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "13"
+          ],
+          "top_law_code": "NI_ACT",
+          "top_section": "60",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_013",
+          "category": "corporate",
+          "query": "Which section covers dishonour of cheque for insufficiency of funds?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "138"
+          ],
+          "top_law_code": "NI_ACT",
+          "top_section": "146",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.1,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_014",
+          "category": "corporate",
+          "query": "What is the rule for offences by companies under the Negotiable Instruments Act?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "141"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "450",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_015",
+          "category": "corporate",
+          "query": "Which section of the Competition Act deals with anti-competitive agreements?",
+          "expected_law_code": "COMPETITION_ACT",
+          "expected_sections": [
+            "3"
+          ],
+          "top_law_code": "COMPETITION_ACT",
+          "top_section": "49",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_016",
+          "category": "corporate",
+          "query": "What does the Competition Act say about abuse of dominant position?",
+          "expected_law_code": "COMPETITION_ACT",
+          "expected_sections": [
+            "4"
+          ],
+          "top_law_code": "COMPETITION_ACT",
+          "top_section": "4",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_017",
+          "category": "corporate",
+          "query": "Where are orders after inquiry into agreements or abuse of dominance provided under the Competition Act?",
+          "expected_law_code": "COMPETITION_ACT",
+          "expected_sections": [
+            "27"
+          ],
+          "top_law_code": "TRAI_ACT",
+          "top_section": "29",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_018",
+          "category": "corporate",
+          "query": "Which section defines supply under the CGST Act?",
+          "expected_law_code": "CGST_ACT",
+          "expected_sections": [
+            "7"
+          ],
+          "top_law_code": "CGST_ACT",
+          "top_section": "2",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_019",
+          "category": "corporate",
+          "query": "What is the provision for eligibility and conditions for input tax credit under CGST?",
+          "expected_law_code": "CGST_ACT",
+          "expected_sections": [
+            "16"
+          ],
+          "top_law_code": "CGST_ACT",
+          "top_section": "53",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "corporate_020",
+          "category": "corporate",
+          "query": "Which section covers interest on delayed payment of tax under the CGST Act?",
+          "expected_law_code": "CGST_ACT",
+          "expected_sections": [
+            "50"
+          ],
+          "top_law_code": "INCOME_TAX_ACT",
+          "top_section": "214",
+          "act_match": 0.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_001",
+          "category": "digital",
+          "query": "What does the IT Act say about compensation for failure to protect data?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "43A"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "54G",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.1111111111111111,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_002",
+          "category": "digital",
+          "query": "Which section covers identity theft under the Information Technology Act?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "66C"
+          ],
+          "top_law_code": "AADHAAR_ACT",
+          "top_section": "30",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_003",
+          "category": "digital",
+          "query": "What is the obligation of intermediaries to preserve information under the IT Act?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "67C"
+          ],
+          "top_law_code": "IT_ACT",
+          "top_section": "67C",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_004",
+          "category": "digital",
+          "query": "Which section authorises blocking public access to information under the IT Act?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "69A"
+          ],
+          "top_law_code": "RTI_ACT",
+          "top_section": "9",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_005",
+          "category": "digital",
+          "query": "What does the IT Act say about disclosure of information in breach of lawful contract?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "72A"
+          ],
+          "top_law_code": "RTI_ACT",
+          "top_section": "8",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.1,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_006",
+          "category": "digital",
+          "query": "Which provision gives the grounds for processing personal data under the DPDP Act?",
+          "expected_law_code": "DPDP_ACT",
+          "expected_sections": [
+            "4"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "17",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.14285714285714285,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_007",
+          "category": "digital",
+          "query": "What are the general obligations of a data fiduciary under the DPDP Act?",
+          "expected_law_code": "DPDP_ACT",
+          "expected_sections": [
+            "8"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "8",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_008",
+          "category": "digital",
+          "query": "Which section gives the right to information about personal data under the DPDP Act?",
+          "expected_law_code": "DPDP_ACT",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "15",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_009",
+          "category": "digital",
+          "query": "Which section of the Aadhaar Act deals with security and confidentiality of information?",
+          "expected_law_code": "AADHAAR_ACT",
+          "expected_sections": [
+            "28"
+          ],
+          "top_law_code": "PMLA",
+          "top_section": "12A",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.1,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "rag_baseline",
+          "query_id": "digital_010",
+          "category": "digital",
+          "query": "What are the restrictions on sharing core biometric information under the Aadhaar Act?",
+          "expected_law_code": "AADHAAR_ACT",
+          "expected_sections": [
+            "29"
+          ],
+          "top_law_code": "AADHAAR_ACT",
+          "top_section": "29",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        }
+      ]
+    },
+    "proposed_model": {
+      "query_count": 60,
+      "act_match_rate": 0.9667,
+      "section_hit_at_5": 0.8,
+      "recall_at_5": 0.8,
+      "recall_at_10": 0.8333,
+      "mrr": 0.6892,
+      "citation_correctness_rate": 0.8,
+      "grounded_answer_rate": 0.9833,
+      "details": [
+        {
+          "model": "proposed_model",
+          "query_id": "general_001",
+          "category": "general",
+          "query": "What section defines a valid contract under the Indian Contract Act?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "CONTRACT_ACT",
+          "top_section": "10",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_002",
+          "category": "general",
+          "query": "What does the Indian Contract Act say about who is competent to contract?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "CONTRACT_ACT",
+          "top_section": "11",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_003",
+          "category": "general",
+          "query": "Which provision explains fraud under the Indian Contract Act?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "17"
+          ],
+          "top_law_code": "CONTRACT_ACT",
+          "top_section": "17",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_004",
+          "category": "general",
+          "query": "What is the rule for compensation when a contract is broken?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "73"
+          ],
+          "top_law_code": "CONTRACT_ACT",
+          "top_section": "73",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_005",
+          "category": "general",
+          "query": "Which section deals with compensation where a penalty is named in the contract?",
+          "expected_law_code": "CONTRACT_ACT",
+          "expected_sections": [
+            "74"
+          ],
+          "top_law_code": "INCOME_TAX_ACT",
+          "top_section": "271E",
+          "act_match": 0.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_006",
+          "category": "general",
+          "query": "What does the Transfer of Property Act say about transfer by ostensible owner?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "41"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "41",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_007",
+          "category": "general",
+          "query": "Which provision covers transfer by an unauthorised person who later acquires interest in the property?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "43"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "20",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_008",
+          "category": "general",
+          "query": "Where is sale of immovable property defined under the Transfer of Property Act?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "54"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "8",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_009",
+          "category": "general",
+          "query": "Which section defines mortgage under the Transfer of Property Act?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "58"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "8",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.2,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_010",
+          "category": "general",
+          "query": "What is the section for gift under the Transfer of Property Act?",
+          "expected_law_code": "TPA",
+          "expected_sections": [
+            "122"
+          ],
+          "top_law_code": "TPA",
+          "top_section": "15",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.1111111111111111,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_011",
+          "category": "general",
+          "query": "Which section of the Registration Act requires compulsory registration of certain documents?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "17"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "18",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_012",
+          "category": "general",
+          "query": "What does the Registration Act say about documents of which registration is optional?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "18"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "18",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_013",
+          "category": "general",
+          "query": "Who can present documents for registration under the Registration Act?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "32"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "32",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_014",
+          "category": "general",
+          "query": "What is the effect of non-registration of a required document under the Registration Act?",
+          "expected_law_code": "REGISTRATION_ACT",
+          "expected_sections": [
+            "49"
+          ],
+          "top_law_code": "REGISTRATION_ACT",
+          "top_section": "49",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_015",
+          "category": "general",
+          "query": "Which section discusses specific performance of contracts under the Specific Relief Act?",
+          "expected_law_code": "SPECIFIC_RELIEF_ACT",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "SPECIFIC_RELIEF_ACT",
+          "top_section": "10",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_016",
+          "category": "general",
+          "query": "What contracts are not specifically enforceable under the Specific Relief Act?",
+          "expected_law_code": "SPECIFIC_RELIEF_ACT",
+          "expected_sections": [
+            "14"
+          ],
+          "top_law_code": "SPECIFIC_RELIEF_ACT",
+          "top_section": "14",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_017",
+          "category": "general",
+          "query": "Which section lists personal bars to relief in specific performance?",
+          "expected_law_code": "SPECIFIC_RELIEF_ACT",
+          "expected_sections": [
+            "16"
+          ],
+          "top_law_code": "SPECIFIC_RELIEF_ACT",
+          "top_section": "16",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_018",
+          "category": "general",
+          "query": "What does Section 9 of the Code of Civil Procedure provide?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "9"
+          ],
+          "top_law_code": "CPC",
+          "top_section": "158",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_019",
+          "category": "general",
+          "query": "Which section of CPC deals with stay of suit?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "CPC",
+          "top_section": "5A",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_020",
+          "category": "general",
+          "query": "Where is res judicata provided in the Code of Civil Procedure?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "CPC",
+          "top_section": "158",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_021",
+          "category": "general",
+          "query": "Which provision requires notice before filing a suit against the Government under CPC?",
+          "expected_law_code": "CPC",
+          "expected_sections": [
+            "80"
+          ],
+          "top_law_code": "CPC",
+          "top_section": "5A",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_022",
+          "category": "general",
+          "query": "What are consumer definitions under the Consumer Protection Act 2019?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "2"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "2",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_023",
+          "category": "general",
+          "query": "Which section deals with jurisdiction of District Commission under the Consumer Protection Act 2019?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "34"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "34",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_024",
+          "category": "general",
+          "query": "How is a complaint filed before the District Commission under the Consumer Protection Act?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "35"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "36",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.125,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_025",
+          "category": "general",
+          "query": "Which section deals with the jurisdiction of the State Commission under the Consumer Protection Act?",
+          "expected_law_code": "CONSUMER_ACT",
+          "expected_sections": [
+            "47"
+          ],
+          "top_law_code": "CONSUMER_ACT",
+          "top_section": "42",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_026",
+          "category": "general",
+          "query": "What is an arbitration agreement under the Arbitration and Conciliation Act?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "7"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "7",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_027",
+          "category": "general",
+          "query": "Which section allows a judicial authority to refer parties to arbitration?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "8"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "45",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_028",
+          "category": "general",
+          "query": "What provision deals with interim measures by court in arbitration matters?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "9"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "9",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_029",
+          "category": "general",
+          "query": "Which section is about appointment of arbitrators under the Arbitration and Conciliation Act?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "11",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "general_030",
+          "category": "general",
+          "query": "Where is setting aside of arbitral award provided under the Arbitration and Conciliation Act?",
+          "expected_law_code": "ARBITRATION_ACT",
+          "expected_sections": [
+            "34"
+          ],
+          "top_law_code": "ARBITRATION_ACT",
+          "top_section": "34",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_001",
+          "category": "corporate",
+          "query": "What does the Companies Act say about Board composition?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "149"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "79",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_002",
+          "category": "corporate",
+          "query": "Which section defines the duties of directors under the Companies Act 2013?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "166"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "166",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_003",
+          "category": "corporate",
+          "query": "What is the rule on loans to directors under the Companies Act?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "185"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "185",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_004",
+          "category": "corporate",
+          "query": "Which section governs related party transactions under the Companies Act?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "188"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "188",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_005",
+          "category": "corporate",
+          "query": "Where is class action provided under the Companies Act 2013?",
+          "expected_law_code": "COMPANIES_ACT",
+          "expected_sections": [
+            "245"
+          ],
+          "top_law_code": "COMPANIES_ACT",
+          "top_section": "245",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_006",
+          "category": "corporate",
+          "query": "Which section allows a financial creditor to initiate CIRP under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "7"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "25A",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_007",
+          "category": "corporate",
+          "query": "What is the provision for initiation of CIRP by an operational creditor under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "9"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "9",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_008",
+          "category": "corporate",
+          "query": "Which section permits a corporate applicant to initiate insolvency under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "10"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "54C",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_009",
+          "category": "corporate",
+          "query": "What does Section 29A of the IBC deal with?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "29A"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "238",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_010",
+          "category": "corporate",
+          "query": "Where is approval of the resolution plan provided under the IBC?",
+          "expected_law_code": "IBC",
+          "expected_sections": [
+            "31"
+          ],
+          "top_law_code": "IBC",
+          "top_section": "54K",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.3333333333333333,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_011",
+          "category": "corporate",
+          "query": "Which provision defines cheque under the Negotiable Instruments Act?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "6"
+          ],
+          "top_law_code": "NI_ACT",
+          "top_section": "130",
+          "act_match": 1.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_012",
+          "category": "corporate",
+          "query": "What is a negotiable instrument under the Negotiable Instruments Act?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "13"
+          ],
+          "top_law_code": "NI_ACT",
+          "top_section": "60",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_013",
+          "category": "corporate",
+          "query": "Which section covers dishonour of cheque for insufficiency of funds?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "138"
+          ],
+          "top_law_code": "NI_ACT",
+          "top_section": "138",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_014",
+          "category": "corporate",
+          "query": "What is the rule for offences by companies under the Negotiable Instruments Act?",
+          "expected_law_code": "NI_ACT",
+          "expected_sections": [
+            "141"
+          ],
+          "top_law_code": "",
+          "top_section": "",
+          "act_match": 0.0,
+          "section_hit_at_5": 0.0,
+          "recall_at_5": 0.0,
+          "recall_at_10": 0.0,
+          "mrr": 0.0,
+          "citation_correct": 0.0,
+          "grounded_answer": 0.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_015",
+          "category": "corporate",
+          "query": "Which section of the Competition Act deals with anti-competitive agreements?",
+          "expected_law_code": "COMPETITION_ACT",
+          "expected_sections": [
+            "3"
+          ],
+          "top_law_code": "COMPETITION_ACT",
+          "top_section": "3",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_016",
+          "category": "corporate",
+          "query": "What does the Competition Act say about abuse of dominant position?",
+          "expected_law_code": "COMPETITION_ACT",
+          "expected_sections": [
+            "4"
+          ],
+          "top_law_code": "COMPETITION_ACT",
+          "top_section": "4",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_017",
+          "category": "corporate",
+          "query": "Where are orders after inquiry into agreements or abuse of dominance provided under the Competition Act?",
+          "expected_law_code": "COMPETITION_ACT",
+          "expected_sections": [
+            "27"
+          ],
+          "top_law_code": "COMPETITION_ACT",
+          "top_section": "27",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_018",
+          "category": "corporate",
+          "query": "Which section defines supply under the CGST Act?",
+          "expected_law_code": "CGST_ACT",
+          "expected_sections": [
+            "7"
+          ],
+          "top_law_code": "CGST_ACT",
+          "top_section": "13",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_019",
+          "category": "corporate",
+          "query": "What is the provision for eligibility and conditions for input tax credit under CGST?",
+          "expected_law_code": "CGST_ACT",
+          "expected_sections": [
+            "16"
+          ],
+          "top_law_code": "CGST_ACT",
+          "top_section": "16",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "corporate_020",
+          "category": "corporate",
+          "query": "Which section covers interest on delayed payment of tax under the CGST Act?",
+          "expected_law_code": "CGST_ACT",
+          "expected_sections": [
+            "50"
+          ],
+          "top_law_code": "CGST_ACT",
+          "top_section": "50",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_001",
+          "category": "digital",
+          "query": "What does the IT Act say about compensation for failure to protect data?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "43A"
+          ],
+          "top_law_code": "IT_ACT",
+          "top_section": "43A",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_002",
+          "category": "digital",
+          "query": "Which section covers identity theft under the Information Technology Act?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "66C"
+          ],
+          "top_law_code": "IT_ACT",
+          "top_section": "69B",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.25,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_003",
+          "category": "digital",
+          "query": "What is the obligation of intermediaries to preserve information under the IT Act?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "67C"
+          ],
+          "top_law_code": "IT_ACT",
+          "top_section": "67C",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_004",
+          "category": "digital",
+          "query": "Which section authorises blocking public access to information under the IT Act?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "69A"
+          ],
+          "top_law_code": "IT_ACT",
+          "top_section": "69A",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_005",
+          "category": "digital",
+          "query": "What does the IT Act say about disclosure of information in breach of lawful contract?",
+          "expected_law_code": "IT_ACT",
+          "expected_sections": [
+            "72A"
+          ],
+          "top_law_code": "IT_ACT",
+          "top_section": "72A",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_006",
+          "category": "digital",
+          "query": "Which provision gives the grounds for processing personal data under the DPDP Act?",
+          "expected_law_code": "DPDP_ACT",
+          "expected_sections": [
+            "4"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "4",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_007",
+          "category": "digital",
+          "query": "What are the general obligations of a data fiduciary under the DPDP Act?",
+          "expected_law_code": "DPDP_ACT",
+          "expected_sections": [
+            "8"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "8",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_008",
+          "category": "digital",
+          "query": "Which section gives the right to information about personal data under the DPDP Act?",
+          "expected_law_code": "DPDP_ACT",
+          "expected_sections": [
+            "11"
+          ],
+          "top_law_code": "DPDP_ACT",
+          "top_section": "12",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 0.5,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_009",
+          "category": "digital",
+          "query": "Which section of the Aadhaar Act deals with security and confidentiality of information?",
+          "expected_law_code": "AADHAAR_ACT",
+          "expected_sections": [
+            "28"
+          ],
+          "top_law_code": "AADHAAR_ACT",
+          "top_section": "28",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        },
+        {
+          "model": "proposed_model",
+          "query_id": "digital_010",
+          "category": "digital",
+          "query": "What are the restrictions on sharing core biometric information under the Aadhaar Act?",
+          "expected_law_code": "AADHAAR_ACT",
+          "expected_sections": [
+            "29"
+          ],
+          "top_law_code": "AADHAAR_ACT",
+          "top_section": "29",
+          "act_match": 1.0,
+          "section_hit_at_5": 1.0,
+          "recall_at_5": 1.0,
+          "recall_at_10": 1.0,
+          "mrr": 1.0,
+          "citation_correct": 1.0,
+          "grounded_answer": 1.0
+        }
+      ]
+    }
+  },
+  "skipped_models": [
+    "legacy_baseline"
+  ]
+}
