@@ -144,6 +144,7 @@ class QuerySystem:
         self.manifest_rows = load_manifest()
         self.aliases_by_code = build_aliases(self.manifest_rows)
         self._query_vector_cache: Dict[str, np.ndarray] = {}
+        self._search_cache: Dict[tuple[str, int], List[dict]] = {}
 
     @staticmethod
     def _vector_assets_exist(vector_folder: Path) -> bool:
@@ -300,6 +301,10 @@ class QuerySystem:
         return combined[:top_k]
 
     def search(self, query: str, top_k: int = 5):
+        cache_key = (query, top_k)
+        cached = self._search_cache.get(cache_key)
+        if cached is not None:
+            return [dict(item) for item in cached]
         search_k = max(top_k * 8, 40)
         query_vec = self._encode_query(query)
         if self.backend == 'faiss' and self.index is not None:
@@ -326,8 +331,12 @@ class QuerySystem:
                 item for item in reranked if str(item.get('law_code', '')).upper() in act_mentions
             ]
             if matched_act_results:
-                return matched_act_results[:top_k]
+                final_results = matched_act_results[:top_k]
+                self._search_cache[cache_key] = [dict(item) for item in final_results]
+                return final_results
+            self._search_cache[cache_key] = []
             return []
+        self._search_cache[cache_key] = [dict(item) for item in reranked]
         return reranked
 
 

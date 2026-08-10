@@ -1,9 +1,9 @@
 __pycache__/
 .sixth/
 .venv_review2/
-docs/
 pptx_vendor/
-presentation/
 presentation_assets/
 vendor/
 venv/
+datasets/workspaces/test_workspace/
+datasets/workspaces/test_worksp/

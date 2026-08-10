@@ -1,224 +1,248 @@
 # Legal AI Research Using Multi Agents
 
-This workspace is a refactored legal research system built around a multi-agent architecture for corporate-sector and general legal research.
+This project is a capstone implementation of an AI-assisted legal research system over Indian central Acts. It combines semantic retrieval, rule-aware compliance analysis, grounded citations, and a supervisor-driven multi-agent architecture inside a Streamlit application.
 
-## Multi-agent architecture
+## What The System Does
 
-The project now follows this flow:
+The platform allows a user to:
 
-- `Supervisor Agent`
-  - receives the user query and coordinates the pipeline
-- `Research Agent`
-  - retrieves relevant legal sections from the vector database and prepares a grounded legal answer
-- `Compliance Agent`
-  - validates the retrieved evidence against generated rules and evidence-derived obligations
-- `Summarizer Agent`
-  - combines research + compliance outputs into the final answer for the user
+- search across a legal corpus of Indian Acts
+- retrieve section-level evidence from the relevant law
+- generate a grounded final legal answer
+- show confidence score and compliance risk level
+- inspect grounded citations with source metadata
+- compare a retrieval-only baseline against the proposed multi-agent pipeline
+- create isolated workspaces for custom subsets of Acts without changing the main active corpus
+
+## Current Corpus Snapshot
+
+The current active build contains:
+
+- 95 Acts
+- 7601 extracted sections
+- 7516 searchable sections in the vector index
+- 13520 indexed chunks
+
+These Acts are distributed across corporate, general legal research, and digital-law categories.
+
+## High-Level Architecture
+
+The final system follows a supervisor-driven flow:
+
+1. `Supervisor Agent`
+   - receives the user query and routes the process
+2. `Research Agent`
+   - runs semantic search and gathers relevant legal sections
+3. `Compliance Agent`
+   - validates the evidence against generated rule records and produces obligations, penalties, confidence, and risk
+4. `Summarizer Agent`
+   - produces the final user-facing legal answer
+
+Supporting layers:
+
+- `Vector Database`
+  - stores embeddings and metadata for semantic search
 - `Rule Engine`
-  - deterministic validation layer over the rule corpus and evidence snippets
+  - deterministic compliance validation layer
+- `GPU-backed Embedding Backend`
+  - uses sentence-transformers on CUDA when available
 
-Core files:
+## Main Modules
+
+### Frontend
+
+- `app.py`
+  - main Streamlit application
+  - includes Overview, Search, Data Prep, Rules, Evaluation, and Architecture tabs
+- `run_streamlit.py`
+  - launches the Streamlit UI with safer defaults
+
+### Core Backend
 
 - `scripts/multi_agent_system.py`
-  - supervisor, research, compliance, and summarizer agents
-- `scripts/rule_engine.py`
-  - deterministic compliance validation
-- `scripts/multi_agent_query.py`
-  - CLI for the multi-agent system
-- `app.py`
-  - Streamlit UI powered by the new multi-agent flow
-
-## What is included
-
-- `datasets/baseline/datasets/...`
-  - restored from the previous `datasets.zip`
-  - use this for the immediate fallback demo
-- `datasets/raw/*.pdf`
-  - the downloaded multi-Act corpus
-- `datasets/acts_manifest.csv`
-  - law code, law name, category, and file mapping
-- `datasets/act_expansion_targets.csv`
-  - planned future corporate/general Acts that can be synced into the manifest when PDFs are added
-- `datasets/act_expansion_targets_75.csv`
-  - curated official-source acquisition sheet for 75 additional Acts with category, subcategory, and official links
-- `datasets/eval/legal_eval_set.jsonl`
-  - 60-query benchmark for legacy baseline, retrieval-only baseline, and proposed model comparison
-- `scripts/build_pipeline.py`
-  - deterministic multi-Act extraction
-- `scripts/build_vectorDB.py`
-  - vector index builder over validated sections
+  - implements Supervisor, Research, Compliance, and Summarizer agents
 - `scripts/query.py`
-  - semantic search over active or baseline datasets
+  - retrieval engine, reranking logic, and query/vector caching
+- `scripts/build_vectorDB.py`
+  - creates the searchable vector database from extracted sections
+- `scripts/legal_pipeline.py`
+  - PDF extraction, OCR fallback, cleaning, section detection, and structured JSON creation
 - `scripts/rules_generation.py`
-  - compliance rule generation from validated sections
-- `scripts/sync_expansion_manifest.py`
-  - syncs ready expansion targets into `acts_manifest.csv`
+  - generates compliance rules from legal sections
+- `scripts/rule_engine.py`
+  - validates evidence against rule records
 - `scripts/evaluate_models.py`
-  - runs the benchmark suite and writes `reports/model_comparison.json` and `reports/model_comparison.csv`
-- `app.py`
-  - Streamlit review dashboard for overview, search, data prep, rules, and model comparison
-- `presentation/review2_ppt_content.md`
-  - slide-by-slide Review-2 PPT content
-- `presentation/review2_demo_script.md`
-  - short live-demo flow for faculty review
+  - evaluates the system on the benchmark set
+- `scripts/workspace_pipeline.py`
+  - creates isolated workspace datasets for experiments
+- `scripts/sync_expansion_manifest.py`
+  - syncs newly available Acts into the manifest
+- `scripts/legal_sources.py`
+  - manages source metadata and official law links
+- `scripts/embedding_backend.py`
+  - controls sentence-transformer and fallback embedding backends
 
-## Where the extracted data is saved
+## Folder Structure
 
-- Structured legal JSON:
-  - `C:\Users\nagad\OneDrive\Documents\Playground\capstone_review2\datasets\legal_texts`
-- Active vector index:
-  - `C:\Users\nagad\OneDrive\Documents\Playground\capstone_review2\datasets\vector_db`
-- Generated rules:
-  - `C:\Users\nagad\OneDrive\Documents\Playground\capstone_review2\datasets\compliance_rules`
+### Data
 
-## Recommended runtime
+- `datasets/raw`
+  - raw legal PDFs
+- `datasets/legal_texts`
+  - structured extracted JSON files
+- `datasets/vector_db`
+  - active embeddings, metadata, and FAISS index
+- `datasets/compliance_rules`
+  - generated rules and summaries
+- `datasets/workspaces`
+  - isolated custom workspaces
+- `datasets/eval/legal_eval_set.jsonl`
+  - benchmark query set
 
-Reuse the existing virtual environment from the original project:
+### Reports and Documents
+
+- `reports`
+  - benchmark outputs such as `model_comparison.json` and `model_comparison.csv`
+- `docs`
+  - Phase-2 report drafts, expanded ESA report, and printable report files
+- `presentation`
+  - slide content, demo script, and generated review presentation
+- `presentation_assets`
+  - supporting visuals used in documents and slides
+
+## Key Features Added In This Phase
+
+- conversion from a simple legal search pipeline into a true multi-agent architecture
+- expansion from the earlier smaller corpus to a 95-Act corpus
+- GPU-backed embeddings for faster indexing and retrieval
+- query-specific comparison between RAG baseline and proposed multi-agent output
+- confidence score and compliance risk level in the UI
+- hyperlinked citations to legal sources and local PDF references
+- workspace-specific pipelines for safe experiments
+- benchmark suite with JSON and CSV outputs
+
+## Benchmarking
+
+The project currently compares:
+
+- `RAG Baseline`
+  - semantic retrieval and reranking only
+- `Proposed Multi-Agent`
+  - retrieval + compliance validation + grounded final answer
+
+Key metrics used:
+
+- Act match rate
+- Section hit@5
+- Recall@5 / Recall@10
+- MRR
+- Citation correctness rate
+- Grounded answer rate
+
+Generated benchmark outputs:
+
+- `reports/model_comparison.json`
+- `reports/model_comparison.csv`
+
+## GPU Support
+
+The project uses GPU where it provides meaningful benefit:
+
+- embedding generation during vector index build
+- query encoding for semantic retrieval
+- optional LLM-backed components when the environment supports them
+
+You can verify GPU availability with:
 
 ```powershell
-& 'C:\Users\nagad\OneDrive\Desktop\capstone\.venv\Scripts\Activate.ps1'
+python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'no-gpu')"
 ```
 
-## Run the multi-agent system
+## How To Run
+
+Activate the virtual environment:
 
 ```powershell
 cd C:\Users\nagad\OneDrive\Documents\Playground\capstone_review2
-python scripts\multi_agent_query.py --dataset active --query "What does the Companies Act say about duties of directors?"
+.\venv\Scripts\Activate.ps1
 ```
 
-You can also run against the baseline dataset:
+Launch the UI:
 
 ```powershell
-python scripts\multi_agent_query.py --dataset baseline --query "What are the penalties for identity theft?"
+python run_streamlit.py
 ```
 
-If you need to restore the old zip again:
+Open:
 
-```powershell
-python scripts\restore_baseline.py C:\Users\nagad\Downloads\datasets.zip
+```text
+http://localhost:8501
 ```
 
-## Build the extracted corpus and vector DB
+## Command Line Workflows
+
+### Build extracted legal texts
 
 ```powershell
-cd C:\Users\nagad\OneDrive\Documents\Playground\capstone_review2
 python scripts\build_pipeline.py
-python scripts\build_vectorDB.py
-python scripts\multi_agent_query.py --query "What does the Companies Act say about directors?"
 ```
 
-Current validated build snapshot:
-
-- Acts processed: `29`
-- Sections extracted: `4203`
-- Indexed chunks: `7806`
-- Corporate Acts in manifest: `15`
-- General Acts in manifest: `11`
-- Digital Acts in manifest: `3`
-
-## Generate compliance rules after extraction
-
-```powershell
-python scripts\rules_generation.py
-```
-
-For a small demo run first:
-
-```powershell
-python scripts\rules_generation.py --only THE_INFORMATION_TECHNOLOGY_ACT_2000 --limit 5
-```
-
-## Streamlit UI
-
-Install the missing UI packages if needed:
-
-```powershell
-pip install -r requirements_review2.txt
-```
-
-Then launch:
-
-```powershell
-python -m streamlit run app.py
-```
-
-Citation links in the UI now open the official law source recorded in the manifest/vector metadata.
-
-## GPU-enabled embeddings and OCR
-
-This workspace now supports GPU-backed embeddings and OCR when the Python environment has CUDA-enabled PyTorch.
-
-Verify GPU visibility:
-
-```powershell
-python -c "import torch; print(torch.__version__); print(torch.cuda.is_available()); print(torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'cpu')"
-```
-
-Rebuild the vector database with automatic device selection:
+### Build vector database
 
 ```powershell
 python scripts\build_vectorDB.py --device auto
 ```
 
-If CUDA is unavailable, the project safely falls back to CPU.
-
-## Extend the number of Acts
-
-The repo now includes a built-in extension workflow for corporate and general legal research.
-
-1. Put the new PDF into `datasets/raw`
-2. Add or edit its row in `datasets/act_expansion_targets.csv` or `datasets/act_expansion_targets_75.csv`
-3. Sync ready targets into the manifest:
+### Run direct retrieval
 
 ```powershell
-python scripts\sync_expansion_manifest.py
+python scripts\query.py --dataset active --query "What does the Companies Act say about duties of directors?" --top-k 5
 ```
 
-4. Rebuild extraction and the vector index:
+### Run multi-agent legal analysis
 
 ```powershell
-python scripts\build_pipeline.py
-python scripts\build_vectorDB.py
+python scripts\multi_agent_query.py --dataset active --query "A company director failed to disclose interest in a related party transaction. What provisions may apply?"
 ```
 
-## Useful targeted runs
+### Generate compliance rules
 
-Process only one Act:
+Fast deterministic mode:
 
 ```powershell
-python scripts\build_pipeline.py --only IT_ACT
+python scripts\rules_generation.py --dataset active --mode fast --limit 25
 ```
 
-Process a small pilot set first:
-
-```powershell
-python scripts\build_pipeline.py --limit 5
-```
-
-Rebuild the vector DB after extraction:
-
-```powershell
-python scripts\build_vectorDB.py
-```
-
-## Benchmark and model comparison
-
-Run the benchmark suite:
+### Run the benchmark suite
 
 ```powershell
 python scripts\evaluate_models.py
 ```
 
-Outputs:
+## Workspace Mode
 
-- `reports/model_comparison.json`
-- `reports/model_comparison.csv`
+Workspace mode creates a separate searchable dataset under `datasets/workspaces/<name>` so experiments do not affect the main active corpus.
 
-Current benchmark compares:
+It is useful when you want to:
 
-- `legacy_baseline`
-  - restored baseline dataset flow
-- `rag_baseline`
-  - retrieval-only semantic baseline on the active dataset
-- `proposed_model`
-  - act-aware retrieval and grounded citation pipeline on the active dataset
+- test only selected Acts
+- build a smaller demo corpus
+- run rule generation on a subset
+- compare focused legal domains
+
+## Included Report and Presentation Files
+
+The repository also includes supporting academic material:
+
+- expanded Phase-2 ESA report
+- 40-page report variant
+- printable HTML report
+- PPT content drafts
+- generated review presentation
+- demo script for faculty presentation
+
+## Notes
+
+- Python environments and heavy vendor caches are intentionally excluded from Git.
+- The repository includes the legal datasets, extracted outputs, benchmark reports, and project documents required for the capstone demonstration.
+- If you want to rebuild the system from raw Acts, use the scripts inside the `scripts` folder in the sequence documented above.

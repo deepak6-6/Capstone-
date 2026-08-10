@@ -440,6 +440,19 @@ def expansion_status(rows: List[Dict[str, str]], manifest_rows: List[Dict[str, s
     return {"ready": ready, "missing": missing}
 
 
+def workspace_act_options(rows: List[Dict[str, str]]) -> List[Tuple[str, str]]:
+    options: List[Tuple[str, str]] = []
+    seen = set()
+    for row in rows:
+        law_code = row.get("law_code", "").strip()
+        law_name = row.get("law_name", "").strip() or law_code or "Unknown Act"
+        if not law_code or law_code in seen:
+            continue
+        seen.add(law_code)
+        options.append((f"{law_name} [{law_code}]", law_code))
+    return options
+
+
 def render_metric(label: str, value: str, note: str) -> None:
     st.markdown(
         f"""
@@ -707,6 +720,90 @@ def render_comparison_cards(report: Dict[str, object]) -> None:
             st.caption(f"MRR: {float(metrics.get('mrr', 0)):.3f}")
 
 
+def render_query_comparison_cards(
+    query: str,
+    rag_results: List[Dict[str, object]],
+    packet: object,
+) -> None:
+    st.markdown("#### Current Query Comparison")
+    st.caption(
+        "This comparison is for the current query only. "
+        "The Evaluation tab shows whole-benchmark performance across many queries."
+    )
+
+    rag_top = rag_results[0] if rag_results else {}
+    proposed_top = packet.research.evidence[0] if packet.research.evidence else {}
+
+    rag_top_act = str(rag_top.get("law_name") or "No match")
+    rag_top_section = str(rag_top.get("section") or "No section")
+    rag_score = float(rag_top.get("final_score") or rag_top.get("similarity_score") or 0.0)
+
+    proposed_top_act = str(proposed_top.get("law_name") or "No grounded result")
+    proposed_top_section = str(proposed_top.get("section") or "No section")
+    proposed_citation_count = len(packet.research.citations)
+    proposed_confidence = f"{packet.compliance.confidence_score * 100:.0f}%"
+    proposed_score = (
+        float(proposed_top.get("final_score") or proposed_top.get("similarity_score") or 0.0)
+        if proposed_top
+        else 0.0
+    )
+
+    best_model = "Proposed Multi-Agent"
+    best_reason = (
+        f"It produced a grounded final answer with {proposed_citation_count} citation(s), "
+        f"{proposed_confidence} confidence, and compliance analysis."
+    )
+    if not proposed_top and rag_top:
+        best_model = "RAG Baseline"
+        best_reason = "It retrieved relevant legal evidence while the multi-agent path did not return a grounded result."
+    elif rag_top and proposed_top:
+        same_act = rag_top_act == proposed_top_act
+        same_section = rag_top_section == proposed_top_section
+        if same_act and same_section and rag_score > proposed_score and proposed_citation_count <= 1:
+            best_model = "RAG Baseline"
+            best_reason = (
+                "It retrieved the strongest direct match for this query, and the multi-agent result did not add much extra grounded support."
+            )
+
+    st.markdown(
+        f"""
+        <div class="answer-shell" style="margin-bottom:1rem;">
+            <p style="margin:0 0 0.4rem 0;"><strong>Best Model For This Query:</strong> {html.escape(best_model)}</p>
+            <p style="margin:0;" class="muted">{html.escape(best_reason)}</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    c1, c2 = st.columns(2)
+    with c1:
+        st.markdown("**RAG Baseline**")
+        render_metric(
+            "Top Retrieved Act",
+            rag_top_act,
+            f"Top section: {rag_top_section} | Retrieval score: {rag_score:.3f}",
+        )
+        st.caption(
+            f"Retrieved {len(rag_results)} result(s) for this query using semantic search and reranking only."
+        )
+        if rag_top:
+            rag_preview = citation_excerpt(rag_top)
+            if rag_preview:
+                st.markdown(f"- Top preview: {rag_preview[:220]}")
+    with c2:
+        st.markdown("**Proposed Multi-Agent**")
+        render_metric(
+            "Final Grounded Act",
+            proposed_top_act,
+            f"Top section: {proposed_top_section} | Confidence: {proposed_confidence}",
+        )
+        st.caption(
+            f"Produced a final answer using retrieval, compliance analysis, and summarization over {proposed_citation_count} citation(s)."
+        )
+        st.markdown(f"- Risk level: {packet.compliance.risk_level}")
+        st.markdown(f"- Grounded citations used: {proposed_citation_count}")
+
+
 def benchmark_summary_lines(report: Dict[str, object]) -> List[str]:
     models = report.get("models", {}) if report else {}
     proposed = models.get("proposed_model", {})
@@ -734,6 +831,11 @@ def benchmark_summary_lines(report: Dict[str, object]) -> List[str]:
             f"Section hit@5 {float(legacy.get('section_hit_at_5', 0)) * 100:.0f}%, "
             f"MRR {float(legacy.get('mrr', 0)):.3f}"
         )
+    skipped = report.get("skipped_models", []) if report else []
+    if "legacy_baseline" in skipped:
+        lines.append(
+            "Legacy baseline was excluded because the restored baseline dataset does not contain enough benchmark-compatible law coverage for a fair comparison."
+        )
     return lines
 
 
@@ -743,6 +845,7 @@ comparison_report = load_model_comparison()
 ensure_pdf_server()
 category_counts = manifest_counts(manifest_rows)
 target_status = expansion_status(expansion_rows, manifest_rows)
+workspace_options = workspace_act_options(manifest_rows)
 corporate_acts = acts_in_category(manifest_rows, "corporate")
 general_acts = acts_in_category(manifest_rows, "general")
 digital_acts = acts_in_category(manifest_rows, "digital")
@@ -914,6 +1017,7 @@ with tab_search:
             try:
                 with st.spinner("Running multi-agent legal analysis..."):
                     system = load_multi_agent_system(dataset_choice, dataset_vector_revision(dataset_choice))
+                    rag_results = system.query_system.search(query_text.strip(), top_k=top_k)
                     packet = system.analyze(query_text.strip(), top_k=top_k)
             except Exception as exc:
                 st.error(f"Multi-agent analysis failed: {exc}")
@@ -941,9 +1045,7 @@ with tab_search:
                         """,
                         unsafe_allow_html=True,
                     )
-                render_comparison_cards(comparison_report)
-                for line in benchmark_summary_lines(comparison_report):
-                    st.markdown(f"- {line}")
+                render_query_comparison_cards(query_text.strip(), rag_results, packet)
                 st.markdown("#### Legal Answer")
                 render_answer_card(answer_body)
                 st.markdown("#### Grounded Citations")
@@ -985,18 +1087,12 @@ with tab_prep:
 
     with col1:
         workspace_name = st.text_input("Workspace Name", value="test_workspace")
-
-        workspace_limit = st.number_input(
-            "Number of Acts",
-            min_value=1,
-            max_value=max(1, len(manifest_rows)),
-            value=10
+        selected_workspace_acts = st.multiselect(
+            "Choose Acts for Workspace",
+            [label for label, _code in workspace_options],
+            placeholder="Choose the Acts you want in this workspace."
         )
-
-        workspace_only = st.text_input(
-            "Optional Filter (law codes)",
-            placeholder="Example: COMPANIES_ACT IT_ACT"
-        )
+        st.caption("Only the selected Acts will be included in this isolated workspace.")
 
     with col2:
         workspace_mode = st.selectbox(
@@ -1008,42 +1104,19 @@ with tab_prep:
     if st.button("🚀 Create Workspace", use_container_width=True):
         args = ["--name", workspace_name.strip(), "--mode", workspace_mode, "--device", "auto"]
 
-        if workspace_only.strip():
-            args.extend(["--only", *workspace_only.split()])
-
-        if workspace_limit:
-            args.extend(["--limit", str(workspace_limit)])
-
-        result = run_script("workspace_pipeline.py", args)
-
-        if result.returncode == 0:
-            st.success("✅ Workspace created!")
-            st.info("👉 Go to Search tab and select your workspace from sidebar.")
+        selected_codes = [code for label, code in workspace_options if label in selected_workspace_acts]
+        if not selected_codes:
+            st.warning("Choose at least one Act for the workspace.")
         else:
-            st.error("❌ Failed to create workspace")
-            st.code(command_output(result))
+            args.extend(["--only", *selected_codes])
+            result = run_script("workspace_pipeline.py", args)
 
-    # ================================
-    # ➕ ADD NEW ACTS
-    # ================================
-    st.markdown("---")
-    st.markdown("### ➕ Add New Laws")
-
-    with st.expander("How to add new legal Acts"):
-        st.markdown("""
-        1. Put PDF in `datasets/raw/`  
-        2. Click **Extract Data**  
-        3. Click **Build Search Index**  
-        """)
-
-    if st.button("🔄 Sync New Acts", use_container_width=True):
-        result = run_script("sync_expansion_manifest.py", [])
-
-        if result.returncode == 0:
-            st.success("✅ New Acts added to system")
-        else:
-            st.error("❌ Sync failed")
-            st.code(command_output(result))
+            if result.returncode == 0:
+                st.success("✅ Workspace created!")
+                st.info("👉 Go to Search tab and select your workspace from sidebar.")
+            else:
+                st.error("❌ Failed to create workspace")
+                st.code(command_output(result))
 
     # ================================
     # 📊 EXISTING WORKSPACES
@@ -1187,9 +1260,16 @@ with tab_rules:
 
 with tab_evaluation:
     st.markdown("### Model Comparison")
-    st.write(
-        "Compare the legacy baseline, retrieval-only baseline, and the proposed multi-agent system on a shared legal benchmark."
-    )
+    skipped_models = comparison_report.get("skipped_models", []) if comparison_report else []
+    if "legacy_baseline" in skipped_models:
+        st.write(
+            "Compare the retrieval-only RAG baseline and the proposed multi-agent system on a shared legal benchmark. "
+            "The legacy baseline is hidden because the restored baseline dataset does not contain compatible benchmark law coverage."
+        )
+    else:
+        st.write(
+            "Compare the legacy baseline, retrieval-only baseline, and the proposed multi-agent system on a shared legal benchmark."
+        )
     st.markdown("#### How Evaluation Works")
     st.markdown(
         "\n".join(
@@ -1224,6 +1304,8 @@ with tab_evaluation:
             st.error("Benchmark suite failed.")
 
     if comparison_report_display:
+        if "legacy_baseline" in comparison_report_display.get("skipped_models", []):
+            st.info("Legacy baseline is excluded because the restored baseline dataset does not overlap meaningfully with the current benchmark laws.")
         render_comparison_cards(comparison_report_display)
         st.markdown("#### Latest Benchmark Report")
         summary_rows = []
@@ -1247,4 +1329,3 @@ with tab_evaluation:
             st.caption(f"CSV report: {COMPARISON_CSV_PATH}")
     else:
         st.info("No benchmark report found yet. Run the benchmark suite from this tab or via the CLI.")
-

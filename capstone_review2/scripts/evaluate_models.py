@@ -44,6 +44,26 @@ def active_system() -> QuerySystem:
     return _ACTIVE_SYSTEM
 
 
+def baseline_law_codes() -> set[str]:
+    try:
+        system = legacy_system()
+    except Exception:
+        return set()
+    return {
+        str(item.get("law_code", "")).strip().upper()
+        for item in getattr(system, "metadata", [])
+        if str(item.get("law_code", "")).strip()
+    }
+
+
+def legacy_baseline_usable(rows: Sequence[Dict[str, object]]) -> bool:
+    laws = baseline_law_codes()
+    if not laws:
+        return False
+    expected = {str(item["expected_law_code"]).strip().upper() for item in rows}
+    return bool(laws & expected)
+
+
 def canonical_section(value: object) -> str:
     return str(value or "").strip().upper().replace(" ", "")
 
@@ -229,14 +249,20 @@ def summarize_for_console(report: Dict[str, object]) -> str:
 
 def main() -> None:
     rows = load_eval_set()
+    models = {
+        "rag_baseline": evaluate_model("rag_baseline", rows, run_rag_baseline),
+        "proposed_model": evaluate_model("proposed_model", rows, run_proposed_model),
+    }
+    skipped_models: List[str] = []
+    if legacy_baseline_usable(rows):
+        models["legacy_baseline"] = evaluate_model("legacy_baseline", rows, run_legacy_baseline)
+    else:
+        skipped_models.append("legacy_baseline")
     report = {
         "eval_set_path": str(EVAL_SET_PATH),
         "query_count": len(rows),
-        "models": {
-            "legacy_baseline": evaluate_model("legacy_baseline", rows, run_legacy_baseline),
-            "rag_baseline": evaluate_model("rag_baseline", rows, run_rag_baseline),
-            "proposed_model": evaluate_model("proposed_model", rows, run_proposed_model),
-        },
+        "models": models,
+        "skipped_models": skipped_models,
     }
     write_reports(report)
     print(summarize_for_console(report))
