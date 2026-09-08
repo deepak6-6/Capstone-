@@ -1,0 +1,15 @@
+{
+  "workspace_name": "demo2",
+  "workspace_root": "C:\\Users\\lhars\\Documents\\Code\\Capstone-Legal-AI-Research-Using-Multi-Agents\\datasets\\workspaces\\demo2",
+  "mode": "reuse",
+  "acts_processed": 1,
+  "sections_extracted": 87,
+  "ocr_pages": 0,
+  "flagged_sections": 1,
+  "chunks_indexed": 175,
+  "embedding_backend": "hashing",
+  "embedding_device": "cpu",
+  "selected_files": [
+    "rbi_act_1934.pdf"
+  ]
+}

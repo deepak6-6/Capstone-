@@ -9,3 +9,12 @@ torchvision
 sentence-transformers 
 faiss-cpu 
 numpy
+PyMuPDF
+easyocr
+faiss-cpu
+numpy
+ollama
+sentence-transformers
+streamlit
+tqdm
+python-pptx

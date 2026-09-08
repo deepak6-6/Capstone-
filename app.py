@@ -889,6 +889,21 @@ st.sidebar.code(str(selected_paths["vector_dir"]), language="text")
 st.sidebar.code(str(selected_paths["rules_dir"]), language="text")
 st.sidebar.code(str(REPORTS_DIR), language="text")
 
+# Pre-load the multi-agent system in background for faster query performance
+def _preload_system_background() -> None:
+    try:
+        _ = load_multi_agent_system(dataset_choice, dataset_vector_revision(dataset_choice))
+    except Exception:
+        pass
+
+if "system_preload_started" not in st.session_state:
+    st.session_state.system_preload_started = False
+
+if not st.session_state.system_preload_started:
+    st.session_state.system_preload_started = True
+    preload_thread = threading.Thread(target=_preload_system_background, daemon=True)
+    preload_thread.start()
+
 st.markdown(
     f"""
     <div class="hero-card">

@@ -1,0 +1,15 @@
+{
+  "backend": "faiss",
+  "embedding_backend": "hashing",
+  "embedding_device": "cpu",
+  "legal_folder": "C:\\Users\\lhars\\Documents\\Code\\Capstone-Legal-AI-Research-Using-Multi-Agents\\datasets\\workspaces\\demo\\legal_texts",
+  "vector_folder": "C:\\Users\\lhars\\Documents\\Code\\Capstone-Legal-AI-Research-Using-Multi-Agents\\datasets\\workspaces\\demo\\vector_db",
+  "json_files": [
+    "rbi_act_1934.json"
+  ],
+  "chunks_indexed": 175,
+  "skipped_sections": 1,
+  "index_path": "C:\\Users\\lhars\\Documents\\Code\\Capstone-Legal-AI-Research-Using-Multi-Agents\\datasets\\workspaces\\demo\\vector_db\\legal_index.faiss",
+  "embeddings_path": "C:\\Users\\lhars\\Documents\\Code\\Capstone-Legal-AI-Research-Using-Multi-Agents\\datasets\\workspaces\\demo\\vector_db\\embeddings.npy",
+  "metadata_path": "C:\\Users\\lhars\\Documents\\Code\\Capstone-Legal-AI-Research-Using-Multi-Agents\\datasets\\workspaces\\demo\\vector_db\\metadata.json"
+}

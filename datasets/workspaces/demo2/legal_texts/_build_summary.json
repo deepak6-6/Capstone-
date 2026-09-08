@@ -1,0 +1,18 @@
+[
+  {
+    "law_name": "Reserve Bank of India Act 1934",
+    "law_code": "RBI_ACT",
+    "source_file": "rbi_act_1934.pdf",
+    "source_domain": "indiacode.nic.in",
+    "source_url": "https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Reserve+Bank+of+India+Act+1934&searchradio=acts",
+    "download_url": "https://www.indiacode.nic.in/handle/123456789/1362/simple-search?query=Reserve+Bank+of+India+Act+1934&searchradio=acts",
+    "official_status": "official",
+    "subcategory": "commercial-regulatory",
+    "page_count": 89,
+    "ocr_pages": 0,
+    "toc_pages_skipped": 13,
+    "raw_section_candidates": 109,
+    "final_sections": 87,
+    "flagged_sections": 1
+  }
+]

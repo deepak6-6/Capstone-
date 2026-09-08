@@ -1,4 +1,9 @@
-Capstone/
-_pdf_images/
 __pycache__/
-capstone_review2.zip
+.sixth/
+.venv_review2/
+pptx_vendor/
+presentation_assets/
+vendor/
+venv/
+datasets/workspaces/test_workspace/
+datasets/workspaces/test_worksp/
